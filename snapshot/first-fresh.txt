@@ -1,0 +1,12 @@
+{
+  mask: false,
+  signal: { right: 7051, total: 8192 },
+  fixed: { right: 258, total: 8192 },
+  randomSets: 0.92413330078125
+}
+{
+  mask: true,
+  signal: { right: 6733, total: 8192 },
+  fixed: { right: 255, total: 8192 },
+  randomSets: 0.88421630859375
+}

@@ -1,0 +1,132 @@
+{
+  "aligned": {
+    "n": 4096,
+    "shift": 22,
+    "correct": {
+      "majority": 1663,
+      "residual": 3258,
+      "hardLookup": 3220,
+      "commonRelabel": 3258,
+      "independentMaps": 1046,
+      "oneStream": 2958,
+      "pooled": 3623,
+      "singleReader": 3623,
+      "sameVoice36": 3689
+    },
+    "accuracy": {
+      "majority": 0.406005859375,
+      "residual": 0.79541015625,
+      "hardLookup": 0.7861328125,
+      "commonRelabel": 0.79541015625,
+      "independentMaps": 0.25537109375,
+      "oneStream": 0.72216796875,
+      "pooled": 0.884521484375,
+      "singleReader": 0.884521484375,
+      "sameVoice36": 0.900634765625
+    }
+  },
+  "noSignal": {
+    "n": 4096,
+    "shift": 0,
+    "correct": {
+      "majority": 1002,
+      "residual": 1007,
+      "hardLookup": 1016,
+      "commonRelabel": 1007,
+      "independentMaps": 1019,
+      "oneStream": 982,
+      "pooled": 977,
+      "singleReader": 977,
+      "sameVoice36": 1030
+    },
+    "accuracy": {
+      "majority": 0.24462890625,
+      "residual": 0.245849609375,
+      "hardLookup": 0.248046875,
+      "commonRelabel": 0.245849609375,
+      "independentMaps": 0.248779296875,
+      "oneStream": 0.23974609375,
+      "pooled": 0.238525390625,
+      "singleReader": 0.238525390625,
+      "sameVoice36": 0.25146484375
+    }
+  },
+  "early": {
+    "n": 4096,
+    "shift": 22,
+    "correct": {
+      "majority": 1641,
+      "residual": 2961,
+      "hardLookup": 3100,
+      "commonRelabel": 2961,
+      "independentMaps": 1081,
+      "oneStream": 2687,
+      "pooled": 3241,
+      "singleReader": 3241,
+      "sameVoice36": 3266
+    },
+    "accuracy": {
+      "majority": 0.400634765625,
+      "residual": 0.722900390625,
+      "hardLookup": 0.7568359375,
+      "commonRelabel": 0.722900390625,
+      "independentMaps": 0.263916015625,
+      "oneStream": 0.656005859375,
+      "pooled": 0.791259765625,
+      "singleReader": 0.791259765625,
+      "sameVoice36": 0.79736328125
+    }
+  },
+  "stale": {
+    "n": 4096,
+    "shift": 22,
+    "correct": {
+      "majority": 840,
+      "residual": 1112,
+      "hardLookup": 1063,
+      "commonRelabel": 1112,
+      "independentMaps": 1072,
+      "oneStream": 2958,
+      "pooled": 1020,
+      "singleReader": 1020,
+      "sameVoice36": 3689
+    },
+    "accuracy": {
+      "majority": 0.205078125,
+      "residual": 0.271484375,
+      "hardLookup": 0.259521484375,
+      "commonRelabel": 0.271484375,
+      "independentMaps": 0.26171875,
+      "oneStream": 0.72216796875,
+      "pooled": 0.2490234375,
+      "singleReader": 0.2490234375,
+      "sameVoice36": 0.900634765625
+    }
+  },
+  "updated": {
+    "n": 4096,
+    "shift": 22,
+    "correct": {
+      "majority": 1777,
+      "residual": 3210,
+      "hardLookup": 3253,
+      "commonRelabel": 3210,
+      "independentMaps": 1012,
+      "oneStream": 2959,
+      "pooled": 3608,
+      "singleReader": 3608,
+      "sameVoice36": 3701
+    },
+    "accuracy": {
+      "majority": 0.433837890625,
+      "residual": 0.78369140625,
+      "hardLookup": 0.794189453125,
+      "commonRelabel": 0.78369140625,
+      "independentMaps": 0.2470703125,
+      "oneStream": 0.722412109375,
+      "pooled": 0.880859375,
+      "singleReader": 0.880859375,
+      "sameVoice36": 0.903564453125
+    }
+  }
+}

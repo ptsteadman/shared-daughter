@@ -1,0 +1,10 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "fix": {
+    "prompt": "You created a musician's code for monitoring computers. The shared predictor confused queue buildup and processor overheating. You used these ambiguous phrases for both: [\"woodwind wail, seeking a harmonious silence\",\"piano softly plays, strings weep with anticipation\",\"brass swell, crescendo to a climax\"]. Keep these for the queue only. Invent three NEW phrases for processor overheating that sound like a musician reporting a dangerous increase in heat. Output ONLY a JSON array of three strings, no markdown.",
+    "seed": 7432,
+    "max_tokens": 130,
+    "temperature": 0.6,
+    "reply": "```json\n[\n    \"guitar solo, tuning notes with precision\",\n    \"drum roll, volume peaks with intensity\",\n    \"violin solo, notes tremble with heat\"\n]\n```"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  bytes: 4608,
+  empty: [ '＊' ],
+  maxCentered: 8.360312309108053e-8,
+  maxOffsets: 8.380787885897689e-8
+}

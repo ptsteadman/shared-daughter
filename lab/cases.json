@@ -1,0 +1,3618 @@
+[
+  {
+    "t": 0,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Queuing up requests",
+        "Queuing up requests",
+        "Link is down",
+        "Link severed for network",
+        "Link not available",
+        "Awaiting requests",
+        "Awaiting requests",
+        "Network connection broken",
+        "Link is down",
+        "Network connection broken",
+        "Queue of requests",
+        "Memory approaching full"
+      ],
+      [
+        "whispers of silent trees",
+        "whispers of silent trees",
+        "whispers of silent trees",
+        "rivers of network",
+        "rivers of network",
+        "songs of the silent",
+        "echoes of ancient leaves",
+        "rivers of network",
+        "branches of the sky",
+        "branches of the sky",
+        "rivers of network",
+        "chill of the mountain"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "guitar strums, chords that sing softly",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "drums pound, a heartbeat in the air",
+        "piano softly plays, strings weep with anticipation",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "drums pound, a heartbeat in the air"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          4.961380905165837,
+          1.041620405095603,
+          5.936330665595338,
+          0.06066802414322209
+        ],
+        "error": [
+          3.449556886124406,
+          -0.7644790723075845,
+          -1.4961982066843973,
+          -1.1888796071324237
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.9858179356634054,
+          1.034808897171898,
+          5.946423412599974,
+          1.032949754564724
+        ],
+        "error": [
+          2.482235243352666,
+          -0.763837216561202,
+          -1.5102250974098688,
+          -0.20817292938159304
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.0629196843558035,
+          0.038015322263970315,
+          7.916874473385896,
+          1.982190519994331
+        ],
+        "error": [
+          0.6524728747257498,
+          -1.7555013439069336,
+          0.465280171179022,
+          0.6377482980021625
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 1,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Memory approaching full",
+        "Memory usage high",
+        "Memory nearly maxed",
+        "Memory close to full",
+        "Memory nearly maxed",
+        "Processor overheating",
+        "Processor temperature high",
+        "Memory usage high",
+        "Network connection broken",
+        "Memory close to full",
+        "Memory close to full",
+        "Link not available"
+      ],
+      [
+        "songs of the silent",
+        "songs of the silent",
+        "leaves of the sun",
+        "songs of the silent",
+        "echoes of ancient leaves",
+        "leaves of the soul",
+        "songs of the silent",
+        "embrace of the wind",
+        "songs of the silent",
+        "leaves of memory",
+        "songs of the silent",
+        "leaves of memory"
+      ],
+      [
+        "violin bows, weaving a graceful pattern",
+        "guitar strums, chords that sing softly",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "saxophone wags a tail, signaling a melody",
+        "trumpet blares, a note that echoes through the hall",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.06117148368025695,
+          7.897760117302762,
+          2.0231123206210944,
+          2.0179560783958856
+        ],
+        "error": [
+          -1.7382739994183665,
+          0.603675460182103,
+          0.6558622845772837,
+          0.4787362546589795
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 1
+      },
+      {
+        "raw": [
+          1.0289839194030077,
+          8.913359713961867,
+          1.0296835695779203,
+          1.0279727970572037
+        ],
+        "error": [
+          -0.7646180918681658,
+          1.5986143755258588,
+          -0.3294336451535991,
+          -0.5045626385040975
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.0855121034426283,
+          6.937130662714495,
+          1.018956135287999,
+          1.9584010985548788
+        ],
+        "error": [
+          0.39233243310050203,
+          -0.3714592318428105,
+          -0.3339656718859749,
+          0.31309247062828294
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 0,
+      "hardLookup": 1,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 2,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 2,
+    "c": 1,
+    "target": 2,
+    "messages": [
+      [
+        "Memory nearly maxed",
+        "Processor overheating",
+        "Link severed for network",
+        "Memory close to full",
+        "Memory approaching full",
+        "Memory nearly maxed",
+        "Memory nearly maxed",
+        "Memory usage high",
+        "Memory approaching full",
+        "Awaiting requests",
+        "Memory usage high",
+        "Queuing up requests"
+      ],
+      [
+        "embrace of the wind",
+        "songs of the silent",
+        "branches of the sky",
+        "rivers of network",
+        "leaves of memory",
+        "branches of the sky",
+        "branches of the sky",
+        "songs of the silent",
+        "songs of the silent",
+        "leaves of the soul",
+        "rivers of network",
+        "embrace of the wind"
+      ],
+      [
+        "trumpet blares, a note that echoes through the hall",
+        "woodwind wail, seeking a harmonious silence",
+        "saxophone wags a tail, signaling a melody",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "saxophone wags a tail, signaling a melody",
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0232936110614563,
+          7.905344085508177,
+          1.0355102699653531,
+          1.0358520334650114
+        ],
+        "error": [
+          0.22384812796283282,
+          0.6112594283875179,
+          -0.33173976607845757,
+          -0.5033677902718947
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.046610866443259014,
+          5.958995995933652,
+          5.947782271179832,
+          0.046610866443259014
+        ],
+        "error": [
+          -1.7469911448279145,
+          -1.3557493425023566,
+          4.5886650564483125,
+          -1.4859245691180423
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.1212439470602935,
+          7.918694241375325,
+          0.03724192291513333,
+          1.9228198886492476
+        ],
+        "error": [
+          0.42806427671816727,
+          0.6101043468180203,
+          -1.3156798842588406,
+          0.27751126072265175
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 0,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 3,
+    "c": 1,
+    "target": 3,
+    "messages": [
+      [
+        "Processor overheating",
+        "Memory approaching full",
+        "Memory close to full",
+        "Memory approaching full",
+        "Processor too hot",
+        "Memory usage high",
+        "Processor overheating",
+        "Processor overheated",
+        "Memory approaching full",
+        "Memory usage high",
+        "Memory nearly maxed",
+        "Awaiting requests"
+      ],
+      [
+        "leaves of memory",
+        "leaves of memory",
+        "branches of the sky",
+        "leaves of memory",
+        "whispers of the forest",
+        "leaves of the sun",
+        "leaves of memory",
+        "embrace of the wind",
+        "chill of the mountain",
+        "leaves of the sun",
+        "embrace of the wind",
+        "chill of the mountain"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody",
+        "saxophone wags a tail, signaling a melody",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "violin bows, weaving a graceful pattern",
+        "violin bows, weaving a graceful pattern",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0441225572179504,
+          6.926292079283719,
+          0.06182167226219828,
+          3.967763691236132
+        ],
+        "error": [
+          -0.7553229258806731,
+          -0.36779257783693975,
+          -1.3054283637816124,
+          2.4285438674992257
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          0.047255054733617914,
+          5.95368780327163,
+          1.0303059021912448,
+          4.968751239803508
+        ],
+        "error": [
+          -1.7463469565375556,
+          -1.3610575351643783,
+          -0.3288113125402745,
+          3.436215804242207
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          3.124458992797691,
+          5.942984517408892,
+          0.034420531088999645,
+          2.8981359587044184
+        ],
+        "error": [
+          1.4312793224555647,
+          -1.3656053771484133,
+          -1.3185012760849744,
+          1.2528273307778226
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 1,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 4,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Queuing up requests",
+        "Memory close to full",
+        "Processor overheated",
+        "Processor overheated",
+        "Link not available",
+        "Queue of requests",
+        "Awaiting requests",
+        "Link not available",
+        "Queue of requests",
+        "Network connection broken",
+        "Link not available",
+        "Link is down"
+      ],
+      [
+        "leaves of the sun",
+        "songs of the silent",
+        "branches of the sky",
+        "songs of the silent",
+        "leaves of the sun",
+        "echoes of ancient leaves",
+        "echoes of ancient leaves",
+        "leaves of the soul",
+        "whispers of silent trees",
+        "whispers of silent trees",
+        "leaves of the soul",
+        "echoes of ancient leaves"
+      ],
+      [
+        "bass thumps, a rhythmic pulse that keeps time",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "guitar strums, chords that sing softly",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "drums pound, a heartbeat in the air"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          3.978810082247467,
+          1.0387984693223657,
+          4.962271140027341,
+          2.0201203084028254
+        ],
+        "error": [
+          2.4669860632060363,
+          -0.7673010080808218,
+          -2.470257732252394,
+          0.7705726771271797
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.9690279782494,
+          2.016986525857317,
+          3.00022894419617,
+          2.01375655169711
+        ],
+        "error": [
+          3.465445285938661,
+          0.21834041212421695,
+          -4.456419565813673,
+          0.7726338677507931
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.5957668657934705,
+          0.03829545389320841,
+          6.923696913747224,
+          2.4422407665660977
+        ],
+        "error": [
+          1.1853200561634167,
+          -1.7552212122776956,
+          -0.5278973884596496,
+          1.0977985445739291
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 2,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 5,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Memory nearly maxed",
+        "Memory usage high",
+        "Network connection broken",
+        "Queue of requests",
+        "Processor temperature high",
+        "Processor temperature high",
+        "Link is down",
+        "Processor too hot",
+        "Link severed for network",
+        "Link not available",
+        "Memory nearly maxed",
+        "Memory usage high"
+      ],
+      [
+        "shadowy secrets of the deep",
+        "songs of the silent",
+        "embrace of the wind",
+        "branches of the sky",
+        "branches of the sky",
+        "rivers of network",
+        "rivers of network",
+        "shadowy secrets of the deep",
+        "chill of the mountain",
+        "leaves of memory",
+        "whispers of silent trees",
+        "songs of the silent"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "drums pound, a heartbeat in the air",
+        "brass swell, crescendo to a climax",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "violin bows, weaving a graceful pattern",
+        "trumpet blares, a note that echoes through the hall",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "drums pound, a heartbeat in the air",
+        "drums pound, a heartbeat in the air",
+        "saxophone wags a tail, signaling a melody"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0374796254747483,
+          3.9843036176084756,
+          3.974274263585176,
+          3.003942493331601
+        ],
+        "error": [
+          -0.47434439356668223,
+          2.1782041402052883,
+          -3.458254608694559,
+          1.754394862055955
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.001145855706109,
+          3.988437246597074,
+          3.9790392949600504,
+          1.0313776027367674
+        ],
+        "error": [
+          1.4975631633953699,
+          2.189791132863974,
+          -3.4776092150497924,
+          -0.2097450812095496
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          1.5777328464277292,
+          2.9943409235193017,
+          5.9508892941733675,
+          1.4770369358796016
+        ],
+        "error": [
+          0.1672860367976754,
+          1.2008242573483978,
+          -1.5007050080335063,
+          0.13259471388743305
+        ],
+        "direct": 2,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 3,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 6,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Processor temperature high",
+        "Processor overheated",
+        "Processor overheating",
+        "Link is down",
+        "Processor overheated",
+        "Link not available",
+        "Memory close to full",
+        "Link severed for network",
+        "Processor overheating",
+        "Processor overheated",
+        "Link severed for network",
+        "Link not available"
+      ],
+      [
+        "chill of the mountain",
+        "rivers of network",
+        "rivers of network",
+        "leaves of the soul",
+        "rivers of network",
+        "chill of the mountain",
+        "leaves of memory",
+        "whispers of the forest",
+        "branches of the sky",
+        "chill of the mountain",
+        "branches of the sky",
+        "leaves of the sun"
+      ],
+      [
+        "bass thumps, a rhythmic pulse that keeps time",
+        "piano softly plays, strings weep with anticipation",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "violin bows, weaving a graceful pattern",
+        "guitar strums, chords that sing softly",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "guitar strums, chords that sing softly",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "violin bows, weaving a graceful pattern"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.06719154698396985,
+          1.0442030412368433,
+          4.953103296053614,
+          5.935502115725574
+        ],
+        "error": [
+          -1.377093179317027,
+          -0.4316165649697976,
+          3.1922872365817847,
+          -1.3835774922949575
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          0.04839861153631751,
+          1.0325255956633017,
+          5.949425151721245,
+          4.969650641079136
+        ],
+        "error": [
+          -1.3875553312083624,
+          -0.435835879878933,
+          4.194651240816442,
+          -2.3712600297291475
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0487798584235246,
+          2.012440390556963,
+          7.917898868278215,
+          1.020880882741298
+        ],
+        "error": [
+          -3.434784826727766,
+          0.5614096691091996,
+          6.180593903267859,
+          -3.3072187456492923
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 7,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Link not available",
+        "Processor temperature high",
+        "Processor temperature high",
+        "Processor overheating",
+        "Processor overheating",
+        "Link severed for network",
+        "Requests in queue",
+        "Memory usage high",
+        "Link is down",
+        "Processor too hot",
+        "Processor temperature high",
+        "Memory usage high"
+      ],
+      [
+        "shadowy secrets of the deep",
+        "leaves of the sun",
+        "whispers of the forest",
+        "embrace of the wind",
+        "whispers of silent trees",
+        "leaves of the sun",
+        "chill of the mountain",
+        "leaves of the sun",
+        "leaves of the soul",
+        "chill of the mountain",
+        "leaves of the sun",
+        "whispers of the forest"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0418278490902133,
+          2.026631639203738,
+          2.9944594280375814,
+          5.937081083668467
+        ],
+        "error": [
+          -0.4024568772107835,
+          0.5508120329970971,
+          1.2336433685657517,
+          -1.3819985243520643
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.0152947620310386,
+          1.0313115734384692,
+          1.0325560639751556,
+          7.920837600555336
+        ],
+        "error": [
+          0.5793408192863587,
+          -0.4370499021037655,
+          -0.7222178469296474,
+          0.5799269297470522
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          5.5775837499967285,
+          0.025136112950151508,
+          1.0105375728041661,
+          5.386742564248953
+        ],
+        "error": [
+          1.0940190648454378,
+          -1.4258946084976118,
+          -0.7267673922061897,
+          1.058642935858363
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 2,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 8,
+    "c": 3,
+    "target": 0,
+    "messages": [
+      [
+        "Awaiting requests",
+        "Network connection broken",
+        "Processor too hot",
+        "Requests in queue",
+        "Processor too hot",
+        "Queue of requests",
+        "Link is down",
+        "Link is down",
+        "Queuing up requests",
+        "Memory close to full",
+        "Memory close to full",
+        "Processor overheating"
+      ],
+      [
+        "songs of the silent",
+        "shadowy secrets of the deep",
+        "songs of the silent",
+        "leaves of the sun",
+        "whispers of the forest",
+        "chill of the mountain",
+        "echoes of ancient leaves",
+        "leaves of memory",
+        "echoes of ancient leaves",
+        "leaves of the sun",
+        "leaves of the sun",
+        "chill of the mountain"
+      ],
+      [
+        "trumpet blares, a note that echoes through the hall",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "saxophone wags a tail, signaling a melody",
+        "drums pound, a heartbeat in the air",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          3.982899140641801,
+          2.0178788199493725,
+          3.0038934254285876,
+          2.995328613980238
+        ],
+        "error": [
+          2.5386144143408043,
+          0.5420592137427316,
+          1.243077365956758,
+          -4.323750994040293
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.001481460851945,
+          3.0017415475818563,
+          0.04539234123265039,
+          5.951384650333547
+        ],
+        "error": [
+          1.5655275181072652,
+          1.5333800720396216,
+          -1.7093815696721526,
+          -1.3895260204747366
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.492919527615086,
+          1.9991021573446939,
+          1.0139242629148308,
+          4.494054052125389
+        ],
+        "error": [
+          0.009354842463795698,
+          0.5480714358969305,
+          -0.723380702095525,
+          0.16595442373479852
+        ],
+        "direct": 3,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 3,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 9,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Link severed for network",
+        "Processor overheated",
+        "Link is down",
+        "Network connection broken",
+        "Processor temperature high",
+        "Network connection broken",
+        "Queue of requests",
+        "Link not available",
+        "Link severed for network",
+        "Link is down",
+        "Processor overheated",
+        "Memory close to full"
+      ],
+      [
+        "leaves of memory",
+        "branches of the sky",
+        "leaves of the soul",
+        "whispers of the forest",
+        "leaves of the sun",
+        "shadowy secrets of the deep",
+        "leaves of memory",
+        "rivers of network",
+        "leaves of the sun",
+        "whispers of the forest",
+        "rivers of network",
+        "songs of the silent"
+      ],
+      [
+        "saxophone wags a tail, signaling a melody",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "violin bows, weaving a graceful pattern",
+        "woodwind wail, seeking a harmonious silence",
+        "violin bows, weaving a graceful pattern",
+        "guitar strums, chords that sing softly",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "saxophone wags a tail, signaling a melody",
+        "piano softly plays, strings weep with anticipation",
+        "saxophone wags a tail, signaling a melody",
+        "guitar strums, chords that sing softly"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.04147075826976,
+          1.0407044747448557,
+          6.913039832470413,
+          3.0047849345149706
+        ],
+        "error": [
+          -0.4703532607716705,
+          -0.7653950026583318,
+          -0.5194890398093222,
+          1.755237303239325
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.032199210837151,
+          3.0014896633365584,
+          3.9821942937927965,
+          3.9841168320334948
+        ],
+        "error": [
+          -0.471383481473588,
+          1.2028435496034584,
+          -3.474454216217046,
+          2.7429941480871776
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0260710787366185,
+          6.93784282614837,
+          2.991532151534343,
+          1.0445539435806694
+        ],
+        "error": [
+          -0.38437573089343524,
+          5.144326159977466,
+          -4.460062150672531,
+          -0.2998882784114991
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 10,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Processor overheated",
+        "Memory nearly maxed",
+        "Link severed for network",
+        "Processor temperature high",
+        "Processor too hot",
+        "Link severed for network",
+        "Network connection broken",
+        "Link severed for network",
+        "Memory nearly maxed",
+        "Link not available",
+        "Processor overheated",
+        "Processor temperature high"
+      ],
+      [
+        "rivers of network",
+        "songs of the silent",
+        "leaves of the sun",
+        "chill of the mountain",
+        "leaves of the soul",
+        "chill of the mountain",
+        "echoes of ancient leaves",
+        "whispers of the forest",
+        "whispers of the forest",
+        "rivers of network",
+        "chill of the mountain",
+        "embrace of the wind"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "brass swell, crescendo to a climax",
+        "guitar strums, chords that sing softly",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.06360813812806321,
+          2.0236081381280635,
+          4.946601606647847,
+          4.966182117096026
+        ],
+        "error": [
+          -1.3806765881729337,
+          0.5477885319214226,
+          3.1857855471760175,
+          -2.352897490924505
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0320443325244442,
+          2.0176106032737815,
+          2.9985559485113225,
+          5.951789115690452
+        ],
+        "error": [
+          -0.40390961022023575,
+          0.5492491277315468,
+          1.2437820376065194,
+          -1.389121555117832
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          4.091415004850964,
+          0.0313046800877902,
+          3.9687742664624848,
+          3.9085060485987606
+        ],
+        "error": [
+          -0.39214968030032704,
+          -1.419726041359973,
+          2.2314693014521287,
+          -0.41959357979182954
+        ],
+        "direct": 0,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 11,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Processor temperature high",
+        "Memory close to full",
+        "Awaiting requests",
+        "Processor temperature high",
+        "Awaiting requests",
+        "Processor overheated",
+        "Processor temperature high",
+        "Memory close to full",
+        "Processor temperature high",
+        "Processor too hot",
+        "Processor overheating",
+        "Processor overheated"
+      ],
+      [
+        "whispers of silent trees",
+        "chill of the mountain",
+        "chill of the mountain",
+        "whispers of the forest",
+        "chill of the mountain",
+        "whispers of the forest",
+        "rivers of network",
+        "embrace of the wind",
+        "whispers of the forest",
+        "leaves of the sun",
+        "whispers of the forest",
+        "leaves of the sun"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "violin bows, weaving a graceful pattern",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "drums pound, a heartbeat in the air"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.02441628171388,
+          2.0138375003081226,
+          0.05981451180237532,
+          7.901931706175621
+        ],
+        "error": [
+          0.5801315554128834,
+          0.5380178941014817,
+          -1.7010015476694542,
+          0.5828520981550902
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0314990901827399,
+          1.032590528455842,
+          1.0305341053467874,
+          8.905376276014632
+        ],
+        "error": [
+          -0.40445485256194,
+          -0.43577094708639263,
+          -0.7242398055580157,
+          1.5644656052063484
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          4.598531746527217,
+          1.9980879128523148,
+          1.0141726446850778,
+          4.389207695935391
+        ],
+        "error": [
+          0.1149670613759266,
+          0.5470571914045514,
+          -0.723132320325278,
+          0.061108067544800804
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 1,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 12,
+    "c": 0,
+    "target": 0,
+    "messages": [
+      [
+        "Queue of requests",
+        "Requests in queue",
+        "Requests in queue",
+        "Queue of requests",
+        "Queue of requests",
+        "Awaiting requests",
+        "Link severed for network",
+        "Requests in queue",
+        "Awaiting requests",
+        "Awaiting requests",
+        "Queuing up requests",
+        "Memory close to full"
+      ],
+      [
+        "leaves of the soul",
+        "echoes of ancient leaves",
+        "leaves of memory",
+        "whispers of silent trees",
+        "embrace of the wind",
+        "chill of the mountain",
+        "echoes of ancient leaves",
+        "leaves of memory",
+        "leaves of the soul",
+        "shadowy secrets of the deep",
+        "shadowy secrets of the deep",
+        "whispers of silent trees"
+      ],
+      [
+        "piano softly plays, strings weep with anticipation",
+        "guitar strums, chords that sing softly",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          9.8614235195011,
+          1.0396384194927772,
+          1.0363111357662191,
+          0.06262692523990365
+        ],
+        "error": [
+          2.7133362192736508,
+          -0.46181996233911726,
+          -0.49391525850239315,
+          -1.7576009984321386
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          5.95420872750753,
+          2.9985194198076988,
+          2.017716838642141,
+          1.02955501404263
+        ],
+        "error": [
+          -1.2148531275342487,
+          1.5043938195318252,
+          0.4953404486653288,
+          -0.784881140662909
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          5.519591190050805,
+          0.026241215057554865,
+          1.0077226965390367,
+          5.446444898352603
+        ],
+        "error": [
+          0.9148104178342722,
+          -1.4510464351386918,
+          -0.4979218683187294,
+          1.0341578856231468
+        ],
+        "direct": 0,
+        "residual": 3,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 13,
+    "c": 0,
+    "target": 1,
+    "messages": [
+      [
+        "Processor too hot",
+        "Awaiting requests",
+        "Queue of requests",
+        "Awaiting requests",
+        "Awaiting requests",
+        "Memory usage high",
+        "Processor overheating",
+        "Queue of requests",
+        "Memory approaching full",
+        "Awaiting requests",
+        "Memory close to full",
+        "Memory approaching full"
+      ],
+      [
+        "shadowy secrets of the deep",
+        "echoes of ancient leaves",
+        "shadowy secrets of the deep",
+        "echoes of ancient leaves",
+        "echoes of ancient leaves",
+        "branches of the sky",
+        "echoes of ancient leaves",
+        "whispers of silent trees",
+        "echoes of ancient leaves",
+        "shadowy secrets of the deep",
+        "chill of the mountain",
+        "shadowy secrets of the deep"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "violin bows, weaving a graceful pattern",
+        "woodwind wail, seeking a harmonious silence",
+        "trumpet blares, a note that echoes through the hall",
+        "brass swell, crescendo to a climax",
+        "saxophone wags a tail, signaling a melody",
+        "piano softly plays, strings weep with anticipation",
+        "drums pound, a heartbeat in the air",
+        "piano softly plays, strings weep with anticipation",
+        "violin bows, weaving a graceful pattern",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          5.945077691685253,
+          3.9815357374200766,
+          0.06031859630668869,
+          2.0130679745879814
+        ],
+        "error": [
+          -1.2030096085421969,
+          2.480077355588182,
+          -1.4699077979619235,
+          0.19284005091593914
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          9.896953576326121,
+          0.045247869237438954,
+          1.0282987166950663,
+          1.029499837741376
+        ],
+        "error": [
+          2.727891721284342,
+          -1.4488777310384346,
+          -0.494077673281746,
+          -0.784936316964163
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.5599883341996477,
+          3.97250510855692,
+          1.0176302444300882,
+          3.4498763128133443
+        ],
+        "error": [
+          -1.0447924380168847,
+          2.495217458360673,
+          -0.4880143204276779,
+          -0.9624106999161115
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 14,
+    "c": 2,
+    "target": 2,
+    "messages": [
+      [
+        "Link severed for network",
+        "Link is down",
+        "Memory approaching full",
+        "Link is down",
+        "Network connection broken",
+        "Memory usage high",
+        "Processor overheated",
+        "Requests in queue",
+        "Network connection broken",
+        "Network connection broken",
+        "Network connection broken",
+        "Processor temperature high"
+      ],
+      [
+        "leaves of the soul",
+        "songs of the silent",
+        "leaves of memory",
+        "leaves of the soul",
+        "branches of the sky",
+        "rivers of network",
+        "rivers of network",
+        "rivers of network",
+        "branches of the sky",
+        "rivers of network",
+        "rivers of network",
+        "leaves of the soul"
+      ],
+      [
+        "bass thumps, a rhythmic pulse that keeps time",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "guitar strums, chords that sing softly",
+        "woodwind wail, seeking a harmonious silence",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "drums pound, a heartbeat in the air"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.038516252547409,
+          2.021971538657562,
+          6.91886864868928,
+          2.020643560105751
+        ],
+        "error": [
+          -0.4733077664940215,
+          0.2158720612543743,
+          -0.5136602235904553,
+          0.7710959288301051
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          0.047627401415390895,
+          2.0178654966534864,
+          9.886879700515733,
+          0.047627401415390895
+        ],
+        "error": [
+          -1.4559552908953481,
+          0.21921938292038634,
+          2.43023119050589,
+          -1.1934952825309262
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          3.0068741266163888,
+          1.0192829575182878,
+          4.957902035243061,
+          3.015940880622263
+        ],
+        "error": [
+          1.596427316986335,
+          -0.7742337086526161,
+          -2.493692266963813,
+          1.6714986586300946
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 15,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Link is down",
+        "Processor temperature high",
+        "Processor too hot",
+        "Link not available",
+        "Processor temperature high",
+        "Network connection broken",
+        "Awaiting requests",
+        "Link severed for network",
+        "Link is down",
+        "Processor temperature high",
+        "Processor overheating",
+        "Memory usage high"
+      ],
+      [
+        "chill of the mountain",
+        "whispers of silent trees",
+        "chill of the mountain",
+        "chill of the mountain",
+        "chill of the mountain",
+        "chill of the mountain",
+        "leaves of the sun",
+        "chill of the mountain",
+        "chill of the mountain",
+        "whispers of the forest",
+        "leaves of the sun",
+        "chill of the mountain"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.042514186312997,
+          1.042514186312997,
+          4.953733085666503,
+          4.961238541707503
+        ],
+        "error": [
+          -0.40177053998799983,
+          -0.4333054198936439,
+          3.1929170261946735,
+          -2.3578410663130285
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0311512267830738,
+          0.04728025904113824,
+          0.04728025904113824,
+          10.874288255134648
+        ],
+        "error": [
+          -0.4048027159616061,
+          -1.4210812165010964,
+          -1.7074936518636648,
+          3.533377584326364
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          5.9546612138674595,
+          0.02380642562815627,
+          0.02380642562815627,
+          5.997725934876226
+        ],
+        "error": [
+          1.4710965287161688,
+          -1.427224295819607,
+          -1.7134985393821995,
+          1.669626306485636
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 2,
+      "oneStream": 2,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 16,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Link is down",
+        "Link severed for network",
+        "Memory usage high",
+        "Processor too hot",
+        "Processor too hot",
+        "Requests in queue",
+        "Link not available",
+        "Network connection broken",
+        "Network connection broken",
+        "Network connection broken",
+        "Network connection broken",
+        "Processor overheating"
+      ],
+      [
+        "rivers of network",
+        "leaves of the soul",
+        "songs of the silent",
+        "embrace of the wind",
+        "embrace of the wind",
+        "shadowy secrets of the deep",
+        "rivers of network",
+        "rivers of network",
+        "branches of the sky",
+        "rivers of network",
+        "songs of the silent",
+        "rivers of network"
+      ],
+      [
+        "piano softly plays, strings weep with anticipation",
+        "drums pound, a heartbeat in the air",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "guitar strums, chords that sing softly",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0411548211461998,
+          1.0436577263039721,
+          6.922357828664997,
+          2.992829623884832
+        ],
+        "error": [
+          -0.47066919789523065,
+          -0.7624417510992154,
+          -0.5101710436147382,
+          1.7432819926091865
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.032322296951363,
+          3.989394704337989,
+          6.931035328624957,
+          0.04724767008569129
+        ],
+        "error": [
+          -0.4712603953593759,
+          2.190748590604889,
+          -0.5256131813848857,
+          -1.1938750138606258
+        ],
+        "direct": 2,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.522934288448159,
+          1.0235031366771057,
+          5.941528278607358,
+          2.5120342962673785
+        ],
+        "error": [
+          1.1124874788181052,
+          -0.7700135294937982,
+          -1.5100660235995154,
+          1.16759207427521
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 17,
+    "c": 3,
+    "target": 1,
+    "messages": [
+      [
+        "Memory approaching full",
+        "Memory close to full",
+        "Processor overheating",
+        "Memory usage high",
+        "Memory usage high",
+        "Processor overheated",
+        "Memory close to full",
+        "Queue of requests",
+        "Processor overheated",
+        "Network connection broken",
+        "Processor too hot",
+        "Queuing up requests"
+      ],
+      [
+        "songs of the silent",
+        "leaves of memory",
+        "whispers of the forest",
+        "whispers of silent trees",
+        "leaves of memory",
+        "whispers of the forest",
+        "echoes of ancient leaves",
+        "whispers of silent trees",
+        "leaves of the sun",
+        "whispers of the forest",
+        "branches of the sky",
+        "whispers of the forest"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "violin bows, weaving a graceful pattern",
+        "drums pound, a heartbeat in the air",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0195076563015544,
+          4.962140351226742,
+          1.044706068999967,
+          3.9736459234717363
+        ],
+        "error": [
+          0.5752229300005576,
+          3.486320745020101,
+          -0.7161099904718626,
+          -3.345433684548795
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.0004588736820836,
+          3.00157477118648,
+          1.030260539279028,
+          4.967705815852408
+        ],
+        "error": [
+          1.5645049309374037,
+          1.5332132956442455,
+          -0.724513371625775,
+          -2.3732048549558753
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.123445246409929,
+          4.960840571386993,
+          1.0185919698864232,
+          2.8971222123166567
+        ],
+        "error": [
+          -1.3601194387413615,
+          3.50980984993923,
+          -0.7187129951239326,
+          -1.4309774160739335
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 0,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 18,
+    "c": 2,
+    "target": 2,
+    "messages": [
+      [
+        "Link is down",
+        "Network connection broken",
+        "Memory close to full",
+        "Link not available",
+        "Link severed for network",
+        "Processor temperature high",
+        "Link not available",
+        "Processor temperature high",
+        "Queuing up requests",
+        "Link not available",
+        "Memory approaching full",
+        "Network connection broken"
+      ],
+      [
+        "branches of the sky",
+        "rivers of network",
+        "leaves of the soul",
+        "branches of the sky",
+        "rivers of network",
+        "songs of the silent",
+        "rivers of network",
+        "shadowy secrets of the deep",
+        "whispers of the forest",
+        "branches of the sky",
+        "branches of the sky",
+        "branches of the sky"
+      ],
+      [
+        "drums pound, a heartbeat in the air",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "woodwind wail, seeking a harmonious silence",
+        "guitar strums, chords that sing softly",
+        "trumpet blares, a note that echoes through the hall",
+        "violin bows, weaving a graceful pattern",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "drums pound, a heartbeat in the air"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0394269126971032,
+          2.018224121235691,
+          6.916571478657459,
+          2.025777487409747
+        ],
+        "error": [
+          -0.4723971063443273,
+          0.2121246438325033,
+          -0.5159573936222763,
+          0.7762298561341012
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0337334217320238,
+          1.0347699059774633,
+          8.89883787742416,
+          1.0326587948663521
+        ],
+        "error": [
+          -0.4698492705787152,
+          -0.7638762077556367,
+          1.4421893674143176,
+          -0.20846388907996483
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.615270082079032,
+          2.0116616161576184,
+          6.929807183755742,
+          1.4432611180076087
+        ],
+        "error": [
+          0.20482327244897824,
+          0.21814494998671452,
+          -0.5217871184511322,
+          0.09881889601544014
+        ],
+        "direct": 2,
+        "residual": 1,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 1,
+      "hardLookup": 0,
+      "commonRelabel": 1,
+      "independentMaps": 2,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 19,
+    "c": 0,
+    "target": 3,
+    "messages": [
+      [
+        "Processor too hot",
+        "Requests in queue",
+        "Awaiting requests",
+        "Requests in queue",
+        "Processor too hot",
+        "Memory usage high",
+        "Awaiting requests",
+        "Requests in queue",
+        "Queuing up requests",
+        "Requests in queue",
+        "Queuing up requests",
+        "Requests in queue"
+      ],
+      [
+        "shadowy secrets of the deep",
+        "leaves of the soul",
+        "leaves of the sun",
+        "echoes of ancient leaves",
+        "shadowy secrets of the deep",
+        "shadowy secrets of the deep",
+        "whispers of silent trees",
+        "rivers of network",
+        "echoes of ancient leaves",
+        "leaves of the soul",
+        "whispers of silent trees",
+        "shadowy secrets of the deep"
+      ],
+      [
+        "guitar strums, chords that sing softly",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          8.881506828309455,
+          1.0418827110304698,
+          0.05958182607471819,
+          2.0170286345853565
+        ],
+        "error": [
+          1.7334195280820053,
+          -0.4595756708014247,
+          -1.470644568193894,
+          0.1968007109133143
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          7.924337226765026,
+          0.04528229106484509,
+          3.000602067074276,
+          1.029778415095853
+        ],
+        "error": [
+          0.755275371723247,
+          -1.4488433092110284,
+          1.4782256770974638,
+          -0.7846577396096859
+        ],
+        "direct": 0,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          4.20900528830053,
+          2.002921861652924,
+          1.9973663060973688,
+          3.7907065439491783
+        ],
+        "error": [
+          -0.3957754839160028,
+          0.5256342114566772,
+          0.49172174123960266,
+          -0.6215804687802775
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 3,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 20,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Link is down",
+        "Link not available",
+        "Memory nearly maxed",
+        "Link not available",
+        "Link is down",
+        "Link severed for network",
+        "Requests in queue",
+        "Link not available",
+        "Link is down",
+        "Network connection broken",
+        "Link not available",
+        "Memory close to full"
+      ],
+      [
+        "shadowy secrets of the deep",
+        "whispers of silent trees",
+        "leaves of the soul",
+        "chill of the mountain",
+        "rivers of network",
+        "branches of the sky",
+        "branches of the sky",
+        "leaves of the sun",
+        "leaves of the soul",
+        "leaves of the soul",
+        "rivers of network",
+        "leaves of the soul"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "guitar strums, chords that sing softly",
+        "drums pound, a heartbeat in the air",
+        "guitar strums, chords that sing softly",
+        "saxophone wags a tail, signaling a melody"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.042630338254204,
+          2.0198438527090974,
+          8.874693450580475,
+          0.06283235845622415
+        ],
+        "error": [
+          -0.46919368078722656,
+          0.21374437530590984,
+          1.4421645783007397,
+          -1.1867152728194217
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.0153368610884397,
+          0.046391266480832874,
+          7.92313251341495,
+          2.0151393590157776
+        ],
+        "error": [
+          0.5117541687777007,
+          -1.7522548472522672,
+          0.46648400340510765,
+          0.7740166750694606
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.549676162156365,
+          1.0227228938485968,
+          5.938687200013489,
+          2.4889137439815485
+        ],
+        "error": [
+          1.1392293525263113,
+          -0.7707937723223071,
+          -1.5129071021933846,
+          1.14447152198938
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 3,
+      "hardLookup": 0,
+      "commonRelabel": 3,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 21,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Link not available",
+        "Memory close to full",
+        "Memory approaching full",
+        "Awaiting requests",
+        "Memory close to full",
+        "Queue of requests",
+        "Memory usage high",
+        "Memory close to full",
+        "Memory approaching full",
+        "Requests in queue",
+        "Memory usage high",
+        "Processor temperature high"
+      ],
+      [
+        "branches of the sky",
+        "leaves of memory",
+        "songs of the silent",
+        "leaves of memory",
+        "rivers of network",
+        "leaves of memory",
+        "chill of the mountain",
+        "embrace of the wind",
+        "songs of the silent",
+        "songs of the silent",
+        "leaves of memory",
+        "chill of the mountain"
+      ],
+      [
+        "saxophone wags a tail, signaling a melody",
+        "trumpet blares, a note that echoes through the hall",
+        "trumpet blares, a note that echoes through the hall",
+        "violin bows, weaving a graceful pattern",
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody",
+        "violin bows, weaving a graceful pattern",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "violin bows, weaving a graceful pattern",
+        "saxophone wags a tail, signaling a melody",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.999883078133002,
+          6.917547450176379,
+          1.0398044153994717,
+          1.0427650562911472
+        ],
+        "error": [
+          1.2004375950343784,
+          -0.3765372069442803,
+          -0.327445620644339,
+          -0.4964547674457589
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          0.04643388919305213,
+          7.926237565049359,
+          2.012390719556662,
+          2.014937826200926
+        ],
+        "error": [
+          -1.7471681220781214,
+          0.6114922266133505,
+          0.6532735048251428,
+          0.48240239063962487
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 1
+      },
+      {
+        "raw": [
+          1.4601219388972482,
+          8.905348469022542,
+          0.039713775631942116,
+          1.5948158164482689
+        ],
+        "error": [
+          -0.23305773144487807,
+          1.5967585744652366,
+          -1.3132080315420318,
+          -0.05049281147832696
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 0,
+      "hardLookup": 1,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 0,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 22,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Link severed for network",
+        "Link severed for network",
+        "Awaiting requests",
+        "Processor too hot",
+        "Link severed for network",
+        "Link is down",
+        "Link severed for network",
+        "Processor temperature high",
+        "Link severed for network",
+        "Awaiting requests",
+        "Network connection broken",
+        "Link not available"
+      ],
+      [
+        "whispers of the forest",
+        "chill of the mountain",
+        "leaves of the sun",
+        "leaves of the soul",
+        "chill of the mountain",
+        "leaves of the sun",
+        "leaves of the sun",
+        "chill of the mountain",
+        "rivers of network",
+        "chill of the mountain",
+        "leaves of the soul",
+        "whispers of silent trees"
+      ],
+      [
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "violin bows, weaving a graceful pattern",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0307535066990177,
+          0.06615173678751318,
+          7.875460994780983,
+          2.0276337617324875
+        ],
+        "error": [
+          0.5864687803980209,
+          -1.4096678694191276,
+          6.114644935309154,
+          -5.291445846288044
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0304492202769011,
+          0.04657825253496552,
+          3.0018980285443964,
+          7.921074498643737
+        ],
+        "error": [
+          -0.4055047224677788,
+          -1.4217832230072691,
+          1.2471241176395933,
+          0.5801638278354533
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          5.095402036198113,
+          1.0115738723346313,
+          1.0119105726713316,
+          4.8811135187959245
+        ],
+        "error": [
+          0.6118373510468222,
+          -0.4394568491131321,
+          -0.7253943923390243,
+          0.5530138904053343
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 23,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Link not available",
+        "Processor overheated",
+        "Awaiting requests",
+        "Processor overheated",
+        "Processor too hot",
+        "Processor too hot",
+        "Memory nearly maxed",
+        "Processor too hot",
+        "Memory nearly maxed",
+        "Processor too hot",
+        "Processor overheated",
+        "Link not available"
+      ],
+      [
+        "whispers of silent trees",
+        "shadowy secrets of the deep",
+        "whispers of the forest",
+        "rivers of network",
+        "shadowy secrets of the deep",
+        "leaves of the sun",
+        "leaves of the sun",
+        "leaves of the sun",
+        "chill of the mountain",
+        "whispers of the forest",
+        "leaves of the sun",
+        "chill of the mountain"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "saxophone wags a tail, signaling a melody",
+        "piano softly plays, strings weep with anticipation",
+        "violin bows, weaving a graceful pattern",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "trumpet blares, a note that echoes through the hall",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0437282695625043,
+          2.021427384606753,
+          2.021023344202712,
+          6.91382100162803
+        ],
+        "error": [
+          -0.4005564567384925,
+          0.5456077784001123,
+          0.2602072847308825,
+          -0.40525860639250144
+        ],
+        "direct": 3,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.0011665620954875,
+          0.04714634062220832,
+          1.0300523235281913,
+          7.921634773754112
+        ],
+        "error": [
+          1.5652126193508076,
+          -1.4212151349200264,
+          -0.7247215873766117,
+          0.5807241029458288
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.067467141461542,
+          2.9857014687061794,
+          1.015891364096662,
+          3.930940025735617
+        ],
+        "error": [
+          -0.41609754368974894,
+          1.534670747258416,
+          -0.7214136009136938,
+          -0.3971596026549733
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 24,
+    "c": 1,
+    "target": 0,
+    "messages": [
+      [
+        "Memory usage high",
+        "Awaiting requests",
+        "Memory close to full",
+        "Link is down",
+        "Memory close to full",
+        "Queue of requests",
+        "Link not available",
+        "Requests in queue",
+        "Awaiting requests",
+        "Requests in queue",
+        "Link is down",
+        "Queue of requests"
+      ],
+      [
+        "songs of the silent",
+        "embrace of the wind",
+        "embrace of the wind",
+        "whispers of the forest",
+        "shadowy secrets of the deep",
+        "whispers of silent trees",
+        "songs of the silent",
+        "songs of the silent",
+        "whispers of silent trees",
+        "rivers of network",
+        "leaves of memory",
+        "songs of the silent"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "drums pound, a heartbeat in the air",
+        "saxophone wags a tail, signaling a melody",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          5.941310816271868,
+          2.9978814046703484,
+          2.9992502478489342,
+          0.061557531208849006
+        ],
+        "error": [
+          4.141865333173245,
+          -4.296203252450311,
+          1.6320002118051236,
+          -1.4776622925280571
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.9982618658852855,
+          6.943941544137246,
+          1.0283512864417257,
+          1.0294453035357432
+        ],
+        "error": [
+          1.204659854614112,
+          -0.3708037942987623,
+          -0.3307659282897937,
+          -0.5030901320255581
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.59821608996156,
+          1.9990348825492843,
+          1.0138569881194215,
+          4.388892039369734
+        ],
+        "error": [
+          2.9050364196194334,
+          -5.309555012008021,
+          -0.33906481905455244,
+          2.7435834114431383
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 2,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 25,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Memory close to full",
+        "Memory nearly maxed",
+        "Link not available",
+        "Memory usage high",
+        "Link is down",
+        "Requests in queue",
+        "Link is down",
+        "Memory usage high",
+        "Memory approaching full",
+        "Link is down",
+        "Processor overheating",
+        "Processor too hot"
+      ],
+      [
+        "rivers of network",
+        "embrace of the wind",
+        "leaves of the soul",
+        "songs of the silent",
+        "embrace of the wind",
+        "embrace of the wind",
+        "branches of the sky",
+        "leaves of memory",
+        "leaves of the soul",
+        "leaves of the sun",
+        "whispers of the forest",
+        "branches of the sky"
+      ],
+      [
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "trumpet blares, a note that echoes through the hall",
+        "guitar strums, chords that sing softly",
+        "piano softly plays, strings weep with anticipation",
+        "trumpet blares, a note that echoes through the hall",
+        "drums pound, a heartbeat in the air",
+        "woodwind wail, seeking a harmonious silence",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0418597077336873,
+          4.964627373052466,
+          3.978701812996845,
+          2.014811106217001
+        ],
+        "error": [
+          -0.4699643113077432,
+          3.1585278956492786,
+          -3.45382705928289,
+          0.7652634749413552
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.0462392729402747,
+          4.9713645862234825,
+          4.96766074386496,
+          2.0147353969712825
+        ],
+        "error": [
+          -1.4573434193704642,
+          3.1727184724903825,
+          -2.4889877661448825,
+          0.7736127130249655
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.5701819097405325,
+          2.008065807606771,
+          4.958714631613259,
+          2.4630376510394383
+        ],
+        "error": [
+          1.1597351001104788,
+          0.21454914143586712,
+          -2.4928796705936147,
+          1.1185954290472697
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 0,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 26,
+    "c": 1,
+    "target": 2,
+    "messages": [
+      [
+        "Memory approaching full",
+        "Memory approaching full",
+        "Memory close to full",
+        "Memory usage high",
+        "Memory usage high",
+        "Memory usage high",
+        "Processor overheating",
+        "Network connection broken",
+        "Memory nearly maxed",
+        "Link not available",
+        "Memory usage high",
+        "Memory close to full"
+      ],
+      [
+        "embrace of the wind",
+        "leaves of memory",
+        "rivers of network",
+        "leaves of memory",
+        "leaves of the soul",
+        "rivers of network",
+        "embrace of the wind",
+        "branches of the sky",
+        "leaves of memory",
+        "leaves of memory",
+        "leaves of memory",
+        "embrace of the wind"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax",
+        "drums pound, a heartbeat in the air",
+        "violin bows, weaving a graceful pattern",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "guitar strums, chords that sing softly",
+        "saxophone wags a tail, signaling a melody",
+        "drums pound, a heartbeat in the air",
+        "piano softly plays, strings weep with anticipation",
+        "violin bows, weaving a graceful pattern",
+        "bass thumps, a rhythmic pulse that keeps time",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.059725474699917784,
+          8.884856764933435,
+          2.0216663116407547,
+          1.0337514487258916
+        ],
+        "error": [
+          -1.7397200083987057,
+          1.590772107812776,
+          0.654416275596944,
+          -0.5054683750110145
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.04735203787466238,
+          7.9228741765546955,
+          3.982421747695979,
+          0.04735203787466238
+        ],
+        "error": [
+          -1.7462499733965111,
+          0.6081288381186871,
+          2.6233045329644593,
+          -1.4851833976866389
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.1098075525035047,
+          2.992585953524022,
+          4.961291786882997,
+          1.936314707089477
+        ],
+        "error": [
+          0.41662788216137847,
+          -4.3160039410332836,
+          3.608369979709023,
+          0.29100607916288124
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 27,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Processor temperature high",
+        "Processor temperature high",
+        "Processor overheating",
+        "Processor overheating",
+        "Processor overheating",
+        "Processor temperature high",
+        "Processor overheating",
+        "Memory approaching full",
+        "Link severed for network",
+        "Processor overheating",
+        "Processor overheated",
+        "Processor too hot"
+      ],
+      [
+        "leaves of the soul",
+        "leaves of the sun",
+        "whispers of the forest",
+        "rivers of network",
+        "chill of the mountain",
+        "chill of the mountain",
+        "shadowy secrets of the deep",
+        "rivers of network",
+        "whispers of the forest",
+        "leaves of the sun",
+        "leaves of the sun",
+        "whispers of the forest"
+      ],
+      [
+        "brass swell, crescendo to a climax",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "guitar strums, chords that sing softly",
+        "guitar strums, chords that sing softly",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.06726690135012045,
+          1.0482192823025014,
+          1.040951111876436,
+          9.84356270447094
+        ],
+        "error": [
+          -1.3770178249508764,
+          -0.4276003239041395,
+          -0.7198649475953935,
+          2.5244830964504095
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.032303177283107,
+          0.04722855041743529,
+          2.9992474127811253,
+          7.921220859518332
+        ],
+        "error": [
+          -0.40365076546157286,
+          -1.4211329251247995,
+          1.2444735018763222,
+          0.5803101887100484
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          5.061359162330441,
+          0.02864708812752311,
+          1.9916100510904862,
+          4.9183836984515485
+        ],
+        "error": [
+          0.5777944771791503,
+          -1.4223836333202402,
+          0.25430508608013036,
+          0.5902840700609584
+        ],
+        "direct": 0,
+        "residual": 3,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 0,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 28,
+    "c": 0,
+    "target": 0,
+    "messages": [
+      [
+        "Queue of requests",
+        "Awaiting requests",
+        "Awaiting requests",
+        "Requests in queue",
+        "Processor temperature high",
+        "Link not available",
+        "Queue of requests",
+        "Awaiting requests",
+        "Network connection broken",
+        "Requests in queue",
+        "Queuing up requests",
+        "Processor overheating"
+      ],
+      [
+        "echoes of ancient leaves",
+        "echoes of ancient leaves",
+        "whispers of silent trees",
+        "shadowy secrets of the deep",
+        "whispers of silent trees",
+        "whispers of silent trees",
+        "shadowy secrets of the deep",
+        "shadowy secrets of the deep",
+        "echoes of ancient leaves",
+        "whispers of silent trees",
+        "whispers of silent trees",
+        "whispers of silent trees"
+      ],
+      [
+        "violin bows, weaving a graceful pattern",
+        "brass swell, crescendo to a climax",
+        "guitar strums, chords that sing softly",
+        "guitar strums, chords that sing softly",
+        "woodwind wail, seeking a harmonious silence",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "saxophone wags a tail, signaling a melody",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "bass thumps, a rhythmic pulse that keeps time"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          7.901234269599962,
+          0.06001343291452385,
+          2.021954269855361,
+          2.016798027630153
+        ],
+        "error": [
+          0.7531469693725121,
+          -1.4414449489173706,
+          0.4917278755867489,
+          0.1965701039581107
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          11.861228569634298,
+          0.04625714345523434,
+          0.04625714345523434,
+          0.04625714345523434
+        ],
+        "error": [
+          4.692166714592519,
+          -1.4478684568206392,
+          -1.476119246521578,
+          -1.7681790112503046
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.6335545250522947,
+          2.0031825544318753,
+          2.9824465238964306,
+          3.3808163966194003
+        ],
+        "error": [
+          -0.9712262471642377,
+          0.5258949042356287,
+          1.4768019590386645,
+          -1.0314706161100555
+        ],
+        "direct": 0,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 29,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Processor too hot",
+        "Memory close to full",
+        "Memory approaching full",
+        "Memory usage high",
+        "Processor overheating",
+        "Queue of requests",
+        "Memory nearly maxed",
+        "Memory nearly maxed",
+        "Memory approaching full",
+        "Memory nearly maxed",
+        "Memory nearly maxed",
+        "Network connection broken"
+      ],
+      [
+        "embrace of the wind",
+        "leaves of the sun",
+        "leaves of the soul",
+        "songs of the silent",
+        "whispers of the forest",
+        "embrace of the wind",
+        "embrace of the wind",
+        "leaves of memory",
+        "embrace of the wind",
+        "leaves of memory",
+        "embrace of the wind",
+        "leaves of memory"
+      ],
+      [
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody",
+        "violin bows, weaving a graceful pattern",
+        "guitar strums, chords that sing softly",
+        "saxophone wags a tail, signaling a melody",
+        "violin bows, weaving a graceful pattern",
+        "violin bows, weaving a graceful pattern",
+        "saxophone wags a tail, signaling a melody",
+        "woodwind wail, seeking a harmonious silence",
+        "trumpet blares, a note that echoes through the hall",
+        "saxophone wags a tail, signaling a melody",
+        "trumpet blares, a note that echoes through the hall"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0393059891989485,
+          7.902745352534559,
+          1.0436710685640282,
+          2.0142775897024636
+        ],
+        "error": [
+          -0.7601394938996751,
+          0.6086606954139002,
+          -0.32357896747978243,
+          0.4750577659655575
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.04549822146250416,
+          8.908802315029757,
+          1.031705118014228,
+          2.0139943454935114
+        ],
+        "error": [
+          -1.7481037898086693,
+          1.5940569765937482,
+          -0.3274120967172913,
+          0.4814589099322102
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.5534787188729767,
+          9.893931418503362,
+          1.0255262380903079,
+          0.5270636245333541
+        ],
+        "error": [
+          -1.1397009514691496,
+          2.585341523946057,
+          -0.32739556908366607,
+          -1.1182450033932416
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 30,
+    "c": 0,
+    "target": 2,
+    "messages": [
+      [
+        "Processor temperature high",
+        "Processor overheated",
+        "Queuing up requests",
+        "Requests in queue",
+        "Requests in queue",
+        "Queuing up requests",
+        "Queuing up requests",
+        "Requests in queue",
+        "Memory approaching full",
+        "Requests in queue",
+        "Requests in queue",
+        "Requests in queue"
+      ],
+      [
+        "echoes of ancient leaves",
+        "branches of the sky",
+        "branches of the sky",
+        "whispers of silent trees",
+        "shadowy secrets of the deep",
+        "whispers of silent trees",
+        "rivers of network",
+        "leaves of the soul",
+        "branches of the sky",
+        "branches of the sky",
+        "branches of the sky",
+        "leaves of the soul"
+      ],
+      [
+        "saxophone wags a tail, signaling a melody",
+        "woodwind wail, seeking a harmonious silence",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation",
+        "drums pound, a heartbeat in the air",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "trumpet blares, a note that echoes through the hall",
+        "drums pound, a heartbeat in the air",
+        "trumpet blares, a note that echoes through the hall",
+        "woodwind wail, seeking a harmonious silence",
+        "piano softly plays, strings weep with anticipation"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          8.876496492013732,
+          1.0411609941782354,
+          0.0602086132258546,
+          2.0221339005821766
+        ],
+        "error": [
+          1.728409191786283,
+          -0.46029738765365913,
+          -1.4700177810427577,
+          0.20190597691013434
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.9860993532203746,
+          0.047775544494019766,
+          7.918349557791587,
+          0.047775544494019766
+        ],
+        "error": [
+          -3.1829625018214043,
+          -1.4463500557818538,
+          6.395973167814775,
+          -1.7666606102115192
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          3.513264494742399,
+          2.9884615856023697,
+          2.002357765246581,
+          3.4959161544086506
+        ],
+        "error": [
+          -1.0915162774741334,
+          1.511173935406123,
+          0.49671320038881506,
+          -0.9163708583208052
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 31,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Queuing up requests",
+        "Queuing up requests",
+        "Processor temperature high",
+        "Memory usage high",
+        "Processor temperature high",
+        "Processor overheated",
+        "Processor too hot",
+        "Processor temperature high",
+        "Queuing up requests",
+        "Processor temperature high",
+        "Awaiting requests",
+        "Queue of requests"
+      ],
+      [
+        "leaves of the sun",
+        "whispers of the forest",
+        "shadowy secrets of the deep",
+        "whispers of the forest",
+        "shadowy secrets of the deep",
+        "whispers of the forest",
+        "chill of the mountain",
+        "whispers of the forest",
+        "whispers of the forest",
+        "leaves of the sun",
+        "leaves of the sun",
+        "chill of the mountain"
+      ],
+      [
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "piano softly plays, strings weep with anticipation",
+        "guitar strums, chords that sing softly",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "woodwind wail, seeking a harmonious silence",
+        "guitar strums, chords that sing softly",
+        "piano softly plays, strings weep with anticipation",
+        "brass swell, crescendo to a climax",
+        "brass swell, crescendo to a climax"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          4.955377637391058,
+          1.04009985961328,
+          0.05779897465752783,
+          5.946723528338134
+        ],
+        "error": [
+          3.511092911090061,
+          -0.4357197465933609,
+          -1.7030170848143018,
+          -1.3723560796823975
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.017113863023283,
+          0.04696460929193986,
+          0.04696460929193986,
+          9.888956918392836
+        ],
+        "error": [
+          0.5811599202786033,
+          -1.421396866250295,
+          -1.7078093016128633,
+          2.5480462475845522
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          4.977089514328106,
+          0.029138076108054727,
+          1.9921010390710179,
+          5.001671370492822
+        ],
+        "error": [
+          0.49352482917681506,
+          -1.4218926453397087,
+          0.25479607406066207,
+          0.673571742102232
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 3,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  }
+]

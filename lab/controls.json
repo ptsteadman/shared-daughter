@@ -1,0 +1,48 @@
+{
+  "before": {
+    "all": {
+      "n": 4096,
+      "raw": 1663,
+      "error": 3258,
+      "likelihood": 3263,
+      "joint": 3788
+    },
+    "same": {
+      "n": 1024,
+      "raw": 1018,
+      "error": 631,
+      "likelihood": 751,
+      "joint": 928
+    },
+    "different": {
+      "n": 3072,
+      "raw": 645,
+      "error": 2627,
+      "likelihood": 2512,
+      "joint": 2860
+    }
+  },
+  "after": {
+    "all": {
+      "n": 4096,
+      "raw": 1626,
+      "error": 3446,
+      "likelihood": 3535,
+      "joint": 3844
+    },
+    "same": {
+      "n": 1024,
+      "raw": 1024,
+      "error": 698,
+      "likelihood": 821,
+      "joint": 938
+    },
+    "different": {
+      "n": 3072,
+      "raw": 602,
+      "error": 2748,
+      "likelihood": 2714,
+      "joint": 2906
+    }
+  }
+}

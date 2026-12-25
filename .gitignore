@@ -1,0 +1,9 @@
+snapshot/index.html
+snapshot/meta.json
+snapshot/worker.cjs
+*.f32
+*.gguf
+*.key
+.env*
+.DS_Store
+node_modules/

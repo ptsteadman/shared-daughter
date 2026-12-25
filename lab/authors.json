@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "events": [
+    "requests waiting in a queue",
+    "memory nearly full",
+    "network link down",
+    "processor overheating"
+  ],
+  "styles": [
+    "harbor pilot writing a logbook",
+    "poet describing a forest",
+    "musician describing a rehearsal"
+  ],
+  "turns": [
+    {
+      "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a harbor pilot writing a logbook. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+      "seed": 6020,
+      "max_tokens": 350,
+      "temperature": 0.8,
+      "reply": "```json\n[\n    [\"Queuing up requests\", \"Memory nearly maxed\", \"Link severed for network\", \"Processor overheated\"],\n    [\"Queue of requests\", \"Memory close to full\", \"Network connection broken\", \"Processor temperature high\"],\n    [\"Awaiting requests\", \"Memory usage high\", \"Link is down\", \"Processor overheating\"],\n    [\"Requests in queue\", \"Memory approaching full\", \"Link not available\", \"Processor too hot\"]\n]"
+    },
+    {
+      "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a poet describing a forest. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+      "seed": 6021,
+      "max_tokens": 350,
+      "temperature": 0.8,
+      "reply": "```json\n[\n  [\n    \"whispers of silent trees\",\n    \"shadowy secrets of the deep\",\n    \"echoes of ancient leaves\"\n  ],\n  [\n    \"leaves of memory\",\n    \"embrace of the wind\",\n    \"songs of the silent\"\n  ],\n  [\n    \"rivers of network\",\n    \"branches of the sky\",\n    \"leaves of the soul\"\n  ],\n  [\n    \"whispers of the forest\",\n    \"leaves of the sun\",\n    \"chill of the mountain\"\n  ]\n]\n```"
+    },
+    {
+      "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a musician describing a rehearsal. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+      "seed": 6022,
+      "max_tokens": 350,
+      "temperature": 0.8,
+      "reply": "```json\n[\n    [\n        \"piano softly plays, strings weep with anticipation\",\n        \"woodwind wail, seeking a harmonious silence\",\n        \"brass swell, crescendo to a climax\",\n    ],\n    [\n        \"saxophone wags a tail, signaling a melody\",\n        \"violin bows, weaving a graceful pattern\",\n        \"trumpet blares, a note that echoes through the hall\",\n    ],\n    [\n        \"drums pound, a heartbeat in the air\",\n        \"guitar strums, chords that sing softly\",\n        \"bass thumps, a rhythmic pulse that keeps time\",\n    ],\n    [\n        \"piano softly plays, strings weep with anticipation\",\n        \"woodwind wail, seeking a harmonious silence\",\n        \"brass swell, crescendo to a climax\",\n    ]\n]\n```"
+    }
+  ]
+}

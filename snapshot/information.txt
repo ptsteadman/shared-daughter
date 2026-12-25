@@ -1,0 +1,14 @@
+{
+  masked: false,
+  expectedAcc: 0.20842934112246367,
+  marginalBits: 6.872400758005538,
+  matchedBits: 6.041315927251535,
+  information: 0.8310848307540031
+}
+{
+  masked: true,
+  expectedAcc: 0.19269193386839453,
+  marginalBits: 6.683389265774075,
+  matchedBits: 5.927875761025654,
+  information: 0.7555135047484205
+}

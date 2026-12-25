@@ -1,0 +1,18 @@
+{
+  condition: 'error',
+  valid: 96,
+  agreed: 33,
+  turns: 96,
+  correct: 9,
+  oracle: 20,
+  trials: 32
+}
+{
+  condition: 'raw',
+  valid: 96,
+  agreed: 47,
+  turns: 96,
+  correct: 8,
+  oracle: 19,
+  trials: 32
+}

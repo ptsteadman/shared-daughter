@@ -1,0 +1,59 @@
+{
+  begin: 0,
+  end: 32,
+  mask: false,
+  right: 362,
+  accuracy: 0.70703125,
+  countAccuracy: 0.611328125,
+  ties: 224
+}
+{
+  begin: 64,
+  end: 96,
+  mask: false,
+  right: 260,
+  accuracy: 0.5078125,
+  countAccuracy: 0.53125,
+  ties: 278
+}
+{
+  begin: 127,
+  end: 159,
+  mask: false,
+  right: 255,
+  accuracy: 0.498046875,
+  countAccuracy: 0.5419921875,
+  ties: 275
+}
+{
+  begin: 127,
+  end: 159,
+  mask: true,
+  right: 251,
+  accuracy: 0.490234375,
+  countAccuracy: 0.5,
+  ties: 512
+}
+{
+  begin: 63,
+  end: 127,
+  mask: false,
+  right: 255,
+  accuracy: 0.498046875,
+  countAccuracy: 0.55859375,
+  ties: 182
+}
+{
+  begin: 63,
+  end: 127,
+  mask: true,
+  right: 255,
+  accuracy: 0.498046875,
+  countAccuracy: 0.5,
+  ties: 512
+}
+matched suffix after 125 largest probability gap 0.0034201464131076442
+matched suffix after 126 largest probability gap 0.007895989232695026
+matched suffix after 127 largest probability gap 0
+matched suffix after 128 largest probability gap 0
+matched suffix after 159 largest probability gap 0

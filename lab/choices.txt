@@ -1,0 +1,14 @@
+{
+  method: 'error',
+  histogram: { A: 15, B: 0, C: 67, D: 14 },
+  ties: 3,
+  anyMaximum: 33,
+  changedArgmaxAfterRounding: 3
+}
+{
+  method: 'raw',
+  histogram: { A: 39, B: 0, C: 44, D: 13 },
+  ties: 3,
+  anyMaximum: 50,
+  changedArgmaxAfterRounding: 2
+}

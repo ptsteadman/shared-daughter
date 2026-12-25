@@ -1,0 +1,3 @@
+{ sub: '月', right: 122, wrong: 88, ties: 302, acc: 0.533203125 }
+{ sub: '花', right: 85, wrong: 111, ties: 316, acc: 0.474609375 }
+{ sub: 'both', right: 207, wrong: 199, ties: 618, acc: 0.50390625 }

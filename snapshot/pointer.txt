@@ -1,0 +1,5 @@
+{
+  '4': { pointer: 183, full: 177, top: 13, negative: 73, total: 256 },
+  '16': { pointer: 146, full: 128, top: 7, negative: 22, total: 256 },
+  '32': { pointer: 91, full: 75, top: 1, negative: 9, total: 256 }
+}

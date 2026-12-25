@@ -1,0 +1,8 @@
+plain 1 first char only, exact vs empirical frequency table 0.1875 0.19249674479166665
+plain 4 first char only, exact vs empirical frequency table 0.484375 0.30078125
+plain 8 first char only, exact vs empirical frequency table 0.671875 0.35416666666666663
+plain 17 first char only, exact vs empirical frequency table 0.8671875 0.5
+mask 1 first char only, exact vs empirical frequency table 0.2578125 0.192626953125
+mask 4 first char only, exact vs empirical frequency table 0.4453125 0.3515625
+mask 8 first char only, exact vs empirical frequency table 0.6171875 0.4296875
+mask 17 first char only, exact vs empirical frequency table 0.8359375 0.4921875

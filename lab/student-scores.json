@@ -1,0 +1,28 @@
+{
+  "params": 5184,
+  "scores": {
+    "48": {
+      "raw": 1024,
+      "residual": 1054,
+      "pooled": 1039,
+      "n": 4096
+    },
+    "384": {
+      "raw": 1635,
+      "residual": 2784,
+      "pooled": 3160,
+      "n": 4096
+    },
+    "1536": {
+      "raw": 1610,
+      "residual": 3188,
+      "pooled": 3570,
+      "n": 4096
+    }
+  },
+  "examples": [
+    "@0 awaiting requests <end> #0",
+    "@1 echoes of ancient leaves <end> #0",
+    "@2 piano softly plays, strings weep with anticipation <end> #0"
+  ]
+}

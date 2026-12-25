@@ -1,0 +1,1925 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "results": [
+    {
+      "t": 0,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.45\nB memory nearly full -0.76\nC network link down -1.5\nD processor overheating -1.19",
+      "seed": 12200,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 0,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.96\nB memory nearly full 1.04\nC network link down 5.94\nD processor overheating 0.06",
+      "seed": 12200,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 0,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.48\nB memory nearly full -0.76\nC network link down -1.51\nD processor overheating -0.21",
+      "seed": 12201,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 0,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.99\nB memory nearly full 1.03\nC network link down 5.95\nD processor overheating 1.03",
+      "seed": 12201,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 0,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.65\nB memory nearly full -1.76\nC network link down 0.47\nD processor overheating 0.64",
+      "seed": 12202,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 0,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.06\nB memory nearly full 0.04\nC network link down 7.92\nD processor overheating 1.98",
+      "seed": 12202,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 1,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.74\nB memory nearly full 0.6\nC network link down 0.66\nD processor overheating 0.48",
+      "seed": 12203,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 1,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.06\nB memory nearly full 7.9\nC network link down 2.02\nD processor overheating 2.02",
+      "seed": 12203,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 1,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.76\nB memory nearly full 1.6\nC network link down -0.33\nD processor overheating -0.5",
+      "seed": 12204,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 1,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 8.91\nC network link down 1.03\nD processor overheating 1.03",
+      "seed": 12204,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 1,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.39\nB memory nearly full -0.37\nC network link down -0.33\nD processor overheating 0.31",
+      "seed": 12205,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 1,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.09\nB memory nearly full 6.94\nC network link down 1.02\nD processor overheating 1.96",
+      "seed": 12205,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 2,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.22\nB memory nearly full 0.61\nC network link down -0.33\nD processor overheating -0.5",
+      "seed": 12206,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 2,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 7.91\nC network link down 1.04\nD processor overheating 1.04",
+      "seed": 12206,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 2,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.75\nB memory nearly full -1.36\nC network link down 4.59\nD processor overheating -1.49",
+      "seed": 12207,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 2,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 5.96\nC network link down 5.95\nD processor overheating 0.05",
+      "seed": 12207,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 2,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.43\nB memory nearly full 0.61\nC network link down -1.32\nD processor overheating 0.28",
+      "seed": 12208,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 2,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.12\nB memory nearly full 7.92\nC network link down 0.04\nD processor overheating 1.92",
+      "seed": 12208,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 3,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.76\nB memory nearly full -0.37\nC network link down -1.31\nD processor overheating 2.43",
+      "seed": 12209,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 3,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 6.93\nC network link down 0.06\nD processor overheating 3.97",
+      "seed": 12209,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 3,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.75\nB memory nearly full -1.36\nC network link down -0.33\nD processor overheating 3.44",
+      "seed": 12210,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 3,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 5.95\nC network link down 1.03\nD processor overheating 4.97",
+      "seed": 12210,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 3,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.43\nB memory nearly full -1.37\nC network link down -1.32\nD processor overheating 1.25",
+      "seed": 12211,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 3,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.12\nB memory nearly full 5.94\nC network link down 0.03\nD processor overheating 2.9",
+      "seed": 12211,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 4,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.47\nB memory nearly full -0.77\nC network link down -2.47\nD processor overheating 0.77",
+      "seed": 12212,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 4,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.98\nB memory nearly full 1.04\nC network link down 4.96\nD processor overheating 2.02",
+      "seed": 12212,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 4,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.47\nB memory nearly full 0.22\nC network link down -4.46\nD processor overheating 0.77",
+      "seed": 12213,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 4,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.97\nB memory nearly full 2.02\nC network link down 3\nD processor overheating 2.01",
+      "seed": 12213,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 4,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.19\nB memory nearly full -1.76\nC network link down -0.53\nD processor overheating 1.1",
+      "seed": 12214,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 4,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.6\nB memory nearly full 0.04\nC network link down 6.92\nD processor overheating 2.44",
+      "seed": 12214,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 5,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 2.18\nC network link down -3.46\nD processor overheating 1.75",
+      "seed": 12215,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 5,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 3.98\nC network link down 3.97\nD processor overheating 3",
+      "seed": 12215,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 5,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.5\nB memory nearly full 2.19\nC network link down -3.48\nD processor overheating -0.21",
+      "seed": 12216,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 5,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 3.99\nC network link down 3.98\nD processor overheating 1.03",
+      "seed": 12216,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 5,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.17\nB memory nearly full 1.2\nC network link down -1.5\nD processor overheating 0.13",
+      "seed": 12217,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 5,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.58\nB memory nearly full 2.99\nC network link down 5.95\nD processor overheating 1.48",
+      "seed": 12217,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 6,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.38\nB memory nearly full -0.43\nC network link down 3.19\nD processor overheating -1.38",
+      "seed": 12218,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 6,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.07\nB memory nearly full 1.04\nC network link down 4.95\nD processor overheating 5.94",
+      "seed": 12218,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 6,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.39\nB memory nearly full -0.44\nC network link down 4.19\nD processor overheating -2.37",
+      "seed": 12219,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 6,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 1.03\nC network link down 5.95\nD processor overheating 4.97",
+      "seed": 12219,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 6,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -3.43\nB memory nearly full 0.56\nC network link down 6.18\nD processor overheating -3.31",
+      "seed": 12220,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 6,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.05\nB memory nearly full 2.01\nC network link down 7.92\nD processor overheating 1.02",
+      "seed": 12220,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 7,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full 0.55\nC network link down 1.23\nD processor overheating -1.38",
+      "seed": 12221,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 7,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 2.03\nC network link down 2.99\nD processor overheating 5.94",
+      "seed": 12221,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 7,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.58\nB memory nearly full -0.44\nC network link down -0.72\nD processor overheating 0.58",
+      "seed": 12222,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 7,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 1.03\nC network link down 1.03\nD processor overheating 7.92",
+      "seed": 12222,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 7,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.09\nB memory nearly full -1.43\nC network link down -0.73\nD processor overheating 1.06",
+      "seed": 12223,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 7,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.58\nB memory nearly full 0.03\nC network link down 1.01\nD processor overheating 5.39",
+      "seed": 12223,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 8,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.54\nB memory nearly full 0.54\nC network link down 1.24\nD processor overheating -4.32",
+      "seed": 12224,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 8,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.98\nB memory nearly full 2.02\nC network link down 3\nD processor overheating 3",
+      "seed": 12224,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 8,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.57\nB memory nearly full 1.53\nC network link down -1.71\nD processor overheating -1.39",
+      "seed": 12225,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 8,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 3\nC network link down 0.05\nD processor overheating 5.95",
+      "seed": 12225,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 8,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.01\nB memory nearly full 0.55\nC network link down -0.72\nD processor overheating 0.17",
+      "seed": 12226,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 8,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.49\nB memory nearly full 2\nC network link down 1.01\nD processor overheating 4.49",
+      "seed": 12226,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 9,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full -0.77\nC network link down -0.52\nD processor overheating 1.76",
+      "seed": 12227,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 9,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 1.04\nC network link down 6.91\nD processor overheating 3",
+      "seed": 12227,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 9,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 1.2\nC network link down -3.47\nD processor overheating 2.74",
+      "seed": 12228,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 9,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 3\nC network link down 3.98\nD processor overheating 3.98",
+      "seed": 12228,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 9,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.38\nB memory nearly full 5.14\nC network link down -4.46\nD processor overheating -0.3",
+      "seed": 12229,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 9,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 6.94\nC network link down 2.99\nD processor overheating 1.04",
+      "seed": 12229,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 10,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.38\nB memory nearly full 0.55\nC network link down 3.19\nD processor overheating -2.35",
+      "seed": 12230,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 10,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.06\nB memory nearly full 2.02\nC network link down 4.95\nD processor overheating 4.97",
+      "seed": 12230,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 10,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full 0.55\nC network link down 1.24\nD processor overheating -1.39",
+      "seed": 12231,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 10,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 2.02\nC network link down 3\nD processor overheating 5.95",
+      "seed": 12231,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 10,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.39\nB memory nearly full -1.42\nC network link down 2.23\nD processor overheating -0.42",
+      "seed": 12232,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 10,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.09\nB memory nearly full 0.03\nC network link down 3.97\nD processor overheating 3.91",
+      "seed": 12232,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 11,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.58\nB memory nearly full 0.54\nC network link down -1.7\nD processor overheating 0.58",
+      "seed": 12233,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 11,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 2.01\nC network link down 0.06\nD processor overheating 7.9",
+      "seed": 12233,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 11,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full -0.44\nC network link down -0.72\nD processor overheating 1.56",
+      "seed": 12234,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 11,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 1.03\nC network link down 1.03\nD processor overheating 8.91",
+      "seed": 12234,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 11,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.11\nB memory nearly full 0.55\nC network link down -0.72\nD processor overheating 0.06",
+      "seed": 12235,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 11,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.6\nB memory nearly full 2\nC network link down 1.01\nD processor overheating 4.39",
+      "seed": 12235,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 12,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.71\nB memory nearly full -0.46\nC network link down -0.49\nD processor overheating -1.76",
+      "seed": 12236,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 12,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.86\nB memory nearly full 1.04\nC network link down 1.04\nD processor overheating 0.06",
+      "seed": 12236,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 12,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.21\nB memory nearly full 1.5\nC network link down 0.5\nD processor overheating -0.78",
+      "seed": 12237,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 12,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.95\nB memory nearly full 3\nC network link down 2.02\nD processor overheating 1.03",
+      "seed": 12237,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 12,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.91\nB memory nearly full -1.45\nC network link down -0.5\nD processor overheating 1.03",
+      "seed": 12238,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 12,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.52\nB memory nearly full 0.03\nC network link down 1.01\nD processor overheating 5.45",
+      "seed": 12238,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 13,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.2\nB memory nearly full 2.48\nC network link down -1.47\nD processor overheating 0.19",
+      "seed": 12239,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 13,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.95\nB memory nearly full 3.98\nC network link down 0.06\nD processor overheating 2.01",
+      "seed": 12239,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 13,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.73\nB memory nearly full -1.45\nC network link down -0.49\nD processor overheating -0.78",
+      "seed": 12240,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 13,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.9\nB memory nearly full 0.05\nC network link down 1.03\nD processor overheating 1.03",
+      "seed": 12240,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 13,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.04\nB memory nearly full 2.5\nC network link down -0.49\nD processor overheating -0.96",
+      "seed": 12241,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 13,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.56\nB memory nearly full 3.97\nC network link down 1.02\nD processor overheating 3.45",
+      "seed": 12241,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 14,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 0.22\nC network link down -0.51\nD processor overheating 0.77",
+      "seed": 12242,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 14,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 2.02\nC network link down 6.92\nD processor overheating 2.02",
+      "seed": 12242,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 14,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.46\nB memory nearly full 0.22\nC network link down 2.43\nD processor overheating -1.19",
+      "seed": 12243,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 14,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 2.02\nC network link down 9.89\nD processor overheating 0.05",
+      "seed": 12243,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 14,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.6\nB memory nearly full -0.77\nC network link down -2.49\nD processor overheating 1.67",
+      "seed": 12244,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 14,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.01\nB memory nearly full 1.02\nC network link down 4.96\nD processor overheating 3.02",
+      "seed": 12244,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 15,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full -0.43\nC network link down 3.19\nD processor overheating -2.36",
+      "seed": 12245,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 15,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 1.04\nC network link down 4.95\nD processor overheating 4.96",
+      "seed": 12245,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 15,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full -1.42\nC network link down -1.71\nD processor overheating 3.53",
+      "seed": 12246,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 15,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 0.05\nC network link down 0.05\nD processor overheating 10.87",
+      "seed": 12246,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 15,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.47\nB memory nearly full -1.43\nC network link down -1.71\nD processor overheating 1.67",
+      "seed": 12247,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 15,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.95\nB memory nearly full 0.02\nC network link down 0.02\nD processor overheating 6",
+      "seed": 12247,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 16,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full -0.76\nC network link down -0.51\nD processor overheating 1.74",
+      "seed": 12248,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 16,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 1.04\nC network link down 6.92\nD processor overheating 2.99",
+      "seed": 12248,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 16,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 2.19\nC network link down -0.53\nD processor overheating -1.19",
+      "seed": 12249,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 16,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 3.99\nC network link down 6.93\nD processor overheating 0.05",
+      "seed": 12249,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 16,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.11\nB memory nearly full -0.77\nC network link down -1.51\nD processor overheating 1.17",
+      "seed": 12250,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 16,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.52\nB memory nearly full 1.02\nC network link down 5.94\nD processor overheating 2.51",
+      "seed": 12250,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 17,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.58\nB memory nearly full 3.49\nC network link down -0.72\nD processor overheating -3.35",
+      "seed": 12251,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 17,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 4.96\nC network link down 1.04\nD processor overheating 3.97",
+      "seed": 12251,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 17,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.56\nB memory nearly full 1.53\nC network link down -0.72\nD processor overheating -2.37",
+      "seed": 12252,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 17,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 3\nC network link down 1.03\nD processor overheating 4.97",
+      "seed": 12252,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 17,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.36\nB memory nearly full 3.51\nC network link down -0.72\nD processor overheating -1.43",
+      "seed": 12253,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 17,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.12\nB memory nearly full 4.96\nC network link down 1.02\nD processor overheating 2.9",
+      "seed": 12253,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 18,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 0.21\nC network link down -0.52\nD processor overheating 0.78",
+      "seed": 12254,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 18,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 2.02\nC network link down 6.92\nD processor overheating 2.03",
+      "seed": 12254,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 18,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full -0.76\nC network link down 1.44\nD processor overheating -0.21",
+      "seed": 12255,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 18,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 1.03\nC network link down 8.9\nD processor overheating 1.03",
+      "seed": 12255,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 18,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.2\nB memory nearly full 0.22\nC network link down -0.52\nD processor overheating 0.1",
+      "seed": 12256,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 18,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.62\nB memory nearly full 2.01\nC network link down 6.93\nD processor overheating 1.44",
+      "seed": 12256,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 19,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.73\nB memory nearly full -0.46\nC network link down -1.47\nD processor overheating 0.2",
+      "seed": 12257,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 19,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.88\nB memory nearly full 1.04\nC network link down 0.06\nD processor overheating 2.02",
+      "seed": 12257,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 19,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.76\nB memory nearly full -1.45\nC network link down 1.48\nD processor overheating -0.78",
+      "seed": 12258,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 19,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 7.92\nB memory nearly full 0.05\nC network link down 3\nD processor overheating 1.03",
+      "seed": 12258,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 19,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full 0.53\nC network link down 0.49\nD processor overheating -0.62",
+      "seed": 12259,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 19,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.21\nB memory nearly full 2\nC network link down 2\nD processor overheating 3.79",
+      "seed": 12259,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 20,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 0.21\nC network link down 1.44\nD processor overheating -1.19",
+      "seed": 12260,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 20,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 2.02\nC network link down 8.87\nD processor overheating 0.06",
+      "seed": 12260,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 20,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.51\nB memory nearly full -1.75\nC network link down 0.47\nD processor overheating 0.77",
+      "seed": 12261,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 20,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 0.05\nC network link down 7.92\nD processor overheating 2.02",
+      "seed": 12261,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 20,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.14\nB memory nearly full -0.77\nC network link down -1.51\nD processor overheating 1.14",
+      "seed": 12262,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 20,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.55\nB memory nearly full 1.02\nC network link down 5.94\nD processor overheating 2.49",
+      "seed": 12262,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 21,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full -0.38\nC network link down -0.33\nD processor overheating -0.5",
+      "seed": 12263,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 21,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 6.92\nC network link down 1.04\nD processor overheating 1.04",
+      "seed": 12263,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 21,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.75\nB memory nearly full 0.61\nC network link down 0.65\nD processor overheating 0.48",
+      "seed": 12264,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 21,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 7.93\nC network link down 2.01\nD processor overheating 2.01",
+      "seed": 12264,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 21,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.23\nB memory nearly full 1.6\nC network link down -1.31\nD processor overheating -0.05",
+      "seed": 12265,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 21,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.46\nB memory nearly full 8.91\nC network link down 0.04\nD processor overheating 1.59",
+      "seed": 12265,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 22,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.59\nB memory nearly full -1.41\nC network link down 6.11\nD processor overheating -5.29",
+      "seed": 12266,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 22,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.03\nB memory nearly full 0.07\nC network link down 7.88\nD processor overheating 2.03",
+      "seed": 12266,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 22,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.41\nB memory nearly full -1.42\nC network link down 1.25\nD processor overheating 0.58",
+      "seed": 12267,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 22,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 0.05\nC network link down 3\nD processor overheating 7.92",
+      "seed": 12267,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 22,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.61\nB memory nearly full -0.44\nC network link down -0.73\nD processor overheating 0.55",
+      "seed": 12268,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 22,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.1\nB memory nearly full 1.01\nC network link down 1.01\nD processor overheating 4.88",
+      "seed": 12268,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 23,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full 0.55\nC network link down 0.26\nD processor overheating -0.41",
+      "seed": 12269,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 23,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 2.02\nC network link down 2.02\nD processor overheating 6.91",
+      "seed": 12269,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 23,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.57\nB memory nearly full -1.42\nC network link down -0.72\nD processor overheating 0.58",
+      "seed": 12270,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 23,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 0.05\nC network link down 1.03\nD processor overheating 7.92",
+      "seed": 12270,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 23,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.42\nB memory nearly full 1.53\nC network link down -0.72\nD processor overheating -0.4",
+      "seed": 12271,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 23,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.07\nB memory nearly full 2.99\nC network link down 1.02\nD processor overheating 3.93",
+      "seed": 12271,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 24,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.14\nB memory nearly full -4.3\nC network link down 1.63\nD processor overheating -1.48",
+      "seed": 12272,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 24,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.94\nB memory nearly full 3\nC network link down 3\nD processor overheating 0.06",
+      "seed": 12272,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 24,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full -0.37\nC network link down -0.33\nD processor overheating -0.5",
+      "seed": 12273,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 24,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full 6.94\nC network link down 1.03\nD processor overheating 1.03",
+      "seed": 12273,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 24,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.91\nB memory nearly full -5.31\nC network link down -0.34\nD processor overheating 2.74",
+      "seed": 12274,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 24,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.6\nB memory nearly full 2\nC network link down 1.01\nD processor overheating 4.39",
+      "seed": 12274,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 25,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full 3.16\nC network link down -3.45\nD processor overheating 0.77",
+      "seed": 12275,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 25,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 4.96\nC network link down 3.98\nD processor overheating 2.01",
+      "seed": 12275,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 25,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.46\nB memory nearly full 3.17\nC network link down -2.49\nD processor overheating 0.77",
+      "seed": 12276,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 25,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 4.97\nC network link down 4.97\nD processor overheating 2.01",
+      "seed": 12276,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 25,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.16\nB memory nearly full 0.21\nC network link down -2.49\nD processor overheating 1.12",
+      "seed": 12277,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 25,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.57\nB memory nearly full 2.01\nC network link down 4.96\nD processor overheating 2.46",
+      "seed": 12277,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 26,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.74\nB memory nearly full 1.59\nC network link down 0.65\nD processor overheating -0.51",
+      "seed": 12278,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 26,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.06\nB memory nearly full 8.88\nC network link down 2.02\nD processor overheating 1.03",
+      "seed": 12278,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 26,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.75\nB memory nearly full 0.61\nC network link down 2.62\nD processor overheating -1.49",
+      "seed": 12279,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 26,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 7.92\nC network link down 3.98\nD processor overheating 0.05",
+      "seed": 12279,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 26,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.42\nB memory nearly full -4.32\nC network link down 3.61\nD processor overheating 0.29",
+      "seed": 12280,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 26,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.11\nB memory nearly full 2.99\nC network link down 4.96\nD processor overheating 1.94",
+      "seed": 12280,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 27,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.38\nB memory nearly full -0.43\nC network link down -0.72\nD processor overheating 2.52",
+      "seed": 12281,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 27,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.07\nB memory nearly full 1.05\nC network link down 1.04\nD processor overheating 9.84",
+      "seed": 12281,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 27,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.4\nB memory nearly full -1.42\nC network link down 1.24\nD processor overheating 0.58",
+      "seed": 12282,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 27,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.03\nB memory nearly full 0.05\nC network link down 3\nD processor overheating 7.92",
+      "seed": 12282,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 27,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.58\nB memory nearly full -1.42\nC network link down 0.25\nD processor overheating 0.59",
+      "seed": 12283,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 27,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.06\nB memory nearly full 0.03\nC network link down 1.99\nD processor overheating 4.92",
+      "seed": 12283,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 28,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.75\nB memory nearly full -1.44\nC network link down 0.49\nD processor overheating 0.2",
+      "seed": 12284,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 28,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 7.9\nB memory nearly full 0.06\nC network link down 2.02\nD processor overheating 2.02",
+      "seed": 12284,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 28,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.69\nB memory nearly full -1.45\nC network link down -1.48\nD processor overheating -1.77",
+      "seed": 12285,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 28,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 11.86\nB memory nearly full 0.05\nC network link down 0.05\nD processor overheating 0.05",
+      "seed": 12285,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 28,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.97\nB memory nearly full 0.53\nC network link down 1.48\nD processor overheating -1.03",
+      "seed": 12286,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 28,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.63\nB memory nearly full 2\nC network link down 2.98\nD processor overheating 3.38",
+      "seed": 12286,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 29,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.76\nB memory nearly full 0.61\nC network link down -0.32\nD processor overheating 0.48",
+      "seed": 12287,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 29,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.04\nB memory nearly full 7.9\nC network link down 1.04\nD processor overheating 2.01",
+      "seed": 12287,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 29,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.75\nB memory nearly full 1.59\nC network link down -0.33\nD processor overheating 0.48",
+      "seed": 12288,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 29,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.05\nB memory nearly full 8.91\nC network link down 1.03\nD processor overheating 2.01",
+      "seed": 12288,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 29,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.14\nB memory nearly full 2.59\nC network link down -0.33\nD processor overheating -1.12",
+      "seed": 12289,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 29,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.55\nB memory nearly full 9.89\nC network link down 1.03\nD processor overheating 0.53",
+      "seed": 12289,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 30,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.73\nB memory nearly full -0.46\nC network link down -1.47\nD processor overheating 0.2",
+      "seed": 12290,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 30,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.88\nB memory nearly full 1.04\nC network link down 0.06\nD processor overheating 2.02",
+      "seed": 12290,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 30,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -3.18\nB memory nearly full -1.45\nC network link down 6.4\nD processor overheating -1.77",
+      "seed": 12291,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 30,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.99\nB memory nearly full 0.05\nC network link down 7.92\nD processor overheating 0.05",
+      "seed": 12291,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 30,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.09\nB memory nearly full 1.51\nC network link down 0.5\nD processor overheating -0.92",
+      "seed": 12292,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 30,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.51\nB memory nearly full 2.99\nC network link down 2\nD processor overheating 3.5",
+      "seed": 12292,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 31,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.51\nB memory nearly full -0.44\nC network link down -1.7\nD processor overheating -1.37",
+      "seed": 12293,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C"
+    },
+    {
+      "t": 31,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.96\nB memory nearly full 1.04\nC network link down 0.06\nD processor overheating 5.95",
+      "seed": 12293,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    },
+    {
+      "t": 31,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.58\nB memory nearly full -1.42\nC network link down -1.71\nD processor overheating 2.55",
+      "seed": 12294,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 31,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.02\nB memory nearly full 0.05\nC network link down 0.05\nD processor overheating 9.89",
+      "seed": 12294,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 31,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.49\nB memory nearly full -1.42\nC network link down 0.25\nD processor overheating 0.67",
+      "seed": 12295,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D"
+    },
+    {
+      "t": 31,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.98\nB memory nearly full 0.03\nC network link down 1.99\nD processor overheating 5",
+      "seed": 12295,
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A"
+    }
+  ]
+}
