@@ -14,3 +14,9 @@ K3 all facts beat automatic under direct decoding. Extend low-effort navigation 
 ## Secondary programming analysis
 
 Some programs raised array exceptions. Offer one new submission per original program that raised an exception or returned an invalid ID on the real-label run. Supply the original code, assignment and error type/message or generic invalid-ID warning only. No scores, correct IDs, practice examples, hidden costs or test input. No manual fixes. Keep the first-pass results primary. Reuse the same games. Expose fixed-arm noncompliance separately.
+
+## Repeat and extension
+
+Collect a fresh sample with the same K3 settings, cases and prompts for the fixed map comparisons, open planning, original code challenge and two-offer games. Score code on its first attempt. Reuse the per-message navigator lookup for comparing programs. Judge planning blind again. Repeated draws test session variability on the same examples.
+
+Separately, run two waves of 12 paired teams per game (jobs, paths). Two independent planners and a lead prepare a memo and decide whether to fit an available predictor. Suggest a shared predictor in one arm, give neutral preparation advice in the other. Run each plan with its chosen tool and again withholding recommendations with the same memo on the same eight new games. Reuse actions for teams without a tool. Also score automatic execution and a simple cost rule. Separate plans, disjoint seeds across teams and waves, fresh calls, balanced order. The lead can select a training recipe from the existing menu. This isolates deployment under the same plan from the effect of the suggestion. Count both agreement and optimal agreements. Use teams for uncertainty. No selection on success.

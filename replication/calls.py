@@ -3,7 +3,8 @@ from concurrent.futures import ThreadPoolExecutor,as_completed
 from pathlib import Path
 import random,json,os,time,logging,threading
 
-ROOT=Path("runs/k3")
+REPEAT=os.getenv("K3_REPEAT")=="1"
+ROOT=Path("runs/repeat" if REPEAT else "runs/k3")
 MODEL="us.moonshotai.kimi-k3"
 QWEN="qwen.qwen3-next-80b-a3b"
 LOG=logging.getLogger(__name__)
