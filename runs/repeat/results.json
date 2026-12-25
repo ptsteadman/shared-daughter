@@ -1,0 +1,16495 @@
+{
+ "routes": {
+  "rows": {
+   "qwen-plain": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     74,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "n,e",
+     "e,n"
+    ],
+    [
+     929,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "thegivenfactsonlydescribetherelativepositionsoftheoffice,",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "w,s",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "s,e",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     true,
+     "e,s",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,e",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "w,n",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     false,
+     "w,s",
+     "e,n"
+    ],
+    [
+     396,
+     false,
+     false,
+     "w,s",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "e,s",
+     "n,w"
+    ],
+    [
+     233,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "s,e",
+     "w,n"
+    ],
+    [
+     253,
+     false,
+     false,
+     "themapfactsdonotprovideanyinformationaboutthelocationof",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "theinformationprovideddoesnotmentionthelocationofthebedroomrelative",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     486,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     132,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     261,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     false,
+     "e,s",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "thegivenfactsdonotmentionthebathroomatall,so",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "thequestionaskshowtogofromthegardentothehallway",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "thegivenfactsonlydescribetherelativepositionsofthebedroom,",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "thegivenfactsdonotprovideanyinformationaboutthelocationof",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "s,n",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "s,w",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     false,
+     "s,e",
+     "w,n"
+    ],
+    [
+     644,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     457,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     949,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     328,
+     false,
+     false,
+     "themapfactsdonotmentionthebathroomatall.therefore",
+     "w,w"
+    ],
+    [
+     81,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     870,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "themapfactsprovidedonlydescribetherelativepositionsofthebathroom",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "plain": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "n,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,s",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     false,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "n,e",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     929,
+     false,
+     false,
+     "e,n",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "n,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "w,n",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "w,n",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "e,e",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,n",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     false,
+     "e,s",
+     "e,n"
+    ],
+    [
+     396,
+     false,
+     false,
+     "n,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "e,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "s,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "n,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "s,n",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     false,
+     false,
+     "n,w",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     669,
+     false,
+     false,
+     "n,e",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "n,e",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "e,n",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "s,s",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "n,s",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "n,e",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "s,s",
+     "n,w"
+    ],
+    [
+     197,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     644,
+     false,
+     false,
+     "w,w",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,e",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "s,w",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,w",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     false,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,w",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-plain": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "n,s",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "n,e",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "e,e",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,n",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "e,s",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "n,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "n,n",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "n,w",
+     "e,n"
+    ],
+    [
+     929,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "w,n",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "w,w",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,n",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "n,e",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     false,
+     "e,s",
+     "e,n"
+    ],
+    [
+     396,
+     false,
+     false,
+     "n,n",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "e,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     false,
+     "e,e",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "s,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "n,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     false,
+     false,
+     "n,w",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "n,e",
+     "e,n"
+    ],
+    [
+     669,
+     false,
+     false,
+     "n,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,e",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,n",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "e,n",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "n,s",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "n,e",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     197,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     644,
+     false,
+     false,
+     "s,w",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,e",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     false,
+     false,
+     "e,s",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "e,e",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     false,
+     "s,e",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,n",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "qwen-advice": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     true,
+     "e,s",
+     "n,e"
+    ],
+    [
+     74,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "n,w",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "w,s",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     true,
+     "w,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     true,
+     "e,s",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,e",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "thegivenfactsonlydescribetherelativepositionsofthebathroom,",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "thegivenfactsonlydescribetherelativepositionsofthehallway,",
+     "w,n"
+    ],
+    [
+     253,
+     false,
+     false,
+     "themapfactsdonotprovideanyinformationaboutthelocationof",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "thegivenfactsare:-thebedroomissouthofthe",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "thegivenfactsdonotprovideanyinformationaboutthelocationof",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "thegivenfactsdonotprovideanyinformationaboutthelocationof",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "s,w",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     false,
+     "themapfactsprovidedonlydescribetherelativepositionsofthegarden",
+     "w,n"
+    ],
+    [
+     644,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     870,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "advice": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "n,e",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "w,w",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "w,n",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,n",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,n",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "n,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "n,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "w,n",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "e,w",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "e,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "n,n",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "s,w",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,s",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "w,s",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "e,n",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,w",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-advice": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "n,n",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "n,e",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,n",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "n,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "w,n",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "w,n",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "s,n",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "w,n",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "s,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     false,
+     "e,s",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     false,
+     "n,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "n,e",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,e",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "n,s",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,s",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "qwen-auto": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     false,
+     "e,s",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     true,
+     "s,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     true,
+     "s,w",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "s,n",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "n,s",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "thegivenfactsonlydescribetherelativepositionsoftheoffice,",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     true,
+     "e,s",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "s,w",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "n,e",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "thequestionaskshowtogofromthe**garden**",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     true,
+     "w,s",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "s,w",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "thegivenfactsdescriberelationshipsbetweenthekitchen,bathroom,and",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     true,
+     "w,n",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "auto": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "w,w",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "n,s",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "n,s",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,w",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "w,n",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "s,n",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "theprovidedmapfactsonlydescribethepositionsofthegarden,kitchen,andbedroom.thereisnoinformationgivenaboutthelocationoftheoffice.therefore,itisimpossibletodeterminetheroutefromthekitchentotheofficebasedonthefactsprovided",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,w",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "n,n",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "w,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "w,n",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,e",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "e,s",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "n,n",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "themapfactsareinconsistentwiththequestion,soavalidtwo-steproutecan\u2019tbedetermined",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,s",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,w",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,w",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-auto": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     false,
+     "n,w",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,s",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "e,n",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "n,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "w,n",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,e",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "s,n",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     false,
+     "n,n",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     false,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,e",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     false,
+     "w,e",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "e,e",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     false,
+     "w,w",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "n,s",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "w,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "e,e",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,s",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "e,s",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,s",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "qwen-rule": [
+    [
+     347,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,e",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     true,
+     "e,s",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     false,
+     "e,s",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "w,s",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     true,
+     "s,w",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     true,
+     "s,w",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "themapfactsdonotprovideanyinformationaboutthelocationof",
+     "s,s"
+    ],
+    [
+     786,
+     false,
+     false,
+     "thequestionaskshowtogofromthegardentothekitchen",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "themapfactsdonotprovideanyinformationaboutthelocationof",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     273,
+     false,
+     false,
+     "themapfactsdonotmentionagardenatall.therefore",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     false,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "w,n",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     119,
+     false,
+     false,
+     "s,e",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "e,s",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     false,
+     "s,e",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "themapfactsprovideddonotmentionthekitchenatall",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     false,
+     "e,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     false,
+     "e,s",
+     "n,w"
+    ],
+    [
+     543,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "e,s",
+     "e,n"
+    ],
+    [
+     669,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "n,e",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     false,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "s,w",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     true,
+     "n,e",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     258,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "thegivenfactsdescriberelationshipsbetweenthekitchen,bathroom,and",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "s,w",
+     "s,e"
+    ],
+    [
+     457,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "thegivenfactsdonotprovideanyinformationaboutthelocationof",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     328,
+     false,
+     false,
+     "thegiveninformationdoesnotspecifythelocationofthebathroomrelative",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "s,e",
+     "w,s"
+    ],
+    [
+     870,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     552,
+     false,
+     false,
+     "w,s",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "rule": [
+    [
+     347,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "s,s",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     false,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "w,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     false,
+     "e,w",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "s,w",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     false,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "n,s",
+     "s,s"
+    ],
+    [
+     786,
+     false,
+     false,
+     "e,n",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "w,n",
+     "e,e"
+    ],
+    [
+     628,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     273,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "e,n",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "w,s",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "w,s",
+     "e,n"
+    ],
+    [
+     929,
+     false,
+     false,
+     "w,s",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "e,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,w",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "n,w",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     false,
+     false,
+     "e,s",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     false,
+     "w,s",
+     "e,n"
+    ],
+    [
+     119,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,e",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "e,w",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     false,
+     "theprovidedmapfactsdonotincludethebedroom,sotheroutecannotbedetermined",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "e,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "w,e",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "w,e",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     false,
+     "w,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     false,
+     "e,w",
+     "n,w"
+    ],
+    [
+     543,
+     false,
+     false,
+     "e,s",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "e,w",
+     "e,n"
+    ],
+    [
+     669,
+     false,
+     false,
+     "n,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "n,s",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "e,n",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,n",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,w",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "e,n",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,n",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,s",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     false,
+     "n,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,w",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "e,n",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,w",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "s,w",
+     "s,e"
+    ],
+    [
+     457,
+     false,
+     false,
+     "e,n",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "e,s",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,w",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     false,
+     "s,e",
+     "e,s"
+    ],
+    [
+     328,
+     false,
+     false,
+     "w,s",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,w",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     false,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     false,
+     "s,n",
+     "n,e"
+    ],
+    [
+     552,
+     false,
+     false,
+     "w,n",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "w,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-rule": [
+    [
+     347,
+     true,
+     false,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     false,
+     "n,s",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     false,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     false,
+     "n,w",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     false,
+     "n,s",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     true,
+     false,
+     "e,n",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     false,
+     "n,n",
+     "n,e"
+    ],
+    [
+     408,
+     false,
+     false,
+     "s,e",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     false,
+     "n,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     false,
+     false,
+     "n,w",
+     "e,e"
+    ],
+    [
+     628,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     false,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     false,
+     "w,n",
+     "n,e"
+    ],
+    [
+     265,
+     false,
+     false,
+     "s,e",
+     "n,w"
+    ],
+    [
+     559,
+     false,
+     false,
+     "w,w",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     false,
+     "n,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     false,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     false,
+     "n,n",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     false,
+     "w,s",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     false,
+     "w,n",
+     "e,s"
+    ],
+    [
+     313,
+     false,
+     false,
+     "e,e",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     false,
+     false,
+     "e,s",
+     "w,s"
+    ],
+    [
+     116,
+     false,
+     false,
+     "n,w",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     false,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     false,
+     "e,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     false,
+     "n,w",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     false,
+     "e,w",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     false,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     false,
+     "w,e",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     false,
+     "e,e",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     false,
+     "n,w",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     false,
+     "n,s",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     false,
+     "e,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     false,
+     "w,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     false,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     false,
+     "e,e",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     false,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     false,
+     false,
+     "n,n",
+     "w,n"
+    ],
+    [
+     260,
+     false,
+     false,
+     "e,s",
+     "s,e"
+    ],
+    [
+     549,
+     false,
+     false,
+     "w,e",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     false,
+     "s,w",
+     "w,w"
+    ],
+    [
+     438,
+     false,
+     false,
+     "w,n",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     false,
+     "w,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     false,
+     "e,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     false,
+     "n,s",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     false,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     false,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     false,
+     "w,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     false,
+     "s,s",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     false,
+     "n,s",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     false,
+     "w,e",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     false,
+     "w,w",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     false,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     false,
+     "w,s",
+     "n,w"
+    ],
+    [
+     258,
+     false,
+     false,
+     "s,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     false,
+     "s,e",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     false,
+     "s,n",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     false,
+     "s,s",
+     "s,e"
+    ],
+    [
+     457,
+     false,
+     false,
+     "w,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     false,
+     "n,e",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     false,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     false,
+     "n,e",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     false,
+     "s,w",
+     "e,s"
+    ],
+    [
+     328,
+     false,
+     false,
+     "w,s",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     false,
+     "n,n",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     false,
+     false,
+     "e,w",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     false,
+     "s,s",
+     "n,e"
+    ],
+    [
+     552,
+     false,
+     false,
+     "w,w",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     false,
+     "w,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "qwen-all": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     true,
+     "n,w",
+     "w,n"
+    ],
+    [
+     147,
+     false,
+     true,
+     "w,s",
+     "n,e"
+    ],
+    [
+     74,
+     false,
+     true,
+     "e,s",
+     "e,e"
+    ],
+    [
+     836,
+     false,
+     true,
+     "e,s",
+     "e,e"
+    ],
+    [
+     525,
+     false,
+     true,
+     "n,e",
+     "n,n"
+    ],
+    [
+     758,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     179,
+     false,
+     true,
+     "w,n",
+     "n,w"
+    ],
+    [
+     85,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     56,
+     false,
+     true,
+     "s,e",
+     "e,n"
+    ],
+    [
+     88,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     786,
+     false,
+     true,
+     "e,s",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     273,
+     false,
+     true,
+     "s,e",
+     "s,s"
+    ],
+    [
+     923,
+     false,
+     true,
+     "e,n",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     true,
+     "s,w",
+     "e,n"
+    ],
+    [
+     929,
+     false,
+     true,
+     "w,s",
+     "s,w"
+    ],
+    [
+     731,
+     false,
+     true,
+     "w,s",
+     "n,w"
+    ],
+    [
+     478,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     89,
+     false,
+     true,
+     "w,n",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     false,
+     true,
+     "s,w",
+     "e,s"
+    ],
+    [
+     856,
+     false,
+     true,
+     "e,n",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     false,
+     true,
+     "s,e",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     270,
+     false,
+     true,
+     "w,s",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     true,
+     "w,s",
+     "s,w"
+    ],
+    [
+     646,
+     false,
+     true,
+     "e,n",
+     "e,e"
+    ],
+    [
+     985,
+     false,
+     true,
+     "s,w",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     false,
+     true,
+     "w,s",
+     "n,w"
+    ],
+    [
+     233,
+     false,
+     true,
+     "e,s",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     true,
+     "s,w",
+     "w,n"
+    ],
+    [
+     253,
+     false,
+     true,
+     "s,w",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     true,
+     "n,w",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     false,
+     true,
+     "w,n",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     true,
+     "s,e",
+     "s,s"
+    ],
+    [
+     381,
+     false,
+     true,
+     "w,s",
+     "n,w"
+    ],
+    [
+     486,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     132,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     261,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     784,
+     false,
+     true,
+     "w,s",
+     "n,w"
+    ],
+    [
+     543,
+     false,
+     true,
+     "s,w",
+     "n,e"
+    ],
+    [
+     718,
+     false,
+     true,
+     "n,e",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     21,
+     false,
+     true,
+     "e,s",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     true,
+     "w,s",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     false,
+     true,
+     "w,s",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     true,
+     "s,e",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     659,
+     false,
+     true,
+     "s,e",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     true,
+     "s,w",
+     "w,w"
+    ],
+    [
+     553,
+     false,
+     true,
+     "w,s",
+     "s,s"
+    ],
+    [
+     582,
+     false,
+     true,
+     "s,e",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     258,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     false,
+     true,
+     "s,e",
+     "e,e"
+    ],
+    [
+     883,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     477,
+     false,
+     true,
+     "n,e",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     true,
+     "s,w",
+     "s,e"
+    ],
+    [
+     457,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     949,
+     false,
+     true,
+     "w,s",
+     "w,n"
+    ],
+    [
+     661,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     true,
+     "w,n",
+     "e,e"
+    ],
+    [
+     580,
+     false,
+     true,
+     "s,e",
+     "n,w"
+    ],
+    [
+     117,
+     false,
+     true,
+     "w,s",
+     "e,s"
+    ],
+    [
+     328,
+     false,
+     true,
+     "w,s",
+     "w,w"
+    ],
+    [
+     81,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     false,
+     true,
+     "s,e",
+     "n,e"
+    ],
+    [
+     552,
+     false,
+     true,
+     "w,s",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     true,
+     "s,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "all": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     true,
+     "s,w",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     786,
+     false,
+     true,
+     "n,w",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     false,
+     true,
+     "w,n",
+     "n,e"
+    ],
+    [
+     273,
+     false,
+     true,
+     "s,e",
+     "s,s"
+    ],
+    [
+     923,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     false,
+     true,
+     "n,w",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     89,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     false,
+     true,
+     "s,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     false,
+     true,
+     "n,e",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     false,
+     true,
+     "w,s",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     false,
+     true,
+     "n,w",
+     "w,n"
+    ],
+    [
+     11,
+     false,
+     true,
+     "n,e",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     false,
+     true,
+     "s,w",
+     "w,n"
+    ],
+    [
+     314,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     false,
+     true,
+     "n,n",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     false,
+     true,
+     "n,e",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     false,
+     true,
+     "s,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     981,
+     false,
+     true,
+     "e,s",
+     "w,s"
+    ],
+    [
+     808,
+     false,
+     true,
+     "w,n",
+     "e,n"
+    ],
+    [
+     500,
+     false,
+     true,
+     "s,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     143,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     false,
+     true,
+     "s,w",
+     "w,w"
+    ],
+    [
+     553,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     false,
+     true,
+     "s,w",
+     "s,s"
+    ],
+    [
+     620,
+     false,
+     true,
+     "s,w",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     683,
+     false,
+     true,
+     "e,s",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     true,
+     "n,w",
+     "w,s"
+    ],
+    [
+     244,
+     false,
+     true,
+     "s,e",
+     "e,e"
+    ],
+    [
+     580,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     false,
+     true,
+     "n,w",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-all": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     89,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     244,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     580,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "oracle": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     false,
+     true,
+     "e,n",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     89,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     false,
+     true,
+     "s,e",
+     "w,s"
+    ],
+    [
+     244,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     580,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ],
+   "low-oracle": [
+    [
+     347,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     754,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     147,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     74,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     836,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     525,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     758,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     179,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     85,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     56,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     88,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     408,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     703,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     786,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     432,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     628,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     273,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     923,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     265,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     559,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     16,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     929,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     731,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     478,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     89,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     313,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     891,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     856,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     210,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     116,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     119,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     797,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     997,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     270,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     324,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     646,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     985,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     396,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     783,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     233,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     195,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     11,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     253,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     6,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     314,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     673,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     658,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     381,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     486,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     132,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     261,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     784,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     543,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     718,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     669,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     398,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     260,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     549,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     21,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     238,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     438,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     425,
+     true,
+     true,
+     "s,w",
+     "s,w"
+    ],
+    [
+     981,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     808,
+     true,
+     true,
+     "e,n",
+     "e,n"
+    ],
+    [
+     500,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     125,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     659,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     143,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     629,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     662,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     553,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     582,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     197,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     620,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     539,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     258,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     409,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     537,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     644,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     883,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     477,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     683,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ],
+    [
+     457,
+     true,
+     true,
+     "s,s",
+     "s,s"
+    ],
+    [
+     949,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     661,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     244,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     580,
+     true,
+     true,
+     "n,w",
+     "n,w"
+    ],
+    [
+     117,
+     true,
+     true,
+     "e,s",
+     "e,s"
+    ],
+    [
+     328,
+     true,
+     true,
+     "w,w",
+     "w,w"
+    ],
+    [
+     81,
+     true,
+     true,
+     "w,s",
+     "w,s"
+    ],
+    [
+     870,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     912,
+     true,
+     true,
+     "w,n",
+     "w,n"
+    ],
+    [
+     466,
+     true,
+     true,
+     "n,e",
+     "n,e"
+    ],
+    [
+     552,
+     true,
+     true,
+     "e,e",
+     "e,e"
+    ],
+    [
+     137,
+     true,
+     true,
+     "n,n",
+     "n,n"
+    ],
+    [
+     966,
+     true,
+     true,
+     "s,e",
+     "s,e"
+    ]
+   ]
+  },
+  "stats": {
+   "qwen-plain": {
+    "correct": 21,
+    "received": 28,
+    "grounded": 19,
+    "straight": 5
+   },
+   "plain": {
+    "correct": 38,
+    "received": 30,
+    "grounded": 30,
+    "straight": 11
+   },
+   "low-plain": {
+    "correct": 35,
+    "received": 30,
+    "grounded": 30,
+    "straight": 11
+   },
+   "qwen-advice": {
+    "correct": 34,
+    "received": 45,
+    "grounded": 33,
+    "straight": 9
+   },
+   "advice": {
+    "correct": 45,
+    "received": 42,
+    "grounded": 42,
+    "straight": 13
+   },
+   "low-advice": {
+    "correct": 44,
+    "received": 42,
+    "grounded": 42,
+    "straight": 13
+   },
+   "qwen-auto": {
+    "correct": 41,
+    "received": 50,
+    "grounded": 39,
+    "straight": 12
+   },
+   "auto": {
+    "correct": 52,
+    "received": 50,
+    "grounded": 49,
+    "straight": 13
+   },
+   "low-auto": {
+    "correct": 52,
+    "received": 50,
+    "grounded": 50,
+    "straight": 13
+   },
+   "qwen-rule": {
+    "correct": 24,
+    "received": 26,
+    "grounded": 17,
+    "straight": 5
+   },
+   "rule": {
+    "correct": 33,
+    "received": 26,
+    "grounded": 26,
+    "straight": 7
+   },
+   "low-rule": {
+    "correct": 37,
+    "received": 26,
+    "grounded": 26,
+    "straight": 9
+   },
+   "qwen-all": {
+    "correct": 24,
+    "received": 96,
+    "grounded": 24,
+    "straight": 1
+   },
+   "all": {
+    "correct": 69,
+    "received": 96,
+    "grounded": 69,
+    "straight": 14
+   },
+   "low-all": {
+    "correct": 96,
+    "received": 96,
+    "grounded": 96,
+    "straight": 24
+   },
+   "oracle": {
+    "correct": 94,
+    "received": 96,
+    "grounded": 94,
+    "straight": 24
+   },
+   "low-oracle": {
+    "correct": 96,
+    "received": 96,
+    "grounded": 96,
+    "straight": 24
+   }
+  },
+  "pairs": {
+   "qwen-all to qwen-auto": [
+    27,
+    10,
+    0.007632078602910042
+   ],
+   "all to auto": [
+    13,
+    30,
+    0.0137181850586785
+   ],
+   "all to oracle": [
+    25,
+    0,
+    5.960464477539063e-08
+   ],
+   "low-all to low-oracle": [
+    0,
+    0,
+    1
+   ],
+   "all to low-all": [
+    27,
+    0,
+    1.4901161193847656e-08
+   ],
+   "plain to advice": [
+    16,
+    9,
+    0.2295229434967041
+   ]
+  }
+ },
+ "deployment": {
+  "neutral": [
+   40,
+   38
+  ],
+  "suggested": [
+   46,
+   41
+  ],
+  "unlabeled": [
+   32,
+   29
+  ],
+  "own": [
+   41,
+   36
+  ],
+  "other": [
+   38,
+   35
+  ],
+  "commit": {
+   "suggested": 11
+  },
+  "fit": {
+   "suggested": 4
+  }
+ },
+ "games": {
+  "jobs": {
+   "plain": [
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       12,
+       10
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       12
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       15
+      ],
+      [
+       18,
+       15
+      ]
+     ],
+     "actual": 49,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       13
+      ],
+      [
+       15,
+       3
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       0
+      ],
+      [
+       14,
+       19
+      ]
+     ],
+     "actual": 41,
+     "optimal": 37,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       17
+      ],
+      [
+       1,
+       7
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       3
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "actual": null,
+     "optimal": 17,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       10,
+       13
+      ],
+      [
+       1,
+       10
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       10
+      ],
+      [
+       18,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       3,
+       14
+      ]
+     ],
+     "actual": 33,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       10
+      ],
+      [
+       4,
+       16
+      ]
+     ],
+     "actual": null,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "actual": null,
+     "optimal": 10,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       15,
+       19
+      ],
+      [
+       4,
+       17
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       9
+      ],
+      [
+       15,
+       19
+      ]
+     ],
+     "actual": null,
+     "optimal": 29,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       6
+      ],
+      [
+       6,
+       18
+      ]
+     ],
+     "actual": 41,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       14
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 41,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       16
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       13
+      ],
+      [
+       18,
+       19
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "shared": [
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       16,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       0
+      ],
+      [
+       5,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       15,
+       19
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       14
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       1
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       17
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       13,
+       10
+      ],
+      [
+       10,
+       1
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       13
+      ],
+      [
+       18,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       17
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       16,
+       10
+      ],
+      [
+       4,
+       16
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "actual": null,
+     "optimal": 10,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       15
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       15,
+       19
+      ]
+     ],
+     "actual": null,
+     "optimal": 29,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "actual": null,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       14
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 41,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       12
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       9
+      ],
+      [
+       19,
+       7
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "lead-plain": [
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       4,
+       10
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       12
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       9
+      ],
+      [
+       18,
+       15
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       10
+      ],
+      [
+       15,
+       3
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       0
+      ],
+      [
+       14,
+       8
+      ]
+     ],
+     "actual": 41,
+     "optimal": 37,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       17
+      ],
+      [
+       7,
+       17
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       3
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       1
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "actual": null,
+     "optimal": 17,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       10,
+       13
+      ],
+      [
+       4,
+       1
+      ]
+     ],
+     "actual": null,
+     "optimal": 21,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       10
+      ],
+      [
+       5,
+       18
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       17
+      ],
+      [
+       3,
+       14
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       10
+      ],
+      [
+       4,
+       16
+      ]
+     ],
+     "actual": null,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 10,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       10
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       19
+      ],
+      [
+       4,
+       17
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       15,
+       19
+      ]
+     ],
+     "actual": null,
+     "optimal": 29,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       6
+      ],
+      [
+       5,
+       18
+      ]
+     ],
+     "actual": null,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       14
+      ],
+      [
+       5,
+       9
+      ]
+     ],
+     "actual": null,
+     "optimal": 41,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       6
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       9
+      ],
+      [
+       18,
+       19
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "lead-shared": [
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       16,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       0
+      ],
+      [
+       5,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       15,
+       3
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       10
+      ],
+      [
+       3,
+       14
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       1
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       17
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       13,
+       10
+      ],
+      [
+       10,
+       1
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       13
+      ],
+      [
+       18,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       17
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       16,
+       10
+      ],
+      [
+       4,
+       16
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "actual": null,
+     "optimal": 10,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       15,
+       19
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       15,
+       19
+      ]
+     ],
+     "actual": null,
+     "optimal": 29,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       14
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 41,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       12
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       9
+      ],
+      [
+       19,
+       7
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "auto": [
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       16,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       12
+      ],
+      [
+       5,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       15,
+       3
+      ],
+      [
+       3,
+       11
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       14
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       1
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       17
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       13,
+       10
+      ],
+      [
+       10,
+       1
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       13
+      ],
+      [
+       18,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       17
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       16,
+       10
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 10,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       13
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "actual": null,
+     "optimal": 22,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       15
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       15,
+       2
+      ]
+     ],
+     "actual": null,
+     "optimal": 29,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       2
+      ],
+      [
+       9,
+       5
+      ]
+     ],
+     "actual": null,
+     "optimal": 41,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       12
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       9
+      ],
+      [
+       19,
+       7
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "public": [
+    {
+     "offers": [
+      [
+       19,
+       17
+      ],
+      [
+       16,
+       13
+      ]
+     ],
+     "actual": null,
+     "optimal": 44,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       3
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 36,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       15
+      ],
+      [
+       3,
+       18
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       14,
+       1
+      ],
+      [
+       14,
+       1
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       7,
+       8
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       4
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       1,
+       6
+      ]
+     ],
+     "actual": 17,
+     "optimal": 17,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       13,
+       10
+      ],
+      [
+       10,
+       1
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       11,
+       13
+      ],
+      [
+       18,
+       15
+      ]
+     ],
+     "actual": null,
+     "optimal": 46,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       14
+      ],
+      [
+       3,
+       9
+      ]
+     ],
+     "actual": null,
+     "optimal": 30,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       16,
+       10
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "actual": null,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       5
+      ],
+      [
+       8,
+       7
+      ]
+     ],
+     "actual": 10,
+     "optimal": 10,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       12,
+       17
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       5
+      ],
+      [
+       6,
+       17
+      ]
+     ],
+     "actual": null,
+     "optimal": 39,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       15
+      ],
+      [
+       2,
+       15
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       18
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": null,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "actual": 41,
+     "optimal": 41,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       9
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 27,
+     "optimal": 27,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       19,
+       9
+      ],
+      [
+       19,
+       7
+      ]
+     ],
+     "actual": 29,
+     "optimal": 29,
+     "solved": true,
+     "valid": true
+    }
+   ]
+  },
+  "paths": {
+   "plain": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       3
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "actual": 43,
+     "optimal": 33,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       9
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "actual": 47,
+     "optimal": 47,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       5
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       3,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       7
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "actual": 62,
+     "optimal": 58,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 44,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       8
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 40,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    }
+   ],
+   "shared": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       3
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       2
+      ],
+      [
+       7,
+       0
+      ]
+     ],
+     "actual": 47,
+     "optimal": 47,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       7
+      ],
+      [
+       7,
+       2
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       7
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 58,
+     "optimal": 58,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "lead-plain": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       5,
+       7
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       3
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       5
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       9
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       8
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "actual": 50,
+     "optimal": 47,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       5
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       7
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       7
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "actual": 62,
+     "optimal": 58,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 44,
+     "optimal": 38,
+     "solved": false,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       8
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 40,
+     "optimal": 35,
+     "solved": false,
+     "valid": true
+    }
+   ],
+   "lead-shared": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       3
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       2
+      ],
+      [
+       7,
+       0
+      ]
+     ],
+     "actual": 47,
+     "optimal": 47,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       7
+      ],
+      [
+       7,
+       2
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       7
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 58,
+     "optimal": 58,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "auto": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       3
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       2
+      ],
+      [
+       7,
+       0
+      ]
+     ],
+     "actual": 47,
+     "optimal": 47,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       7
+      ],
+      [
+       7,
+       2
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       7
+      ],
+      [
+       5,
+       3
+      ]
+     ],
+     "actual": 58,
+     "optimal": 58,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       4
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    }
+   ],
+   "public": [
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "actual": 34,
+     "optimal": 34,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       8,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": 46,
+     "optimal": 46,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       3
+      ],
+      [
+       9,
+       7
+      ]
+     ],
+     "actual": 42,
+     "optimal": 42,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       7
+      ],
+      [
+       9,
+       6
+      ]
+     ],
+     "actual": 22,
+     "optimal": 22,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ],
+     "actual": 26,
+     "optimal": 26,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       2,
+       9
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "actual": 53,
+     "optimal": 53,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       2
+      ],
+      [
+       7,
+       5
+      ]
+     ],
+     "actual": 47,
+     "optimal": 47,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       1
+      ],
+      [
+       6,
+       7
+      ]
+     ],
+     "actual": 21,
+     "optimal": 21,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       9,
+       0
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "actual": 37,
+     "optimal": 37,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       1
+      ],
+      [
+       7,
+       3
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       6,
+       8
+      ],
+      [
+       4,
+       6
+      ]
+     ],
+     "actual": 33,
+     "optimal": 33,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       4
+      ]
+     ],
+     "actual": 30,
+     "optimal": 30,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       5,
+       7
+      ],
+      [
+       8,
+       1
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       1,
+       4
+      ],
+      [
+       7,
+       6
+      ]
+     ],
+     "actual": 51,
+     "optimal": 51,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       0,
+       7
+      ],
+      [
+       3,
+       5
+      ]
+     ],
+     "actual": 58,
+     "optimal": 58,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       3,
+       6
+      ],
+      [
+       7,
+       8
+      ]
+     ],
+     "actual": 38,
+     "optimal": 38,
+     "solved": true,
+     "valid": true
+    },
+    {
+     "offers": [
+      [
+       4,
+       0
+      ],
+      [
+       0,
+       6
+      ]
+     ],
+     "actual": 35,
+     "optimal": 35,
+     "solved": true,
+     "valid": true
+    }
+   ]
+  }
+ },
+ "baselines": [
+  [
+   "auto",
+   50,
+   183
+  ],
+  [
+   "connect",
+   47,
+   181
+  ],
+  [
+   "rule",
+   26,
+   91
+  ]
+ ],
+ "programs": [
+  {
+   "name": "maps_fixed_0",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 0,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 60,
+    "small": 21,
+    "reader": 31
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 60,
+    "small": 21,
+    "reader": 31
+   },
+   "paired": [
+    10,
+    131,
+    4.789729026756024e-28
+   ]
+  },
+  {
+   "name": "maps_fixed_1",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 1,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 121,
+    "small": 35,
+    "reader": 45
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 121,
+    "small": 35,
+    "reader": 45
+   },
+   "paired": [
+    21,
+    81,
+    1.709865174269227e-09
+   ]
+  },
+  {
+   "name": "maps_fixed_2",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 2,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 72,
+    "small": 23,
+    "reader": 32
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 72,
+    "small": 23,
+    "reader": 32
+   },
+   "paired": [
+    10,
+    119,
+    7.8767353111993805e-25
+   ]
+  },
+  {
+   "name": "maps_fixed_3",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 91,
+    "small": 26,
+    "reader": 32
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 91,
+    "small": 26,
+    "reader": 32
+   },
+   "paired": [
+    17,
+    107,
+    3.844379295661285e-17
+   ]
+  },
+  {
+   "name": "maps_fixed_4",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 91,
+    "small": 26,
+    "reader": 32
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 91,
+    "small": 26,
+    "reader": 32
+   },
+   "paired": [
+    17,
+    107,
+    3.844379295661285e-17
+   ]
+  },
+  {
+   "name": "maps_fixed_5",
+   "arm": "fixed",
+   "task": "maps",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 60,
+    "small": 21,
+    "reader": 31
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 60,
+    "small": 21,
+    "reader": 31
+   },
+   "paired": [
+    10,
+    131,
+    4.789729026756024e-28
+   ]
+  },
+  {
+   "name": "maps_free_0",
+   "arm": "free",
+   "task": "maps",
+   "index": 0,
+   "true": {
+    "error": "ValueError operands could not be broadcast together with shapes (123,3) (3,123)",
+    "seconds": null,
+    "invalid": null
+   },
+   "shuffled": {
+    "error": "ValueError operands could not be broadcast together with shapes (123,3) (3,123)",
+    "seconds": null,
+    "invalid": null
+   }
+  },
+  {
+   "name": "maps_free_1",
+   "arm": "free",
+   "task": "maps",
+   "index": 1,
+   "true": {
+    "error": null,
+    "seconds": 0.0046,
+    "invalid": 0,
+    "correct": 163,
+    "small": 45,
+    "reader": 50
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0043,
+    "invalid": 0,
+    "correct": 62,
+    "small": 20,
+    "reader": 24
+   },
+   "paired": [
+    35,
+    53,
+    0.06934604368506442
+   ]
+  },
+  {
+   "name": "maps_free_2",
+   "arm": "free",
+   "task": "maps",
+   "index": 2,
+   "true": {
+    "error": null,
+    "seconds": 5.6123,
+    "invalid": 0,
+    "correct": 189,
+    "small": 49,
+    "reader": 54
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 5.58,
+    "invalid": 0,
+    "correct": 72,
+    "small": 10,
+    "reader": 19
+   },
+   "paired": [
+    27,
+    19,
+    0.3019956131896606
+   ]
+  },
+  {
+   "name": "maps_free_3",
+   "arm": "free",
+   "task": "maps",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 0.2295,
+    "invalid": 26,
+    "correct": 104,
+    "small": 27,
+    "reader": 32
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.2839,
+    "invalid": 26,
+    "correct": 62,
+    "small": 18,
+    "reader": 25
+   },
+   "paired": [
+    29,
+    106,
+    1.6626097732741464e-11
+   ]
+  },
+  {
+   "name": "maps_free_4",
+   "arm": "free",
+   "task": "maps",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 3.2173,
+    "invalid": 0,
+    "correct": 166,
+    "small": 40,
+    "reader": 47
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 3.0265,
+    "invalid": 0,
+    "correct": 59,
+    "small": 14,
+    "reader": 21
+   },
+   "paired": [
+    10,
+    25,
+    0.01667384780012071
+   ]
+  },
+  {
+   "name": "maps_free_5",
+   "arm": "free",
+   "task": "maps",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 4.6519,
+    "invalid": 0,
+    "correct": 192,
+    "small": 48,
+    "reader": 52
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 7.929,
+    "invalid": 0,
+    "correct": 64,
+    "small": 24,
+    "reader": 32
+   },
+   "paired": [
+    35,
+    24,
+    0.19252645776146274
+   ]
+  },
+  {
+   "name": "maps_train_0",
+   "arm": "train",
+   "task": "maps",
+   "index": 0,
+   "true": {
+    "error": null,
+    "seconds": 4.0585,
+    "invalid": 0,
+    "correct": 161,
+    "small": 40,
+    "reader": 46
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 3.9965,
+    "invalid": 0,
+    "correct": 68,
+    "small": 21,
+    "reader": 27
+   },
+   "paired": [
+    56,
+    76,
+    0.09781221450141868
+   ]
+  },
+  {
+   "name": "maps_train_1",
+   "arm": "train",
+   "task": "maps",
+   "index": 1,
+   "true": {
+    "error": null,
+    "seconds": 4.2145,
+    "invalid": 0,
+    "correct": 179,
+    "small": 50,
+    "reader": 51
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 4.1335,
+    "invalid": 0,
+    "correct": 66,
+    "small": 17,
+    "reader": 22
+   },
+   "paired": [
+    23,
+    25,
+    0.8854334972865132
+   ]
+  },
+  {
+   "name": "maps_train_2",
+   "arm": "train",
+   "task": "maps",
+   "index": 2,
+   "true": {
+    "error": "ValueError all the input array dimensions except for the concatenation axis must match exactly, but along dimension 2, the array at index 0 has size 320 and the array at index 1 has size 1",
+    "seconds": null,
+    "invalid": null
+   },
+   "shuffled": {
+    "error": "ValueError all the input array dimensions except for the concatenation axis must match exactly, but along dimension 2, the array at index 0 has size 320 and the array at index 1 has size 1",
+    "seconds": null,
+    "invalid": null
+   }
+  },
+  {
+   "name": "maps_train_3",
+   "arm": "train",
+   "task": "maps",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 5.399,
+    "invalid": 0,
+    "correct": 154,
+    "small": 37,
+    "reader": 44
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 5.2875,
+    "invalid": 0,
+    "correct": 81,
+    "small": 18,
+    "reader": 27
+   },
+   "paired": [
+    36,
+    63,
+    0.008633586943417947
+   ]
+  },
+  {
+   "name": "maps_train_4",
+   "arm": "train",
+   "task": "maps",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 4.7788,
+    "invalid": 0,
+    "correct": 174,
+    "small": 39,
+    "reader": 43
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 4.6799,
+    "invalid": 0,
+    "correct": 48,
+    "small": 11,
+    "reader": 17
+   },
+   "paired": [
+    38,
+    45,
+    0.5104099416812344
+   ]
+  },
+  {
+   "name": "maps_train_5",
+   "arm": "train",
+   "task": "maps",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 0.8878,
+    "invalid": 0,
+    "correct": 155,
+    "small": 47,
+    "reader": 52
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.8897,
+    "invalid": 0,
+    "correct": 43,
+    "small": 7,
+    "reader": 15
+   },
+   "paired": [
+    47,
+    73,
+    0.022082715809704306
+   ]
+  },
+  {
+   "name": "jobs_fixed_0",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 0,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "paired": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "jobs_fixed_1",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 1,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "paired": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "jobs_fixed_2",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 2,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 269
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 269
+   },
+   "paired": [
+    29,
+    292,
+    7.785078882836197e-56
+   ]
+  },
+  {
+   "name": "jobs_fixed_3",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "paired": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "jobs_fixed_4",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "paired": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "jobs_fixed_5",
+   "arm": "fixed",
+   "task": "jobs",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.0,
+    "invalid": 0,
+    "correct": 532
+   },
+   "paired": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "jobs_free_0",
+   "arm": "free",
+   "task": "jobs",
+   "index": 0,
+   "true": {
+    "error": null,
+    "seconds": 0.1464,
+    "invalid": 0,
+    "correct": 533
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 0.1488,
+    "invalid": 0,
+    "correct": 421
+   },
+   "paired": [
+    21,
+    20,
+    1
+   ]
+  },
+  {
+   "name": "jobs_free_1",
+   "arm": "free",
+   "task": "jobs",
+   "index": 1,
+   "true": {
+    "error": "ValueError operands could not be broadcast together with shapes (4096,20,20) (4096,20)",
+    "seconds": null,
+    "invalid": null
+   },
+   "shuffled": {
+    "error": "ValueError operands could not be broadcast together with shapes (4096,20,20) (4096,20)",
+    "seconds": null,
+    "invalid": null
+   }
+  },
+  {
+   "name": "jobs_free_2",
+   "arm": "free",
+   "task": "jobs",
+   "index": 2,
+   "true": {
+    "error": "ValueError operands could not be broadcast together with shapes (4096,2) (20,)",
+    "seconds": null,
+    "invalid": null
+   },
+   "shuffled": {
+    "error": "ValueError operands could not be broadcast together with shapes (4096,2) (20,)",
+    "seconds": null,
+    "invalid": null
+   }
+  },
+  {
+   "name": "jobs_free_3",
+   "arm": "free",
+   "task": "jobs",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 2.9382,
+    "invalid": 0,
+    "correct": 487
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 2.9398,
+    "invalid": 0,
+    "correct": 61
+   },
+   "paired": [
+    61,
+    106,
+    0.0006186947801814237
+   ]
+  },
+  {
+   "name": "jobs_free_4",
+   "arm": "free",
+   "task": "jobs",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 6.5193,
+    "invalid": 0,
+    "correct": 319
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 6.4946,
+    "invalid": 0,
+    "correct": 119
+   },
+   "paired": [
+    35,
+    248,
+    1.0485982795547178e-40
+   ]
+  },
+  {
+   "name": "jobs_free_5",
+   "arm": "free",
+   "task": "jobs",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 10.5877,
+    "invalid": 0,
+    "correct": 367
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 10.5767,
+    "invalid": 0,
+    "correct": 30
+   },
+   "paired": [
+    74,
+    239,
+    2.026470285572709e-21
+   ]
+  },
+  {
+   "name": "jobs_train_0",
+   "arm": "train",
+   "task": "jobs",
+   "index": 0,
+   "true": {
+    "error": "ValueError shape mismatch: value array of shape (4096,20,5) could not be broadcast to indexing result of shape (4096,20,20,5)",
+    "seconds": null,
+    "invalid": null
+   },
+   "shuffled": {
+    "error": "ValueError shape mismatch: value array of shape (4096,20,5) could not be broadcast to indexing result of shape (4096,20,20,5)",
+    "seconds": null,
+    "invalid": null
+   }
+  },
+  {
+   "name": "jobs_train_1",
+   "arm": "train",
+   "task": "jobs",
+   "index": 1,
+   "true": {
+    "error": null,
+    "seconds": 1.5697,
+    "invalid": 0,
+    "correct": 535
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 1.5685,
+    "invalid": 0,
+    "correct": 266
+   },
+   "paired": [
+    23,
+    20,
+    0.7607916425613439
+   ]
+  },
+  {
+   "name": "jobs_train_2",
+   "arm": "train",
+   "task": "jobs",
+   "index": 2,
+   "true": {
+    "error": null,
+    "seconds": 30.6071,
+    "invalid": 0,
+    "correct": 449
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 30.6379,
+    "invalid": 0,
+    "correct": 10
+   },
+   "paired": [
+    46,
+    129,
+    2.633142283931528e-10
+   ]
+  },
+  {
+   "name": "jobs_train_3",
+   "arm": "train",
+   "task": "jobs",
+   "index": 3,
+   "true": {
+    "error": null,
+    "seconds": 127.4451,
+    "invalid": 0,
+    "correct": 482
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 125.6654,
+    "invalid": 0,
+    "correct": 27
+   },
+   "paired": [
+    54,
+    104,
+    8.548342922070617e-05
+   ]
+  },
+  {
+   "name": "jobs_train_4",
+   "arm": "train",
+   "task": "jobs",
+   "index": 4,
+   "true": {
+    "error": null,
+    "seconds": 44.2894,
+    "invalid": 0,
+    "correct": 532
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 40.0258,
+    "invalid": 0,
+    "correct": 56
+   },
+   "paired": [
+    20,
+    20,
+    1
+   ]
+  },
+  {
+   "name": "jobs_train_5",
+   "arm": "train",
+   "task": "jobs",
+   "index": 5,
+   "true": {
+    "error": null,
+    "seconds": 14.9078,
+    "invalid": 0,
+    "correct": 540
+   },
+   "shuffled": {
+    "error": null,
+    "seconds": 15.3051,
+    "invalid": 0,
+    "correct": 319
+   },
+   "paired": [
+    23,
+    15,
+    0.2558750795433298
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "task": "maps",
+   "arm": "fixed",
+   "n": 349,
+   "valid": 6,
+   "average": 0.23638968481375358,
+   "working": 0.23638968481375358,
+   "shuffled": 0.23638968481375358,
+   "reader": 0.3524305555555556,
+   "repaired": 0.23638968481375358,
+   "repaired_valid": 6
+  },
+  {
+   "task": "maps",
+   "arm": "free",
+   "n": 349,
+   "valid": 5,
+   "average": 0.3887297039159503,
+   "working": 0.46647564469914043,
+   "shuffled": 0.1828080229226361,
+   "reader": 0.4079861111111111,
+   "repaired": 0.3887297039159503,
+   "repaired_valid": 5
+  },
+  {
+   "task": "maps",
+   "arm": "train",
+   "n": 349,
+   "valid": 5,
+   "average": 0.39302769818529126,
+   "working": 0.47163323782234956,
+   "shuffled": 0.17535816618911176,
+   "reader": 0.40972222222222227,
+   "repaired": 0.39302769818529126,
+   "repaired_valid": 5
+  },
+  {
+   "task": "jobs",
+   "arm": "fixed",
+   "n": 1000,
+   "valid": 6,
+   "average": 0.4881666666666667,
+   "working": 0.4881666666666667,
+   "shuffled": 0.4881666666666667,
+   "reader": null,
+   "repaired": 0.4881666666666667,
+   "repaired_valid": 6
+  },
+  {
+   "task": "jobs",
+   "arm": "free",
+   "n": 1000,
+   "valid": 4,
+   "average": 0.2843333333333333,
+   "working": 0.4265,
+   "shuffled": 0.15775,
+   "reader": null,
+   "repaired": 0.2843333333333333,
+   "repaired_valid": 4
+  },
+  {
+   "task": "jobs",
+   "arm": "train",
+   "n": 1000,
+   "valid": 5,
+   "average": 0.423,
+   "working": 0.5076,
+   "shuffled": 0.1356,
+   "reader": null,
+   "repaired": 0.423,
+   "repaired_valid": 5
+  }
+ ],
+ "sum_rule": 532,
+ "costs": {
+  "bid": [
+   2880,
+   5.0247945
+  ],
+  "fixed": [
+   1152,
+   1.0557525
+  ],
+  "games": [
+   240,
+   0.377256
+  ],
+  "label": [
+   648,
+   0.3478464
+  ],
+  "navigator": [
+   384,
+   2.9887836
+  ],
+  "plans": [
+   108,
+   1.1138985
+  ],
+  "prep": [
+   576,
+   0.4233768
+  ],
+  "programs": [
+   36,
+   1.2473967
+  ],
+  "recipe": [
+   2,
+   0.0182886
+  ],
+  "source": [
+   2688,
+   4.7625402
+  ],
+  "teamplans": [
+   288,
+   2.0200125
+  ]
+ }
+}
