@@ -14,3 +14,4 @@ runs/k3/fit-*/
 runs/k3/*.npz
 runs/repeat/fit-*/
 runs/repeat/*.npz
+runs/pending/
