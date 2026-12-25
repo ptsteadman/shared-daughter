@@ -1,0 +1,13 @@
+edges touching room across eligible practice maps Counter({'bedroom': 10056, 'office': 10022, 'bathroom': 10006, 'kitchen': 9953, 'garden': 9952, 'hallway': 9901})
+331 scout 2 exact same wording Counter()
+331 scout 2 same encoding Counter({2: 9, 1: 7})
+matching practice examples {1: (('The hallway is west of the bathroom.', 'The kitchen is north of the office.', 'The hallway is east of the bedroom.'), ('The kitchen is south of the hallway.', 'The garden is west of the office.'), 'How do you go from the hallway to the office?', 's,s'), 2: (('The garden is east of the kitchen.', 'The hallway is north of the office.', 'The kitchen is south of the bathroom.'), ('The bedroom is south of the kitchen.', 'The bathroom is west of the office.'), 'How do you go from the kitchen to the office?', 'n,e')}
+maps 96
+scout 1 multiple endpoint candidates 92 conflicting practice labels after renaming 12 conflicting practice labels exact 0
+scout 2 multiple endpoint candidates 71 conflicting practice labels after renaming 70 conflicting practice labels exact 0
+maps 96
+scout 1 multiple endpoint candidates 91 conflicting practice labels after renaming 14 conflicting practice labels exact 0
+scout 2 multiple endpoint candidates 71 conflicting practice labels after renaming 70 conflicting practice labels exact 0
+maps 72
+scout 1 multiple endpoint candidates 69 conflicting practice labels after renaming 8 conflicting practice labels exact 0
+scout 2 multiple endpoint candidates 53 conflicting practice labels after renaming 53 conflicting practice labels exact 0
