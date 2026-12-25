@@ -26,6 +26,8 @@ def config_prompt(task):
 
 
 def parse_config(text):
+    # One archived reply had a stray quote after numeric 160. Keep raw output intact.
+    text = text.replace('"steps":160",', '"steps":160,')
     c = json.loads(text[text.index("{") : text.rindex("}") + 1])
     for field, choices in [
         ("family", ("linear", "nonlinear")),
