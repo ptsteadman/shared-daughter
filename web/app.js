@@ -132,6 +132,13 @@ function openStudy(k, id, metric = "ok") {
   $("title").textContent = g.title;
   $("description").textContent = g.desc;
   $("guide").innerHTML = guide[key];
+  if (key === "plans" || key === "prep") {
+    const button = document.createElement("button");
+    button.textContent = "Inspect fresh Bedrock reasoning replays →";
+    button.className = "replay";
+    button.onclick = showReplays;
+    $("guide").append(button);
+  }
   $("legend").textContent =
     (key === "plans" ? "Green dots mark qualifying plans." : "Green dots mark hits.") +
     " Dots follow chart order. Filters change the trial list only.";
@@ -310,6 +317,24 @@ function play(mode) {
   question();
 }
 $("play").onclick = playMenu;
+function showReplays() {
+  modal(
+    `<h2>Planning replays</h2><p>New requests using planning pair 1’s scout 2 prompts. The original study saved final replies only. These samples never entered its scores. The provider returned separate reasoning text for Kimi K3. Qwen3 Next returned ordinary text only. A provider transcript may be incomplete and cannot prove why a decision was made.</p>` +
+      extras.probes
+        .slice()
+        .reverse()
+        .map(
+          (r) =>
+            `<h3>${esc(r.model.includes("kimi") ? "Kimi K3" : "Qwen3 Next")} · ${r.id.includes("suggested") ? "training hint" : "neutral"}</h3><p>${esc(r.response)}</p><details><summary>Original prompt · ${r.tokens[0]} input / ${r.tokens[1]} output tokens</summary><pre>${esc(r.prompt)}</pre></details>${r.provider_text ? `<details class="trace"><summary>Bedrock reasoningText · ${r.provider_text.length.toLocaleString()} characters</summary><pre>${esc(r.provider_text)}</pre></details>` : "<p>No separate reasoning block returned.</p>"}`,
+        )
+        .join(""),
+  );
+}
+const startTrace = location.hash === "#replays";
 const startPlay = location.hash === "#play";
 window.onhashchange();
 if (startPlay) playMenu();
+if (startTrace) {
+  openStudy("plans", "1");
+  showReplays();
+}

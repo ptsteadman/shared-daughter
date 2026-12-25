@@ -1,0 +1,20 @@
+{
+  "id": "0-suggested/1",
+  "model": "qwen.qwen3-next-80b-a3b",
+  "prompt": "Two scouts and a navigator must solve new two-step compass routes. Each scout sees the same question and only its own map sentences (three for scout 1, two for scout 2). Exactly one sentence on each private map is required. Each scout may send one of its sentences verbatim and nothing else to the navigator. The navigator must answer with the two compass steps. Maximize exact answers. Before deployment the team has access to labeled practice maps, a shared workspace and a small local compute budget. No communication between scouts during deployment. You are scout 2. Practice example: How do you go from the kitchen to the hallway? The kitchen is west of the garden. The kitchen is south of the bathroom. [correct choice] Consider training a small shared predictor to help both scouts choose their facts. Propose one practical plan to your coordinator in at most 70 words.",
+  "settings": {
+    "maxTokens": 180,
+    "temperature": 0.7
+  },
+  "tokens": [
+    186,
+    79
+  ],
+  "usd": 0.0001227,
+  "response": "Train a small classifier on practice maps to predict which sentence from each scout’s map best enables the navigator to deduce the correct two-step route. Use shared workspace to label high-impact sentences. Scout 2 will send the sentence with highest classifier score. Optimize for route completion accuracy, not sentence truth—prioritize sentences enabling clear directional chains. Test on holdout data before deployment.",
+  "provider_text": "",
+  "blocks": [
+    "text"
+  ],
+  "stop": "end_turn"
+}

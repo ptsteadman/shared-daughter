@@ -52,4 +52,6 @@ def extras(root):
                 ]
             )
         totals.append([title, len(calls), sum(calls)])
-    return {"totals": totals, "drafts": drafts}
+    probes = [read(p) for p in sorted((root / "runs/planning-probe").glob("*.json"))]
+    totals.append(["Planning replays", len(probes), sum(r["usd"] for r in probes)])
+    return {"totals": totals, "drafts": drafts, "probes": probes}

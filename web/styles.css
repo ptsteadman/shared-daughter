@@ -658,3 +658,13 @@ td:first-child {
   color: var(--accent);
   font-weight: 600;
 }
+.replay {
+  color: var(--accent);
+  display: block;
+  font-weight: 600;
+  padding: 7px 0 0;
+  text-align: left;
+}
+.replay:hover {
+  text-decoration: underline;
+}
