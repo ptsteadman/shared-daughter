@@ -8,7 +8,7 @@ ROOT=Path("runs/repeat" if REPEAT else "runs/k3")
 MODEL="us.moonshotai.kimi-k3"
 QWEN="qwen.qwen3-next-80b-a3b"
 LOG=logging.getLogger(__name__)
-LIMIT=14.0
+LIMIT=21.0 if REPEAT else 14.0
 
 def read(path):
     return [json.loads(s) for s in path.read_text().splitlines()] if path.exists() else []
