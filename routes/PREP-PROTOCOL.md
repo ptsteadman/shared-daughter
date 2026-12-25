@@ -27,3 +27,9 @@ Score whether both necessary facts arrived and exact route answers separately. U
 ## Exploratory sensitivity check
 
 Added after reading the anonymous primary plans and before exposing their assignment or any execution outcomes. Many plans mention fitting classifiers. Even explicit access to practice labels and shared compute might prompt that choice. A separate set of 12 teams gets the same example inputs without highlighting the correct choice and no mention of labeled practice, a workspace, compute, or training. This follow-up measures plans only. It changes several cues jointly and is outside the primary comparison.
+
+## Order and attribution check
+
+Before deployment, fix a reversed order on alternate maps in each matched block of eight. Finish a team's two choices and navigator response before its counterpart on the same map. Every scout receives at most 70 words of the paired team's own coordinator memo and only its own private facts. Unimplemented plans explicitly receive no tool. The navigator sees the selected sentences and question only. This is an intention-to-treat comparison of the preparation hint under a specific runner. The runner supplies a ranker when compatible and cannot execute arbitrary proposals.
+
+In a separate provenance check, keep one frozen external checkpoint, recommendations, private map and sampling settings fixed on the next 72 maps. Compare no authorship statement with “Your team trained this predictor” and “Another team trained this predictor.” Each of the six possible presentation orders appears 12 times. These are simulated statements to isolated model calls. No person is deceived. This measures changes under wording, not actual beliefs or benefits of co-training. The estimated cost guard checks cumulative logged spend before each 24-call block.
