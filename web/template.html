@@ -6,12 +6,13 @@
 <style>@@STYLE@@</style>
 </head>
 <body>
-<header><div class="brand"><svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><g fill="none" stroke="#2958cf" stroke-width="3"><path d="M4 4h10a16 16 0 0 1 0 32H4z"/><path d="M12 10h10a10 10 0 0 1 0 20H12z"/><path d="M20 16h10a4 4 0 0 1 0 8H20z"/></g></svg><strong>Shared Daughter</strong><span>Experiment browser</span></div><a href="https://github.com/ptsteadman/shared-daughter" target="_blank" rel="noopener">GitHub ↗</a></header>
+<header><div class="brand"><svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><g fill="none" stroke="#2958cf" stroke-width="3"><path d="M4 4h10a16 16 0 0 1 0 32H4z"/><path d="M12 10h10a10 10 0 0 1 0 20H12z"/><path d="M20 16h10a4 4 0 0 1 0 8H20z"/></g></svg><strong>Shared Daughter</strong><span>Experiment browser</span></div><div class="inputs"><button id="spend"></button><a href="https://github.com/ptsteadman/shared-daughter" target="_blank" rel="noopener">GitHub ↗</a></div></header><dialog id="modal"><form method="dialog"><button>Close ×</button></form><div id="sheet"></div></dialog>
 <main>
+<div class="intro"><div><strong>Can a shared predictor help agents cooperate?</strong> Daughter was a poetry model. Here we test its public checkpoint and give separate agents small models trained on practice tasks.</div><button id="strategies">Agent-written code ↗</button></div>
 <nav id="tabs" aria-label="Experiments"></nav>
 <section class="overview"><div><div class="eyebrow" id="caption"></div><h1 id="title"></h1><p id="description"></p><select id="metric" aria-label="Scoring metric" hidden><option value="ok">Optimal pair</option><option value="feasible">Feasible agreement</option></select><div class="meta"><span id="price"></span><a id="source" target="_blank" rel="noopener">Source data ↗</a></div></div><div class="score" id="bars"></div></section>
-<section class="tools"><h2>Trials <span id="count"></span></h2><div class="inputs"><input id="query" type="search" placeholder="Search trials…" aria-label="Search trials"><select aria-label="Filter results" id="filter"><option value="all">All outcomes</option><option value="diff">Mixed outcomes</option><option value="win">All passed</option><option value="loss">All missed</option></select></div></section>
-<div class="explorer">
+<section class="guide" id="guide"></section><section class="tools"><h2>Trials <span id="count"></span></h2><div class="inputs"><input id="query" type="search" placeholder="Search trials…" aria-label="Search trials"><select aria-label="Filter results" id="filter"><option value="all">All outcomes</option><option value="diff">Mixed outcomes</option><option value="win">All passed</option><option value="loss">All missed</option></select></div></section>
+<p class="legend" id="legend"></p><div class="explorer">
 <aside><div id="list" role="group" aria-label="Select a trial"></div></aside>
 <article id="detail" aria-live="polite"></article>
 </div>

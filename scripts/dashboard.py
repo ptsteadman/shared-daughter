@@ -1,0 +1,55 @@
+"""Compact cost ledger and design artifacts for the offline dashboard."""
+
+import json
+from coordination.experiment import cost
+
+
+def extras(root):
+    def read(path):
+        return json.loads((root / path).read_text())
+
+    runs = read("routes/costs.json")["runs"]
+    totals = [
+        [
+            "Maps, plans and codes",
+            sum(x["calls"] for x in runs.values()),
+            sum(x["usd"] for x in runs.values()),
+        ]
+    ]
+    for name, label in [
+        ("pilot", "Recipes and first pilot"),
+        ("calls", "Offers and leads"),
+    ]:
+        calls = [
+            json.loads(l)
+            for l in (root / f"runs/coordination/{name}.jsonl").read_text().splitlines()
+        ]
+        totals.append([label, len(calls), sum(map(cost, calls))])
+    outcomes = read("runs/design/results.json")
+    drafts = []
+    for folder, title in [
+        ("", "Initial · 1 min"),
+        ("extended", "Extended · 30 min"),
+        ("long", "Long output · 30 min"),
+    ]:
+        calls = []
+        for path in sorted((root / "runs/design" / folder).glob("*-*.json")):
+            r = read(path)
+            name = "_".join(filter(None, [folder, path.stem.replace("-", "_")]))
+            result = outcomes[name]
+            calls.append(cost(r))
+            drafts.append(
+                [
+                    title,
+                    r["model"],
+                    path.stem.split("-")[1],
+                    result.get("optimal"),
+                    result.get("feasible"),
+                    result.get("error"),
+                    r["prompt"],
+                    r["response"],
+                    cost(r),
+                ]
+            )
+        totals.append([title, len(calls), sum(calls)])
+    return {"totals": totals, "drafts": drafts}

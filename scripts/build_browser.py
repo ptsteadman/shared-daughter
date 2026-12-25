@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "routes"))
 from data import check, partitions
 
 from coordination.experiment import cost
-from coordination.tasks import game
+from coordination.tasks import game, positions
 
 
 def read(path):
@@ -129,9 +129,22 @@ def maps():
                 )
                 if key != "map":
                     detail += " · Order " + str(scored[x["id"], method]["slot"] + 1)
+                choices = []
+                for k, v in enumerate(turns[:-1]):
+                    tip = re.search(r"recommends fact (\d+)", v["prompt"])
+                    note = f"Tip {tip[1]} → " if tip else ""
+                    choices.append(
+                        f"Scout {k + 1} · "
+                        + note
+                        + "sent "
+                        + v.get("response", v.get("text", ""))
+                    )
+                if choices:
+                    detail = "\n".join(choices) + "\n\n" + detail
                 cards.append(card(label, isright, out, detail, turns))
             info = "\n".join(
-                f"Scout {k + 1} · " + " ".join(x["facts"][j] for j in g)
+                f"Scout {k + 1} · "
+                + " ".join(f"{a + 1}. " + x["facts"][j] for a, j in enumerate(g))
                 for k, g in enumerate(x["groups"])
             )
             items.append(
@@ -146,6 +159,19 @@ def maps():
                     info,
                 )
             )
+            rooms = [
+                set(re.findall(r"the (\w+)", x["facts"][j].lower()))
+                for j in x["support"]
+            ]
+            (middle,) = rooms[0] & rooms[1]
+            items[-1]["route"] = [
+                x["q"].split("from the ")[1].split(" to the ")[0],
+                x["q"].split(" to the ")[-1].rstrip("?"),
+                x["answer"],
+                middle,
+            ]
+            if key == "prep":
+                items[-1]["plan"] = i // 8 + 1
         usd = sum(x["usd"] for k, x in costs.items() if k.startswith(file + ".jsonl"))
         results[key] = group(
             title, desc, "Exact route", items, "routes/" + file + ".jsonl", usd
@@ -179,7 +205,7 @@ def plans():
                     n,
                     lead in adopters,
                     answer,
-                    turns[lead]["text"],
+                    "",
                     [turns[p + x] for x in ("0", "1", "lead")],
                 )
             )
@@ -270,11 +296,20 @@ def crossplay():
                         m + " → " + q,
                         ans == fact,
                         code + " → " + letter,
-                        ans,
+                        ans + "\n\n" + "\n".join(reader["prompt"].splitlines()[-4:]),
                         [writer, reader],
                     )
                 )
-        items.append(row(i + 1, fact, fact, cards))
+        items.append(
+            row(
+                i + 1,
+                fact,
+                fact,
+                cards,
+                "Options for the last reader\n"
+                + "\n".join(reader["prompt"].splitlines()[-4:]),
+            )
+        )
     return group(
         "Four-letter codes",
         "Both readers receive the same code from each sender. Their four choices specify the rooms, leaving the direction to infer.",
@@ -332,14 +367,24 @@ def games():
                             role = arm.removeprefix("lead-") if k == w else arm
                             turns.append(c[f"{m}/{t}/{i}/{role}/{k}"])
                     info = "\n".join(
-                        f"Bidder {k + 1} · " + ", ".join(map(str, offer))
+                        f"Bidder {k + 1} · "
+                        + ", ".join(f"{j} ({g.options[k][j]})" for j in offer)
                         for k, offer in enumerate(x["offers"])
                     )
                     if val is not None:
                         info += f"\nSelected · {g.options[0][ai]} + {g.options[1][bi]}"
+                        if val > opt:
+                            info += f"\nFeasible · {val - opt} above optimum"
+                    elif t == "jobs":
+                        info += "\nNo split ID in common"
+                    else:
+                        info += "\nEvery offered pair collides"
                     if arm.startswith("lead"):
                         info += f"\nWorker · {w + 1}   Lead · {2 - w}"
                     if arm in ("shared", "lead-shared", "auto"):
+                        info += "\nTips · " + " / ".join(
+                            ", ".join(map(str, v)) for v in x["tips"]
+                        )
                         conf = read("runs/coordination/" + m + "-" + t + ".json")[
                             "config"
                         ]
@@ -377,6 +422,12 @@ def games():
                     cards,
                 )
             )
+            if t == "paths":
+                items[-1]["paths"] = [
+                    positions(g.options[k][j], k) for k, j in enumerate((a, b))
+                ]
+            if t == "jobs":
+                items[-1]["split"] = [g.options[0][a], g.options[1][b]]
         results[t] = group(
             name,
             desc
@@ -393,6 +444,8 @@ if __name__ == "__main__":
     data = (
         maps() | {"plans": plans(), "codes": crossplay(), "poetry": poetry()} | games()
     )
+    for i, r in enumerate(data["plans"]["rows"]):
+        r["maps"] = [j["id"] for j in data["prep"]["rows"] if j["plan"] == i + 1]
     for k, d in data.items():
         print(
             k,
@@ -402,6 +455,9 @@ if __name__ == "__main__":
                 for arm in zip(*(r["cards"] for r in d["rows"]))
             ],
         )
+    from dashboard import extras
+
+    data["_extra"] = extras(ROOT)
     html = (ROOT / "web/template.html").read_text()
     for tag, path in [("STYLE", "styles.css"), ("APP", "app.js")]:
         html = html.replace("@@" + tag + "@@", (ROOT / "web" / path).read_text())
