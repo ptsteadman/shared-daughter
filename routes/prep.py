@@ -1,9 +1,13 @@
 """Collect unconstrained proposals before deciding how to execute them."""
 
-import json, os, random, sys
-from pathlib import Path
+import json
+import os
+import random
+import sys
 from concurrent.futures import ThreadPoolExecutor
-from data import partitions, SEED, sample
+from pathlib import Path
+
+from data import SEED, partitions, sample
 from run import MODEL
 
 condition = {
@@ -57,16 +61,16 @@ def invoke_all(jobs, file, budget, temp):
             messages=[{"role": "user", "content": [{"text": p}]}],
             inferenceConfig={"maxTokens": budget, "temperature": temp},
         )
-        return dict(
-            id=key,
-            model=MODEL,
-            prompt=p,
-            text="".join(
+        return {
+            "id": key,
+            "model": MODEL,
+            "prompt": p,
+            "text": "".join(
                 x.get("text", "") for x in res["output"]["message"]["content"]
             ),
-            stop=res["stopReason"],
-            tokens=[res["usage"]["inputTokens"], res["usage"]["outputTokens"]],
-        )
+            "stop": res["stopReason"],
+            "tokens": [res["usage"]["inputTokens"], res["usage"]["outputTokens"]],
+        }
 
     with ThreadPoolExecutor(max_workers=3) as pool, file.open("a") as f:
         for row in pool.map(invoke, todo):
@@ -128,9 +132,10 @@ def plan():
     assert len(keys) == 72
     rng.shuffle(keys)
     anonymous = {
-        f"P{i:02d}": dict(
-            role="lead" if k.endswith("lead") else "scout", text=cache[k]["text"]
-        )
+        f"P{i:02d}": {
+            "role": "lead" if k.endswith("lead") else "scout",
+            "text": cache[k]["text"],
+        }
         for i, k in enumerate(keys)
     }
     Path("blind.json").write_text(

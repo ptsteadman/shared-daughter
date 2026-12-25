@@ -1,0 +1,7 @@
+['qwen.qwen3-next-80b-a3b', 'mistral.ministral-3-3b-instruct'] [[38, 19], [23, 17]] valid 256 matched minus crossed 0.1015625 paired interval 0.03125 0.171875
+identical sender codes 0
+The bathroom is north of the garden. BNGH BATH
+The office is west of the garden. OWGK WEST
+The garden is west of the bathroom. GWOB BATH
+The bedroom is south of the garden. BDSG BED
+The garden is east of the kitchen. KEGH KITC

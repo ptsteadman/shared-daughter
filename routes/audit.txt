@@ -1,0 +1,29 @@
+counts 864 Counter({'end_turn': 837, 'max_tokens': 27})
+overlap full 0 train rows 11978 encoded distinct train 4300 test 175
+overlap partial 5 encoded 149
+sender Counter({('valid', 'plain'): 192, ('valid', 'advice'): 192, ('agree', 'advice'): 151, ('correct', 'auto'): 139, ('correct', 'advice'): 129, ('correct', 'plain'): 103, ('correct', 'rule'): 99, ('agree', 'plain'): 94})
+plain Counter({(False, False): 66, (True, True): 19, (True, False): 9, (False, True): 2}) got 28 correct 21
+rule Counter({(False, False): 63, (True, True): 17, (True, False): 9, (False, True): 7}) got 26 correct 24
+advice Counter({(False, False): 50, (True, True): 33, (True, False): 12, (False, True): 1}) got 45 correct 34
+auto Counter({(False, False): 44, (True, True): 39, (True, False): 11, (False, True): 2}) got 50 correct 41
+all Counter({(True, False): 72, (True, True): 24}) got 96 correct 24
+different responses, identical prompts 29 332
+rule wins 18 losses 15 p 0.7283324808813632
+advice wins 19 losses 6 p 0.01463329792022705
+auto wins 29 losses 9 p 0.0016580525261815637
+all wins 17 losses 14 p 0.720100131817162
+stops Counter({('advice', 'end_turn'): 281, ('plain', 'end_turn'): 279, ('all', 'end_turn'): 96, ('auto', 'end_turn'): 93, ('rule', 'end_turn'): 88, ('plain', 'max_tokens'): 9, ('rule', 'max_tokens'): 8, ('advice', 'max_tokens'): 7, ('auto', 'max_tokens'): 3})
+trunc 432/rule/read 'The map facts do not provide any information about the location of'
+trunc 786/rule/read 'The question asks how to go from the garden to the kitchen'
+trunc 703/rule/read 'The map facts do not provide any information about the location of'
+trunc 6/rule/read 'The map facts provided do not mention the kitchen at all.'
+trunc 912/plain/read 'The map facts provided only describe the relative positions of the bathroom'
+identical prompts repeated 109
+auto 50 Counter({(True, True): 104, (True, False): 45, (False, True): 35, (False, False): 8})
+lookup 38 Counter({(True, True): 102, (True, False): 47, (False, False): 22, (False, True): 21})
+first 19 Counter({(True, False): 87, (True, True): 62, (False, False): 26, (False, True): 17})
+replies plain valid exact format 87 top [('w,s', 27), ('s,e', 17), ('s,w', 16), ('n,e', 6)]
+replies rule valid exact format 88 top [('s,e', 22), ('w,s', 21), ('s,w', 21), ('e,s', 7)]
+replies advice valid exact format 89 top [('s,w', 26), ('s,e', 14), ('w,s', 13), ('e,s', 6)]
+replies auto valid exact format 93 top [('w,s', 22), ('s,w', 20), ('s,e', 15), ('w,n', 6)]
+replies all valid exact format 96 top [('s,w', 25), ('w,s', 22), ('s,e', 19), ('w,n', 10)]

@@ -1,0 +1,3674 @@
+[
+ {
+  "index": 0,
+  "case": 940,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 0,
+  "case": 940,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 0,
+  "case": 940,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 1,
+  "case": 565,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 1,
+  "case": 565,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 1,
+  "case": 565,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 2,
+  "case": 201,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 2,
+  "case": 201,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 2,
+  "case": 201,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 3,
+  "case": 191,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 3,
+  "case": 191,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 3,
+  "case": 191,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 4,
+  "case": 369,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 4,
+  "case": 369,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 4,
+  "case": 369,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 5,
+  "case": 916,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 5,
+  "case": 916,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 5,
+  "case": 916,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 6,
+  "case": 155,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   4,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 6,
+  "case": 155,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 6,
+  "case": 155,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 7,
+  "case": 774,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 7,
+  "case": 774,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 7,
+  "case": 774,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 8,
+  "case": 943,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 8,
+  "case": 943,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 8,
+  "case": 943,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 9,
+  "case": 769,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 9,
+  "case": 769,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 9,
+  "case": 769,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 10,
+  "case": 361,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 10,
+  "case": 361,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 10,
+  "case": 361,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 11,
+  "case": 236,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 11,
+  "case": 236,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 11,
+  "case": 236,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 12,
+  "case": 219,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 12,
+  "case": 219,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 12,
+  "case": 219,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 13,
+  "case": 761,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 13,
+  "case": 761,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 13,
+  "case": 761,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 14,
+  "case": 955,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 14,
+  "case": 955,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 14,
+  "case": 955,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 15,
+  "case": 422,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 15,
+  "case": 422,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 15,
+  "case": 422,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 16,
+  "case": 922,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 16,
+  "case": 922,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 16,
+  "case": 922,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 17,
+  "case": 269,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 17,
+  "case": 269,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 17,
+  "case": 269,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 18,
+  "case": 991,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 18,
+  "case": 991,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 18,
+  "case": 991,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 19,
+  "case": 973,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 19,
+  "case": 973,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 19,
+  "case": 973,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 20,
+  "case": 461,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 20,
+  "case": 461,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 20,
+  "case": 461,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 21,
+  "case": 180,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 21,
+  "case": 180,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 21,
+  "case": 180,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 22,
+  "case": 418,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 22,
+  "case": 418,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 22,
+  "case": 418,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 23,
+  "case": 768,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 23,
+  "case": 768,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 23,
+  "case": 768,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 24,
+  "case": 819,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 24,
+  "case": 819,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 24,
+  "case": 819,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 25,
+  "case": 135,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 25,
+  "case": 135,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 25,
+  "case": 135,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 26,
+  "case": 962,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 26,
+  "case": 962,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 26,
+  "case": 962,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 27,
+  "case": 114,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 27,
+  "case": 114,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 27,
+  "case": 114,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 28,
+  "case": 446,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 28,
+  "case": 446,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 28,
+  "case": 446,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 29,
+  "case": 618,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 29,
+  "case": 618,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 29,
+  "case": 618,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 30,
+  "case": 855,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   4,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 30,
+  "case": 855,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   4,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 30,
+  "case": 855,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   4,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 31,
+  "case": 939,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 31,
+  "case": 939,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 31,
+  "case": 939,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 32,
+  "case": 998,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 32,
+  "case": 998,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 32,
+  "case": 998,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 33,
+  "case": 279,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 33,
+  "case": 279,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 33,
+  "case": 279,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 34,
+  "case": 927,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 34,
+  "case": 927,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 34,
+  "case": 927,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 35,
+  "case": 575,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 35,
+  "case": 575,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 35,
+  "case": 575,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 36,
+  "case": 512,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 36,
+  "case": 512,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 36,
+  "case": 512,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 37,
+  "case": 485,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 37,
+  "case": 485,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 37,
+  "case": 485,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 38,
+  "case": 670,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 38,
+  "case": 670,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 38,
+  "case": 670,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 39,
+  "case": 600,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 39,
+  "case": 600,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 39,
+  "case": 600,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 40,
+  "case": 499,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 40,
+  "case": 499,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 40,
+  "case": 499,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 41,
+  "case": 918,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 41,
+  "case": 918,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 41,
+  "case": 918,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 42,
+  "case": 459,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 42,
+  "case": 459,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 42,
+  "case": 459,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   3,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 43,
+  "case": 541,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 43,
+  "case": 541,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   4,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 43,
+  "case": 541,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 44,
+  "case": 967,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 44,
+  "case": 967,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 44,
+  "case": 967,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 1,
+  "grounded": 0
+ },
+ {
+  "index": 45,
+  "case": 799,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 45,
+  "case": 799,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 45,
+  "case": 799,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 46,
+  "case": 317,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 46,
+  "case": 317,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 46,
+  "case": 317,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 47,
+  "case": 698,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 47,
+  "case": 698,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   1,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 47,
+  "case": 698,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 48,
+  "case": 554,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 48,
+  "case": 554,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 48,
+  "case": 554,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 49,
+  "case": 586,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 49,
+  "case": 586,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 49,
+  "case": 586,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 50,
+  "case": 707,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 50,
+  "case": 707,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 50,
+  "case": 707,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 51,
+  "case": 890,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 51,
+  "case": 890,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   0,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 51,
+  "case": 890,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 52,
+  "case": 965,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 52,
+  "case": 965,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 52,
+  "case": 965,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 53,
+  "case": 336,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   1,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 53,
+  "case": 336,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 53,
+  "case": 336,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 54,
+  "case": 789,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 54,
+  "case": 789,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 54,
+  "case": 789,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 55,
+  "case": 739,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 55,
+  "case": 739,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 55,
+  "case": 739,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 56,
+  "case": 372,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 56,
+  "case": 372,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 56,
+  "case": 372,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 57,
+  "case": 339,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 57,
+  "case": 339,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 57,
+  "case": 339,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 58,
+  "case": 80,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 58,
+  "case": 80,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 58,
+  "case": 80,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   2,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 59,
+  "case": 176,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 59,
+  "case": 176,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 59,
+  "case": 176,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   3,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 0,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 60,
+  "case": 264,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   3,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 60,
+  "case": 264,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   3,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 60,
+  "case": 264,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   3,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 61,
+  "case": 377,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 61,
+  "case": 377,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 61,
+  "case": 377,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 62,
+  "case": 93,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 62,
+  "case": 93,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 62,
+  "case": 93,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 63,
+  "case": 49,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   0,
+   4
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 63,
+  "case": 49,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 63,
+  "case": 49,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   0,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 64,
+  "case": 724,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 64,
+  "case": 724,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 64,
+  "case": 724,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 65,
+  "case": 245,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 65,
+  "case": 245,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 65,
+  "case": 245,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 66,
+  "case": 43,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 66,
+  "case": 43,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   1,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 66,
+  "case": 43,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   0,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 67,
+  "case": 306,
+  "arm": "other",
+  "slot": 0,
+  "selected": [
+   1,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 67,
+  "case": 306,
+  "arm": "own",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 67,
+  "case": 306,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 68,
+  "case": 157,
+  "arm": "unlabeled",
+  "slot": 0,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 68,
+  "case": 157,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 68,
+  "case": 157,
+  "arm": "own",
+  "slot": 2,
+  "selected": [
+   4,
+   2
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 69,
+  "case": 242,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 69,
+  "case": 242,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 69,
+  "case": 242,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   0,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 70,
+  "case": 62,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 70,
+  "case": 62,
+  "arm": "unlabeled",
+  "slot": 1,
+  "selected": [
+   2,
+   1
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 1,
+  "received": 1,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 70,
+  "case": 62,
+  "arm": "other",
+  "slot": 2,
+  "selected": [
+   2,
+   3
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 0,
+  "right": 0,
+  "grounded": 0
+ },
+ {
+  "index": 71,
+  "case": 395,
+  "arm": "own",
+  "slot": 0,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 71,
+  "case": 395,
+  "arm": "other",
+  "slot": 1,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ },
+ {
+  "index": 71,
+  "case": 395,
+  "arm": "unlabeled",
+  "slot": 2,
+  "selected": [
+   4,
+   0
+  ],
+  "maps": 1,
+  "choices": 2,
+  "suggestions": 2,
+  "agreed": 2,
+  "received": 1,
+  "right": 1,
+  "grounded": 1
+ }
+]

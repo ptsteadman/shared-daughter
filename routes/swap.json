@@ -1,0 +1,40 @@
+[
+  {
+    "sender": 0,
+    "literal_bytes": 4730,
+    "bits_per_byte": 1.59125,
+    "conditions": {
+      "matched": {
+        "exact": 1000,
+        "teacher_forced_correct": 64000
+      },
+      "other_seed": {
+        "exact": 431,
+        "teacher_forced_correct": 63186
+      },
+      "same_last_8": {
+        "exact": 8,
+        "teacher_forced_correct": 60959
+      }
+    }
+  },
+  {
+    "sender": 1,
+    "literal_bytes": 4807,
+    "bits_per_byte": 1.600875,
+    "conditions": {
+      "matched": {
+        "exact": 1000,
+        "teacher_forced_correct": 64000
+      },
+      "other_seed": {
+        "exact": 447,
+        "teacher_forced_correct": 63263
+      },
+      "same_last_8": {
+        "exact": 0,
+        "teacher_forced_correct": 61118
+      }
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "runs": {
+    "calls.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 864,
+      "input": 78624,
+      "output": 2451,
+      "usd": 0.0147348
+    },
+    "cross.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 192,
+      "input": 17511,
+      "output": 491,
+      "usd": 0.00321585
+    },
+    "cross.jsonl mistral.ministral-3-3b-instruct": {
+      "calls": 192,
+      "input": 16619,
+      "output": 582,
+      "usd": 0.0017201
+    },
+    "label-eval.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 648,
+      "input": 65880,
+      "output": 1836,
+      "usd": 0.0120852
+    },
+    "minimal.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 36,
+      "input": 7801,
+      "output": 3324,
+      "usd": 0.00515895
+    },
+    "plans.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 72,
+      "input": 16874,
+      "output": 6066,
+      "usd": 0.0098103
+    },
+    "prep-eval.jsonl qwen.qwen3-next-80b-a3b": {
+      "calls": 576,
+      "input": 91712,
+      "output": 1479,
+      "usd": 0.0155316
+    }
+  },
+  "estimated_usd": 0.0622568
+}

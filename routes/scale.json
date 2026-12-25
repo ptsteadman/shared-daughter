@@ -1,0 +1,11 @@
+{
+  "parameters": 675456,
+  "seconds": 2.4909723750315607,
+  "peak_mlx_bytes": 155047716,
+  "steps": 400,
+  "batch": 8,
+  "context": 128,
+  "tokens": 409600,
+  "train_loss_first20": 2.628690296411514,
+  "train_loss_last20": 0.16852620244026184
+}

@@ -1,7 +1,8 @@
 # Shared Daughter
 
-Can a small predictor trained on messages from separate sessions help them tell one another what changed? This repository contains two experiments and their negative controls.
+Can a small predictor trained on messages from separate sessions help them tell one another what changed? This repository contains independent experiments and their negative controls.
 
+* [Routes and shared weights](routes/) tests private scout messages, voluntary preparation, model attribution and checkpoint swaps. [Read the protocol](routes/PREP-PROTOCOL.md) and [paired results](routes/outcomes.txt).
 * [Snapshot](snapshot/) probes OpenAI’s public step-400 poetry model. Seventeen independent samples reveal a five-bit opening surprisingly well. Knowing just the first-character distributions suffices for most of the effect.
 * [Lab](lab/) trains a new 5,184-parameter next-word model on a synthetic feed built from phrases invented by three Qwen sessions. In a four-way detection game, an arithmetic decoder operating on prediction errors beats a frequency vote. A contextual lookup table does just as well. The language model voting experiment is much weaker.
 

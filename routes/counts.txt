@@ -1,0 +1,6 @@
+plain {'received': 28, 'correct': 21, 'grounded': 19} calls 288 tokens 26961
+advice {'received': 45, 'correct': 34, 'grounded': 33} calls 288 tokens 29247
+auto {'received': 50, 'correct': 41, 'grounded': 39} calls 96 tokens 7515
+rule {'received': 26, 'correct': 24, 'grounded': 17} calls 96 tokens 7560
+all {'received': 96, 'correct': 24, 'grounded': 24} calls 96 tokens 9792
+cross tokens 35203
