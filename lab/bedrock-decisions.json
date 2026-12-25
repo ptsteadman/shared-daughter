@@ -1,0 +1,3077 @@
+{
+  "model": "qwen.qwen3-next-80b-a3b",
+  "results": [
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 0,
+      "t": 0,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.45\nB memory nearly full -0.8\nC network link down -1.5\nD processor overheating -1.15",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 1,
+      "t": 0,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.06\nB memory nearly full 1.04\nC network link down 5.88\nD processor overheating 0.02",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 2,
+      "t": 0,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.41\nB memory nearly full -0.77\nC network link down -1.44\nD processor overheating -0.19",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 3,
+      "t": 0,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.04\nB memory nearly full 1.03\nC network link down 5.95\nD processor overheating 0.98",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 4,
+      "t": 0,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.13\nB memory nearly full -1.76\nC network link down 0.49\nD processor overheating 0.14",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 5,
+      "t": 0,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.4\nB memory nearly full 0.08\nC network link down 7.9\nD processor overheating 0.63",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 6,
+      "t": 1,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.73\nB memory nearly full 0.63\nC network link down 0.65\nD processor overheating 0.45",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 7,
+      "t": 1,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.15\nB memory nearly full 7.97\nC network link down 1.97\nD processor overheating 1.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 8,
+      "t": 1,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.69\nB memory nearly full 1.5\nC network link down -0.34\nD processor overheating -0.47",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 9,
+      "t": 1,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.37\nB memory nearly full 8.68\nC network link down 1.02\nD processor overheating 0.93",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 10,
+      "t": 1,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.48\nB memory nearly full -0.36\nC network link down -0.36\nD processor overheating 0.24",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 11,
+      "t": 1,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.28\nB memory nearly full 6.96\nC network link down 0.99\nD processor overheating 0.78",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 12,
+      "t": 2,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.2\nB memory nearly full 0.6\nC network link down -0.31\nD processor overheating -0.49",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 13,
+      "t": 2,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.08\nB memory nearly full 7.94\nC network link down 1.01\nD processor overheating 0.97",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 14,
+      "t": 2,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.89\nB memory nearly full -1.32\nC network link down 4.57\nD processor overheating -1.36",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 15,
+      "t": 2,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.17\nB memory nearly full 5.86\nC network link down 5.93\nD processor overheating 0.04",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 16,
+      "t": 2,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.41\nB memory nearly full 0.6\nC network link down -1.31\nD processor overheating 0.3",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 17,
+      "t": 2,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.21\nB memory nearly full 7.91\nC network link down 0.04\nD processor overheating 0.84",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 18,
+      "t": 3,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.71\nB memory nearly full -0.37\nC network link down -1.3\nD processor overheating 2.38",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 19,
+      "t": 3,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.17\nB memory nearly full 6.97\nC network link down 0.02\nD processor overheating 3.84",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 20,
+      "t": 3,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.55\nB memory nearly full -1.33\nC network link down -0.26\nD processor overheating 3.14",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 21,
+      "t": 3,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.51\nB memory nearly full 5.85\nC network link down 1.1\nD processor overheating 4.54",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 22,
+      "t": 3,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.03\nB memory nearly full -1.37\nC network link down -1.31\nD processor overheating 0.65",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 23,
+      "t": 3,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.83\nB memory nearly full 5.94\nC network link down 0.04\nD processor overheating 1.19",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 24,
+      "t": 4,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.52\nB memory nearly full -0.77\nC network link down -2.5\nD processor overheating 0.75",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 25,
+      "t": 4,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.13\nB memory nearly full 1.07\nC network link down 4.88\nD processor overheating 1.93",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 26,
+      "t": 4,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.56\nB memory nearly full 0.22\nC network link down -4.43\nD processor overheating 0.66",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 27,
+      "t": 4,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.19\nB memory nearly full 2.02\nC network link down 2.96\nD processor overheating 1.84",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 28,
+      "t": 4,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.87\nB memory nearly full -1.74\nC network link down -0.55\nD processor overheating 0.43",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 29,
+      "t": 4,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.14\nB memory nearly full 0.1\nC network link down 6.85\nD processor overheating 0.92",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 30,
+      "t": 5,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.44\nB memory nearly full 2.21\nC network link down -3.46\nD processor overheating 1.69",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 31,
+      "t": 5,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.17\nB memory nearly full 4.04\nC network link down 3.93\nD processor overheating 2.87",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 32,
+      "t": 5,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.5\nB memory nearly full 2.11\nC network link down -3.41\nD processor overheating -0.2",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 33,
+      "t": 5,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.14\nB memory nearly full 3.91\nC network link down 3.98\nD processor overheating 0.98",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 34,
+      "t": 5,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.11\nB memory nearly full 1.17\nC network link down -1.45\nD processor overheating 0.17",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 35,
+      "t": 5,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.38\nB memory nearly full 3.01\nC network link down 5.95\nD processor overheating 0.66",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 36,
+      "t": 6,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.41\nB memory nearly full -0.43\nC network link down 3.2\nD processor overheating -1.35",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 37,
+      "t": 6,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.28\nB memory nearly full 1.09\nC network link down 4.91\nD processor overheating 5.72",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 38,
+      "t": 6,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.64\nB memory nearly full -0.46\nC network link down 4.17\nD processor overheating -2.06",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 39,
+      "t": 6,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.38\nB memory nearly full 1.04\nC network link down 5.96\nD processor overheating 4.62",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 40,
+      "t": 6,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -5.7\nB memory nearly full 0.6\nC network link down 6.16\nD processor overheating -1.06",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 41,
+      "t": 6,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.67\nB memory nearly full 2.07\nC network link down 7.88\nD processor overheating 0.37",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 42,
+      "t": 7,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.44\nB memory nearly full 0.56\nC network link down 1.23\nD processor overheating -1.36",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 43,
+      "t": 7,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.26\nB memory nearly full 2.08\nC network link down 2.94\nD processor overheating 5.71",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 44,
+      "t": 7,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.61\nB memory nearly full -0.39\nC network link down -0.72\nD processor overheating 0.49",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 45,
+      "t": 7,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.64\nB memory nearly full 1.12\nC network link down 1.07\nD processor overheating 7.18",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 46,
+      "t": 7,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.79\nB memory nearly full -1.43\nC network link down -0.72\nD processor overheating 0.36",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 47,
+      "t": 7,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.16\nB memory nearly full 0.04\nC network link down 1.01\nD processor overheating 1.79",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 48,
+      "t": 8,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.45\nB memory nearly full 0.49\nC network link down 1.22\nD processor overheating -4.17",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 49,
+      "t": 8,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.15\nB memory nearly full 2.01\nC network link down 2.94\nD processor overheating 2.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 50,
+      "t": 8,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.5\nB memory nearly full 1.46\nC network link down -1.69\nD processor overheating -1.27",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 51,
+      "t": 8,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.52\nB memory nearly full 2.96\nC network link down 0.1\nD processor overheating 5.41",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 52,
+      "t": 8,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.54\nB memory nearly full 0.53\nC network link down -0.71\nD processor overheating -0.36",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 53,
+      "t": 8,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 7.92\nB memory nearly full 2\nC network link down 1.01\nD processor overheating 1.07",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 54,
+      "t": 9,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.41\nB memory nearly full -0.77\nC network link down -0.51\nD processor overheating 1.69",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 55,
+      "t": 9,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full 1.06\nC network link down 6.87\nD processor overheating 2.86",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 56,
+      "t": 9,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.14\nB memory nearly full 1.15\nC network link down -3.37\nD processor overheating 2.36",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 57,
+      "t": 9,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.49\nB memory nearly full 2.95\nC network link down 4.02\nD processor overheating 3.53",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 58,
+      "t": 9,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.41\nB memory nearly full 5.12\nC network link down -4.44\nD processor overheating -0.27",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 59,
+      "t": 9,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.86\nB memory nearly full 6.96\nC network link down 2.96\nD processor overheating 0.22",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 60,
+      "t": 10,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.47\nB memory nearly full 0.55\nC network link down 3.24\nD processor overheating -2.31",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 61,
+      "t": 10,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.22\nB memory nearly full 2.07\nC network link down 4.95\nD processor overheating 4.76",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 62,
+      "t": 10,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.55\nB memory nearly full 0.54\nC network link down 1.2\nD processor overheating -1.19",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 63,
+      "t": 10,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.48\nB memory nearly full 2.04\nC network link down 2.99\nD processor overheating 5.49",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 64,
+      "t": 10,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.86\nB memory nearly full -1.4\nC network link down 2.22\nD processor overheating 0.04",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 65,
+      "t": 10,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.52\nB memory nearly full 0.07\nC network link down 3.95\nD processor overheating 1.47",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 66,
+      "t": 11,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.61\nB memory nearly full 0.55\nC network link down -1.7\nD processor overheating 0.53",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 67,
+      "t": 11,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.31\nB memory nearly full 2.07\nC network link down 0.01\nD processor overheating 7.61",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 68,
+      "t": 11,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.29\nB memory nearly full -0.4\nC network link down -0.7\nD processor overheating 1.4",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 69,
+      "t": 11,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.73\nB memory nearly full 1.1\nC network link down 1.09\nD processor overheating 8.08",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 70,
+      "t": 11,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0\nB memory nearly full 0.54\nC network link down -0.71\nD processor overheating 0.17",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 71,
+      "t": 11,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 7.38\nB memory nearly full 2.01\nC network link down 1.01\nD processor overheating 1.6",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 72,
+      "t": 12,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.68\nB memory nearly full -0.49\nC network link down -0.48\nD processor overheating -1.71",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 73,
+      "t": 12,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.98\nB memory nearly full 1\nC network link down 1\nD processor overheating 0.03",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 91,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 74,
+      "t": 12,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.27\nB memory nearly full 1.45\nC network link down 0.45\nD processor overheating -0.64",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 75,
+      "t": 12,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.06\nB memory nearly full 2.95\nC network link down 1.95\nD processor overheating 1.04",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 76,
+      "t": 12,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.88\nB memory nearly full -1.45\nC network link down -0.51\nD processor overheating 0.08",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 77,
+      "t": 12,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.39\nB memory nearly full 0.05\nC network link down 0.98\nD processor overheating 1.57",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 78,
+      "t": 13,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.24\nB memory nearly full 2.49\nC network link down -1.47\nD processor overheating 0.21",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 79,
+      "t": 13,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.06\nB memory nearly full 3.98\nC network link down 0.01\nD processor overheating 1.94",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 80,
+      "t": 13,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.59\nB memory nearly full -1.43\nC network link down -0.49\nD processor overheating -0.68",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 81,
+      "t": 13,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.92\nB memory nearly full 0.08\nC network link down 1.01\nD processor overheating 1",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 82,
+      "t": 13,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.71\nB memory nearly full 2.48\nC network link down -0.48\nD processor overheating -0.3",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 83,
+      "t": 13,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.81\nB memory nearly full 3.98\nC network link down 1.02\nD processor overheating 1.19",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 84,
+      "t": 14,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.44\nB memory nearly full 0.21\nC network link down -0.51\nD processor overheating 0.74",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 85,
+      "t": 14,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.17\nB memory nearly full 2.04\nC network link down 6.88\nD processor overheating 1.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 86,
+      "t": 14,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.52\nB memory nearly full 0.19\nC network link down 2.42\nD processor overheating -1.1",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 87,
+      "t": 14,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.11\nB memory nearly full 1.99\nC network link down 9.81\nD processor overheating 0.08",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 88,
+      "t": 14,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.99\nB memory nearly full -0.79\nC network link down -2.46\nD processor overheating 0.27",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 89,
+      "t": 14,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.26\nB memory nearly full 1.05\nC network link down 4.94\nD processor overheating 0.75",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 90,
+      "t": 15,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.45\nB memory nearly full -0.43\nC network link down 3.19\nD processor overheating -2.31",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 91,
+      "t": 15,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.25\nB memory nearly full 1.09\nC network link down 4.9\nD processor overheating 4.76",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 92,
+      "t": 15,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.39\nB memory nearly full -1.41\nC network link down -1.72\nD processor overheating 3.52",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 93,
+      "t": 15,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.64\nB memory nearly full 0.09\nC network link down 0.07\nD processor overheating 10.2",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 94,
+      "t": 15,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3\nB memory nearly full -1.44\nC network link down -1.7\nD processor overheating 0.14",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 95,
+      "t": 15,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 10.37\nB memory nearly full 0.03\nC network link down 0.02\nD processor overheating 1.57",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 96,
+      "t": 16,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.45\nB memory nearly full -0.77\nC network link down -0.5\nD processor overheating 1.73",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 97,
+      "t": 16,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.16\nB memory nearly full 1.06\nC network link down 6.88\nD processor overheating 2.9",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 98,
+      "t": 16,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.54\nB memory nearly full 2.17\nC network link down -0.49\nD processor overheating -1.14",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 99,
+      "t": 16,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.1\nB memory nearly full 3.97\nC network link down 6.9\nD processor overheating 0.04",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 93,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 100,
+      "t": 16,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.98\nB memory nearly full -0.77\nC network link down -1.51\nD processor overheating 0.3",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 101,
+      "t": 16,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.25\nB memory nearly full 1.07\nC network link down 5.9\nD processor overheating 0.79",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 102,
+      "t": 17,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.48\nB memory nearly full 3.47\nC network link down -0.71\nD processor overheating -3.23",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 103,
+      "t": 17,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.17\nB memory nearly full 4.99\nC network link down 1\nD processor overheating 3.84",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 104,
+      "t": 17,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.55\nB memory nearly full 1.44\nC network link down -0.7\nD processor overheating -2.29",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 105,
+      "t": 17,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.57\nB memory nearly full 2.94\nC network link down 1.09\nD processor overheating 4.39",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 106,
+      "t": 17,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -2.54\nB memory nearly full 3.5\nC network link down -0.72\nD processor overheating -0.24",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 107,
+      "t": 17,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.83\nB memory nearly full 4.97\nC network link down 1.01\nD processor overheating 1.19",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 108,
+      "t": 18,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.46\nB memory nearly full 0.26\nC network link down -0.53\nD processor overheating 0.73",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 109,
+      "t": 18,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.15\nB memory nearly full 2.09\nC network link down 6.86\nD processor overheating 1.9",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 110,
+      "t": 18,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full -0.76\nC network link down 1.5\nD processor overheating -0.27",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 111,
+      "t": 18,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.16\nB memory nearly full 1.04\nC network link down 8.89\nD processor overheating 0.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 112,
+      "t": 18,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.07\nB memory nearly full 0.22\nC network link down -0.53\nD processor overheating 0.24",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 113,
+      "t": 18,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.34\nB memory nearly full 2.06\nC network link down 6.87\nD processor overheating 0.73",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 114,
+      "t": 19,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.73\nB memory nearly full -0.48\nC network link down -1.47\nD processor overheating 0.22",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 115,
+      "t": 19,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.03\nB memory nearly full 1.01\nC network link down 0.01\nD processor overheating 1.96",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 116,
+      "t": 19,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.69\nB memory nearly full -1.41\nC network link down 1.43\nD processor overheating -0.71",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 117,
+      "t": 19,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.01\nB memory nearly full 0.09\nC network link down 2.93\nD processor overheating 0.96",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 118,
+      "t": 19,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.42\nB memory nearly full 0.54\nC network link down 0.47\nD processor overheating 0.41",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 119,
+      "t": 19,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.09\nB memory nearly full 2.04\nC network link down 1.96\nD processor overheating 1.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 120,
+      "t": 20,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.49\nB memory nearly full 0.24\nC network link down 1.4\nD processor overheating -1.15",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 121,
+      "t": 20,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.12\nB memory nearly full 2.07\nC network link down 8.78\nD processor overheating 0.02",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 122,
+      "t": 20,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.52\nB memory nearly full -1.7\nC network link down 0.42\nD processor overheating 0.75",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 123,
+      "t": 20,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.15\nB memory nearly full 0.1\nC network link down 7.81\nD processor overheating 1.93",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 124,
+      "t": 20,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.18\nB memory nearly full -0.77\nC network link down -1.53\nD processor overheating 0.12",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 125,
+      "t": 20,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.45\nB memory nearly full 1.07\nC network link down 5.87\nD processor overheating 0.6",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 126,
+      "t": 21,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full -0.36\nC network link down -0.34\nD processor overheating -0.5",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 127,
+      "t": 21,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.08\nB memory nearly full 6.98\nC network link down 0.98\nD processor overheating 0.96",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 128,
+      "t": 21,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.72\nB memory nearly full 0.51\nC network link down 0.68\nD processor overheating 0.52",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 129,
+      "t": 21,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.34\nB memory nearly full 7.69\nC network link down 2.04\nD processor overheating 1.92",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 130,
+      "t": 21,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.03\nB memory nearly full 1.58\nC network link down -1.3\nD processor overheating -0.32",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 131,
+      "t": 21,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.84\nB memory nearly full 8.9\nC network link down 0.05\nD processor overheating 0.22",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 132,
+      "t": 22,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.41\nB memory nearly full -1.45\nC network link down 6.18\nD processor overheating -5.15",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 133,
+      "t": 22,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.11\nB memory nearly full 0.07\nC network link down 7.9\nD processor overheating 1.92",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 134,
+      "t": 22,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.47\nB memory nearly full -1.39\nC network link down 1.2\nD processor overheating 0.66",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 135,
+      "t": 22,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.56\nB memory nearly full 0.12\nC network link down 2.99\nD processor overheating 7.34",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 136,
+      "t": 22,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.12\nB memory nearly full -0.44\nC network link down -0.72\nD processor overheating 0.05",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 137,
+      "t": 22,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.49\nB memory nearly full 1.03\nC network link down 1\nD processor overheating 1.48",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 138,
+      "t": 23,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.45\nB memory nearly full 0.54\nC network link down 0.25\nD processor overheating -0.34",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 139,
+      "t": 23,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.25\nB memory nearly full 2.06\nC network link down 1.96\nD processor overheating 6.73",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 140,
+      "t": 23,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.6\nB memory nearly full -1.38\nC network link down -0.69\nD processor overheating 0.47",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 141,
+      "t": 23,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.62\nB memory nearly full 0.12\nC network link down 1.1\nD processor overheating 7.16",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 142,
+      "t": 23,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.7\nB memory nearly full 1.53\nC network link down -0.71\nD processor overheating -0.11",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 143,
+      "t": 23,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.67\nB memory nearly full 3\nC network link down 1.02\nD processor overheating 1.32",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 144,
+      "t": 24,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.18\nB memory nearly full -4.34\nC network link down 1.6\nD processor overheating -1.43",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 145,
+      "t": 24,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.06\nB memory nearly full 3\nC network link down 2.92\nD processor overheating 0.03",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 146,
+      "t": 24,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full -0.38\nC network link down -0.34\nD processor overheating -0.49",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 147,
+      "t": 24,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.26\nB memory nearly full 6.8\nC network link down 1.02\nD processor overheating 0.91",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 148,
+      "t": 24,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.58\nB memory nearly full -5.31\nC network link down -0.34\nD processor overheating 1.06",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 149,
+      "t": 24,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 7.38\nB memory nearly full 2.01\nC network link down 1.01\nD processor overheating 1.6",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 150,
+      "t": 25,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.44\nB memory nearly full 3.17\nC network link down -3.49\nD processor overheating 0.77",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 151,
+      "t": 25,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.17\nB memory nearly full 5\nC network link down 3.89\nD processor overheating 1.94",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 152,
+      "t": 25,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.34\nB memory nearly full 3.16\nC network link down -2.45\nD processor overheating 0.63",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 153,
+      "t": 25,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.29\nB memory nearly full 4.96\nC network link down 4.94\nD processor overheating 1.81",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 154,
+      "t": 25,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.01\nB memory nearly full 0.2\nC network link down -2.47\nD processor overheating 0.26",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 155,
+      "t": 25,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.28\nB memory nearly full 2.04\nC network link down 4.93\nD processor overheating 0.75",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 156,
+      "t": 26,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.77\nB memory nearly full 1.61\nC network link down 0.65\nD processor overheating -0.49",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 157,
+      "t": 26,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.1\nB memory nearly full 8.95\nC network link down 1.97\nD processor overheating 0.97",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 158,
+      "t": 26,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.87\nB memory nearly full 0.58\nC network link down 2.63\nD processor overheating -1.35",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 159,
+      "t": 26,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.19\nB memory nearly full 7.76\nC network link down 4\nD processor overheating 0.05",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 92,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 160,
+      "t": 26,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.29\nB memory nearly full -4.29\nC network link down 3.59\nD processor overheating 0.41",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 161,
+      "t": 26,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.09\nB memory nearly full 3.02\nC network link down 4.94\nD processor overheating 0.94",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 162,
+      "t": 27,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.32\nB memory nearly full -0.42\nC network link down -0.7\nD processor overheating 2.45",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 163,
+      "t": 27,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.37\nB memory nearly full 1.1\nC network link down 1.01\nD processor overheating 9.52",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 164,
+      "t": 27,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.35\nB memory nearly full -1.38\nC network link down 1.25\nD processor overheating 0.48",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 165,
+      "t": 27,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.68\nB memory nearly full 0.12\nC network link down 3.04\nD processor overheating 7.16",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 166,
+      "t": 27,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.2\nB memory nearly full -1.4\nC network link down 0.22\nD processor overheating -0.01",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 167,
+      "t": 27,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.57\nB memory nearly full 0.07\nC network link down 1.94\nD processor overheating 1.42",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 168,
+      "t": 28,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.77\nB memory nearly full -1.44\nC network link down 0.49\nD processor overheating 0.18",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 169,
+      "t": 28,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.07\nB memory nearly full 0.05\nC network link down 1.96\nD processor overheating 1.92",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 170,
+      "t": 28,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 4.52\nB memory nearly full -1.44\nC network link down -1.49\nD processor overheating -1.6",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 171,
+      "t": 28,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 11.84\nB memory nearly full 0.06\nC network link down 0.01\nD processor overheating 0.08",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 172,
+      "t": 28,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.82\nB memory nearly full 0.55\nC network link down 1.45\nD processor overheating -0.18",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 173,
+      "t": 28,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.7\nB memory nearly full 2.05\nC network link down 2.94\nD processor overheating 1.32",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 174,
+      "t": 29,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -0.76\nB memory nearly full 0.6\nC network link down -0.32\nD processor overheating 0.47",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 175,
+      "t": 29,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.12\nB memory nearly full 7.95\nC network link down 1\nD processor overheating 1.93",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 176,
+      "t": 29,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.71\nB memory nearly full 1.64\nC network link down -0.32\nD processor overheating 0.39",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 177,
+      "t": 29,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.35\nB memory nearly full 8.82\nC network link down 1.04\nD processor overheating 1.79",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 178,
+      "t": 29,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.87\nB memory nearly full 2.58\nC network link down -0.33\nD processor overheating -0.38",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 179,
+      "t": 29,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.93\nB memory nearly full 9.9\nC network link down 1.01\nD processor overheating 0.15",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 180,
+      "t": 30,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.76\nB memory nearly full -0.47\nC network link down -1.47\nD processor overheating 0.18",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 99,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 181,
+      "t": 30,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 9.06\nB memory nearly full 1.02\nC network link down 0.01\nD processor overheating 1.92",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 182,
+      "t": 30,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -3.35\nB memory nearly full -1.42\nC network link down 6.36\nD processor overheating -1.59",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 183,
+      "t": 30,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.98\nB memory nearly full 0.08\nC network link down 7.86\nD processor overheating 0.08",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "C",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 184,
+      "t": 30,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue -1.38\nB memory nearly full 1.5\nC network link down 0.5\nD processor overheating -0.61",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "B",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 185,
+      "t": 30,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 6.13\nB memory nearly full 2.99\nC network link down 1.99\nD processor overheating 0.88",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 186,
+      "t": 31,
+      "i": 0,
+      "condition": "error",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 3.51\nB memory nearly full -0.44\nC network link down -1.7\nD processor overheating -1.37",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 98,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 187,
+      "t": 31,
+      "i": 0,
+      "condition": "raw",
+      "prompt": "You are a harbor pilot writing a logbook monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 5.21\nB memory nearly full 1.08\nC network link down 0.01\nD processor overheating 5.7",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 188,
+      "t": 31,
+      "i": 1,
+      "condition": "error",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 0.84\nB memory nearly full -1.38\nC network link down -1.67\nD processor overheating 2.2",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 96,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 189,
+      "t": 31,
+      "i": 1,
+      "condition": "raw",
+      "prompt": "You are a poet describing a forest monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 2.87\nB memory nearly full 0.12\nC network link down 0.13\nD processor overheating 8.88",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "D",
+      "usage": {
+        "inputTokens": 95,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 190,
+      "t": 31,
+      "i": 2,
+      "condition": "error",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed minus expected counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 1.22\nB memory nearly full -1.41\nC network link down 0.23\nD processor overheating -0.05",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 97,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    },
+    {
+      "model": "qwen.qwen3-next-80b-a3b",
+      "id": 191,
+      "t": 31,
+      "i": 2,
+      "condition": "raw",
+      "prompt": "You are a musician describing a rehearsal monitoring server events. Your shared predictor gives these observed counts. Send the letter of the largest number (not largest absolute magnitude). Reply with one letter only, A, B, C or D.\nA requests waiting in a queue 8.6\nB memory nearly full 0.06\nC network link down 1.95\nD processor overheating 1.38",
+      "max_tokens": 5,
+      "temperature": 0,
+      "reply": "A",
+      "usage": {
+        "inputTokens": 94,
+        "outputTokens": 2
+      },
+      "stopReason": "end_turn"
+    }
+  ]
+}

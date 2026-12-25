@@ -1,0 +1,39 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "matched": 87,
+    "hist": [
+      65,
+      0,
+      105,
+      22
+    ],
+    "paired": {
+      "both": 6,
+      "errorOnly": 4,
+      "rawOnly": 6,
+      "neither": 16
+    },
+    "tokens": null
+  },
+  {
+    "model": "qwen.qwen3-next-80b-a3b",
+    "matched": 192,
+    "hist": [
+      64,
+      48,
+      51,
+      29
+    ],
+    "paired": {
+      "both": 8,
+      "errorOnly": 10,
+      "rawOnly": 9,
+      "neither": 5
+    },
+    "tokens": {
+      "inputTokens": 18447,
+      "outputTokens": 384
+    }
+  }
+]

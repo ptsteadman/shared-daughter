@@ -82,3 +82,24 @@ node grade.mjs --student
 - [Student training](lab/student.mjs), [weights](lab/student-weights.json), [checkpoint scores](lab/student-scores.json), [table estimates](lab/predictor.json), [control counts](lab/controls.json) and [ablation results](lab/scores.json).
 - [Saved opening predictions](snapshot/recover.txt), [first character control](snapshot/first-fresh.txt), [mutual information](snapshot/information.txt), [compression](snapshot/compress.txt), [rollover](snapshot/tail-check.txt), [fresh tails](snapshot/fresh.txt) and [copy probe](snapshot/pointer.txt).
 - In lab/votes.json each row contains the hidden class, background class, three raw votes and three residual votes. Class IDs 0–3 follow authors.json. Only the evaluator uses hidden labels during testing. The simulated agents receive the background. Ties favor the first class unless tie-neutral credit is explicitly reported.
+
+## Use AWS SSO and Amazon Bedrock
+
+This adapter uses the AWS CLI v2 to sign [Converse](https://docs.aws.amazon.com/cli/latest/reference/bedrock-runtime/converse.html) requests. It does not need a static API key, a provisioned endpoint or changes to website infrastructure. Pick a profile with permission to invoke the selected on-demand model. Check [model access](https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html) and [pricing](https://aws.amazon.com/bedrock/pricing/) before calling one. The CLI handles credentials outside the repository. The adapter omits the sampling seed because Converse has no generic seed setting.
+
+```sh
+cd lab
+export AWS_PROFILE=your-sso-profile
+export AWS_REGION=us-west-2
+export MODEL=qwen.qwen3-next-80b-a3b
+aws sso login --profile "$AWS_PROFILE"
+aws bedrock get-foundation-model-availability --model-id "$MODEL"
+node replay-bedrock.mjs          # dry run, no inference
+node replay-bedrock.mjs --run    # metered, up to 192 short calls
+node grade.mjs --bedrock
+node choice-audit.mjs --bedrock
+```
+
+The replay reads only the prompts and generation settings from the saved student decisions. It preserves the original trial order in the final output and resumes from a local ignored JSONL progress file. Use a separate working copy for each model. For fresh author or voting sessions set PROVIDER=bedrock before the inference scripts described above. Start with a model supporting direct Converse calls and non-reasoning short answers, such as [Qwen3 Next](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.html).
+
+Run `node compare.mjs` in lab/ for an offline paired analysis of the archived local and Bedrock replies. [Hosted follow-up results](RESULTS.md#hosted-reader-follow-up).

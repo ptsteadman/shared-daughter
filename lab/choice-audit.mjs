@@ -1,7 +1,8 @@
-const prefix = process.argv.includes("--student") ? "student-" : "";
+const bedrock = process.argv.includes("--bedrock");
+const prefix = bedrock || process.argv.includes("--student") ? "student-" : "";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const { results } = JSON.parse(fs.readFileSync(prefix + "decisions.json"));
+const { results } = JSON.parse(fs.readFileSync((bedrock ? "bedrock-" : prefix) + "decisions.json"));
 const cases = JSON.parse(fs.readFileSync(prefix + "cases.json"));
 for (const method of ["error", "raw"]) {
   const histogram = { A: 0, B: 0, C: 0, D: 0 };

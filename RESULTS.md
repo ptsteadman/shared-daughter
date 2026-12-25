@@ -54,3 +54,14 @@ The musician gave identical phrases for queue buildup and heat. A targeted Qwen 
 ### What the language model actually did
 
 We replayed the first 32 cases with isolated Qwen calls, showing the four rounded scores to each role and asking for the largest. All 384 answers parsed but none chose B. With table scores, plurality got 9/32 residual vs 8/32 raw. With neural scores, 10/32 vs 12/32. On these same cases arithmetic got 20 vs 19 and 18 vs 17 respectively. This small pilot does not demonstrate a model-voting advantage. The scripts supply training, the update rule, the header space, numeric tools and coordination protocol. Autonomous invention and cross-session cognition were not tested.
+
+## Hosted reader follow-up
+
+We sent the identical 192 neural reader prompts to [Qwen3 Next 80B A3B on Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-next-80b-a3b.html). The archived Qwen2.5 phrases, student weights, 32 cases, scores, prompts, temperature zero, five-token cap and vote aggregation were unchanged. The hosted run used Converse, which omits the local seed setting. The [response file](lab/bedrock-decisions.json) records 18,447 input and 384 output tokens. Run `node compare.mjs` in lab/ to verify the pairing.
+
+| Reader | Selected displayed maximum | Group correct, error | Group correct, raw |
+|---|---:|---:|---:|
+| Local Qwen2.5 1.5B | 87/192 | 10/32 | 12/32 |
+| Bedrock Qwen3 Next | 192/192 | 18/32 | 17/32 |
+
+The hosted reader matched arithmetic perfectly. Both rules won eight cases, errors alone won ten, raw alone won nine, and both missed five. The 32-case slice showed a much smaller difference between the two rules than the full simulation. It gives little evidence of an advantage on its own. These are prompted numerical decisions with the scores already computed. Identifying the largest score does not establish that a model could learn the protocol, infer the background, or coordinate the sessions independently.

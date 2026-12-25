@@ -7,3 +7,4 @@ snapshot/worker.cjs
 .env*
 .DS_Store
 node_modules/
+lab/bedrock-replay.jsonl
