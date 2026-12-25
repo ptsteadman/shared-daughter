@@ -67,7 +67,7 @@ def maps():
         (
             "map",
             "Private maps",
-            "Two scouts each send one sentence. The navigator has to recover both compass steps. The fixed policy test uses 96 selected bAbI maps.",
+            "Which facts should reach the navigator? Qwen3 Next must name both compass steps in order. Each bar counts routes solved. For example, Automatic delivered both clues on 50 maps and the navigator solved 41 routes overall.",
             "calls",
             0,
             96,

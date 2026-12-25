@@ -146,12 +146,21 @@ function openStudy(k, id, metric = "ok") {
   $("price").textContent =
     g.usd == null ? "Local inference" : "Est. $" + g.usd.toFixed(4) + " · Bedrock";
   const counts = g.rows[0].cards.map((c, i) => g.rows.filter((r) => hit(r.cards[i])).length);
-  $("bars").innerHTML = counts
-    .map((n, i) => {
-      const pct = (n / g.rows.length) * 100;
-      return `<div class="barline ${n === Math.max(...counts) ? "high" : ""}"><span>${esc(g.rows[0].cards[i].label)}</span><span class="track"><i style="width:${pct}%"></i></span><b>${n}/${g.rows.length}</b><small>${Math.round(pct)}%</small></div>`;
-    })
-    .join("");
+  const explain = [
+    "Each scout picks one private fact without help.",
+    "Scouts can accept or ignore a trained model’s top pick.",
+    "The two top picks go directly to the navigator.",
+    "Send the first fact mentioning the start or destination.",
+    "The navigator sees all five facts, including three distractors.",
+  ];
+  $("bars").innerHTML =
+    (key === "map" ? "<strong>Both directions correct · same 96 maps</strong>" : "") +
+    counts
+      .map((n, i) => {
+        const pct = (n / g.rows.length) * 100;
+        return `<div class="barline ${n === Math.max(...counts) ? "high" : ""}"><span>${esc(g.rows[0].cards[i].label)}</span><span class="track"><i style="width:${pct}%"></i></span><b>${n}/${g.rows.length}</b><small>${Math.round(pct)}%</small></div>${key === "map" ? `<p class="barhelp">${explain[i]}</p>` : ""}`;
+      })
+      .join("");
   $("list").scrollTop = $("list").scrollLeft = 0;
   filter(id ?? (key === "map" ? "836" : undefined));
 }

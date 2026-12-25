@@ -668,3 +668,14 @@ td:first-child {
 .replay:hover {
   text-decoration: underline;
 }
+.barhelp {
+  font-size: 13px;
+  line-height: 1.35;
+  margin: 0 0 7px;
+  max-width: none;
+}
+.score > strong {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 14px;
+}
