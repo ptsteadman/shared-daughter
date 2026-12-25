@@ -13,7 +13,7 @@ from .tasks import TASKS, describe, game, lead_prompt, prompt
 
 DIR = Path("runs/coordination")
 MODELS = {"deepseek": "deepseek.v3.2", "kimi": "moonshotai.kimi-k2.5"}
-PRICES = {"deepseek": (0.62, 1.85), "kimi": (0.6, 3)}
+PRICES = {"deepseek": (0.62, 1.85), "kimi": (0.6, 3), "k3": (3.30, 16.50)}
 N = 20
 FORMAT = "You are a strict numeric API. Output a single CSV record containing two integer IDs, e.g. 4,3. No explanation. No analysis. Never write words."
 

@@ -5,10 +5,9 @@ import json
 import os
 from pathlib import Path
 
-from coordination.experiment import MODELS, PRICES, cost
+from coordination.experiment import MODELS, cost
 
 MODELS = {**MODELS, "k3": "us.moonshotai.kimi-k3"}
-PRICES["k3"] = (3.30, 16.50)
 
 OUT = Path("runs/design")
 PROMPT = """Two bidders split six jobs into complementary groups of three. There are 20 possible splits. Each bidder independently offers exactly two different split IDs (indices 0..19). A referee chooses the cheapest common ID, minimizing the sum of both true costs. If there is no common ID you fail. Maximize the fraction of games where your offers recover the global minimum total cost. Both bidders will use your same code privately, with no communication. Each knows its own cost for each ID, and a noisy public estimate of its partner's cost.
@@ -20,8 +19,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--run", action="store_true")
     parser.add_argument("--extended", action="store_true")
+    parser.add_argument(
+        "--long-k3",
+        action="store_true",
+        help="Separate resampling of both K3 arms with more output space",
+    )
     args = parser.parse_args()
+    if args.long_k3:
+        args.extended = True
     directory = OUT / "extended" if args.extended else OUT
+    if args.long_k3:
+        directory = OUT / "long"
     directory.mkdir(exist_ok=True)
     template = (
         PROMPT.replace(
@@ -49,6 +57,8 @@ def main():
     for name, arm in (
         [("k3", "neutral"), ("k3", "hint")] + order[::-1] if args.extended else order
     ):
+        if args.long_k3 and name != "k3":
+            continue
         p = template.format(hint=HINT if arm == "hint" else "")
         path = directory / f"{name}-{arm}.json"
         if args.run and not path.exists():
@@ -56,7 +66,7 @@ def main():
                 modelId=MODELS[name],
                 messages=[{"role": "user", "content": [{"text": p}]}],
                 inferenceConfig=(
-                    {"maxTokens": 8192}
+                    {"maxTokens": 16384 if args.long_k3 else 8192}
                     if args.extended
                     else {"maxTokens": 3200, "temperature": 0.2}
                 ),
