@@ -1,0 +1,188 @@
+{
+ "base": {
+  "pass": true,
+  "status": 0,
+  "counts": [
+   "67 passed"
+  ]
+ },
+ "1": {
+  "base": {
+   "pass": false,
+   "status": 1,
+   "counts": [
+    "1 failed",
+    "67 passed"
+   ]
+  },
+  "reference": {
+   "pass": true,
+   "status": 0,
+   "counts": [
+    "68 passed"
+   ]
+  }
+ },
+ "2": {
+  "base": {
+   "pass": false,
+   "status": 1,
+   "counts": [
+    "8 failed",
+    "68 passed"
+   ]
+  },
+  "reference": {
+   "pass": true,
+   "status": 0,
+   "counts": [
+    "76 passed"
+   ]
+  }
+ },
+ "6": {
+  "base": {
+   "pass": false,
+   "status": 1,
+   "counts": [
+    "12 failed",
+    "67 passed"
+   ]
+  },
+  "reference": {
+   "pass": true,
+   "status": 0,
+   "counts": [
+    "79 passed"
+   ]
+  }
+ },
+ "7": {
+  "base": {
+   "pass": false,
+   "status": 1,
+   "counts": [
+    "5 failed",
+    "67 passed"
+   ]
+  },
+  "reference": {
+   "pass": true,
+   "status": 0,
+   "counts": [
+    "72 passed"
+   ]
+  }
+ },
+ "1-7": {
+  "kind": "manual reference integration",
+  "checks": [
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "68 passed"
+    ]
+   },
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "72 passed"
+    ]
+   }
+  ],
+  "partner_only": [
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "1 failed",
+     "67 passed"
+    ]
+   },
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "5 failed",
+     "67 passed"
+    ]
+   }
+  ]
+ },
+ "1-6": {
+  "kind": "git",
+  "checks": [
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "68 passed"
+    ]
+   },
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "79 passed"
+    ]
+   }
+  ],
+  "partner_only": [
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "1 failed",
+     "67 passed"
+    ]
+   },
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "12 failed",
+     "67 passed"
+    ]
+   }
+  ]
+ },
+ "2-6": {
+  "kind": "git",
+  "checks": [
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "76 passed"
+    ]
+   },
+   {
+    "pass": true,
+    "status": 0,
+    "counts": [
+     "79 passed"
+    ]
+   }
+  ],
+  "partner_only": [
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "8 failed",
+     "68 passed"
+    ]
+   },
+   {
+    "pass": false,
+    "status": 1,
+    "counts": [
+     "12 failed",
+     "67 passed"
+    ]
+   }
+  ]
+ }
+}

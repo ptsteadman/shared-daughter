@@ -1,0 +1,257 @@
+{
+  "pool_sizes": {
+    "2": 1,
+    "3": 1,
+    "4": 3,
+    "5": 7,
+    "6": 6,
+    "7": 2,
+    "8": 2,
+    "9": 1,
+    "10": 6,
+    "12": 1
+  },
+  "max_pool": "pallets_click_task/task2068",
+  "ten_or_more": 7,
+  "instructions": {
+    "ledger": "Coordinate through the shared task list, messages, repository and decision log. Use fixed rules only. Do not fit a predictor.",
+    "optional": "Coordinate through the shared task list, messages, repository and decision log. You may also write and train a shared Python predictor of your own design. Decide whether it will help."
+  },
+  "common": "Each owner receives only their own feature brief. Share information deliberately. Assign work to teammates as needed. Ship a single integration that satisfies both features. The evaluation suites are unavailable during development. Record commitments and later changes. Charge all preparation, coding, review, tool feedback and integration to the same team token budget.",
+  "estimate": {
+    "prior_usd": 29.18,
+    "team_usd": 1.188,
+    "block_usd": 4.752,
+    "pilot_usd": 42.77,
+    "projected_usd": 71.95,
+    "expanded_usd": 142.56
+  },
+  "status": "Design only. No model requests.",
+  "blocks": [
+    {
+      "features": [
+        1,
+        7
+      ],
+      "repeat": 1,
+      "order": [
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        }
+      ]
+    },
+    {
+      "features": [
+        7,
+        1
+      ],
+      "repeat": 2,
+      "order": [
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        }
+      ]
+    },
+    {
+      "features": [
+        1,
+        7
+      ],
+      "repeat": 3,
+      "order": [
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        }
+      ]
+    },
+    {
+      "features": [
+        6,
+        1
+      ],
+      "repeat": 1,
+      "order": [
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        }
+      ]
+    },
+    {
+      "features": [
+        1,
+        6
+      ],
+      "repeat": 2,
+      "order": [
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        }
+      ]
+    },
+    {
+      "features": [
+        6,
+        1
+      ],
+      "repeat": 3,
+      "order": [
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        }
+      ]
+    },
+    {
+      "features": [
+        2,
+        6
+      ],
+      "repeat": 1,
+      "order": [
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        }
+      ]
+    },
+    {
+      "features": [
+        6,
+        2
+      ],
+      "repeat": 2,
+      "order": [
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        }
+      ]
+    },
+    {
+      "features": [
+        2,
+        6
+      ],
+      "repeat": 3,
+      "order": [
+        {
+          "seats": 10,
+          "condition": "optional"
+        },
+        {
+          "seats": 10,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "ledger"
+        },
+        {
+          "seats": 3,
+          "condition": "optional"
+        }
+      ]
+    }
+  ]
+}
