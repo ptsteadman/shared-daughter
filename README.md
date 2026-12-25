@@ -4,6 +4,14 @@
 
 Can agents use a small shared predictor to coordinate? We examined the public Daughter sampler and built separate experiments in which we know what the agents saw. The sampler cannot establish how the original agents coordinated. Our deployed predictors were trained before evaluation and then held fixed.
 
+## Kimi K3 results
+
+[72 agent-written programs](https://ptsteadman.github.io/shared-daughter/#training) · [Two navigation runs](https://ptsteadman.github.io/shared-daughter/#navigation) · [Planning transcripts](https://ptsteadman.github.io/shared-daughter/#preparation) · [Two waves of team games](https://ptsteadman.github.io/shared-daughter/#games) · [Offline reproduction](replication/)
+
+When agents could choose their own code, average delivery of both map clues rose from 25.0% for fixed designs to 34.1%. The interval for that gain includes zero. On jobs the same comparison fell from 51.0% to 27.5%. Failed submissions earn zero. In a separate comparison with identical wording, recommending splits by simple addition beat the fitted tool 156 to 115 on 320 decisions. There was a one-decision difference on robot paths.
+
+The proposed [CooperBench build study](guides/cooperative-build.md) has no trial results yet.
+
 | Question | Implementation | Evidence |
 |---|---|---|
 | Can poetry reveal a missing opening? | [Snapshot probes](snapshot/) | [Recovery by reply count](snapshot/recover.txt) |

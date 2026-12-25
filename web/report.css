@@ -1,0 +1,275 @@
+[hidden] {
+  display: none !important;
+}
+#sections {
+  gap: 30px;
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+#sections a {
+  font-size: 14px;
+  font-weight: 550;
+  padding: 17px 0 13px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+}
+#sections a[aria-current="page"] {
+  color: var(--accent);
+  border-color: currentColor;
+}
+#report {
+  font-size: 16px;
+  line-height: 1.55;
+  padding: 34px 0 0;
+  overflow-wrap: anywhere;
+}
+#report h1,
+#report h2,
+#report h3 {
+  margin: 0;
+  line-height: 1.13;
+  letter-spacing: -0.03em;
+}
+#report h1 {
+  font:
+    normal clamp(32px, 4vw, 54px) / 1.08 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  max-width: 920px;
+  margin: 12px 0 16px;
+}
+#report h2 {
+  font-size: 25px;
+  margin-bottom: 14px;
+}
+#report h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+#report p {
+  margin: 10px 0 16px;
+  max-width: 82ch;
+}
+#report .deck {
+  color: var(--muted);
+  max-width: 76ch;
+  font-size: 18px;
+}
+#report .eyebrow {
+  font:
+    600 12px/1.5 ui-monospace,
+    monospace;
+  letter-spacing: 0.095em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.gridpair,
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0;
+}
+.grid3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.panel {
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  min-width: 0;
+}
+#report .panel p,
+.notes {
+  font-size: 15px;
+  color: var(--muted);
+}
+#report .panel p:last-child {
+  margin-bottom: 0;
+}
+#report .big {
+  display: block;
+  font:
+    normal 38px Georgia,
+    serif;
+  color: var(--good);
+  margin-bottom: 14px;
+}
+#report .cut {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+}
+#report .legendrow {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--muted);
+  margin: 12px 0 15px;
+}
+.swatch {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+.chartrow {
+  display: grid;
+  grid-template-columns: 125px 1fr 56px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.chartrow b {
+  text-align: right;
+  font-weight: 550;
+}
+.chartrow i {
+  display: block;
+  height: 11px;
+  border-radius: 2px;
+}
+.chartrow .lane {
+  background: #edf0f3;
+  margin: 6px 0;
+  border-radius: 2px;
+}
+.chartrow .multi {
+  font-size: 13px;
+  line-height: 17px;
+}
+#report select,
+#report button {
+  font-size: 14px;
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #b5c2cb;
+  background: white;
+  border-radius: 7px;
+  max-width: 100%;
+}
+#report .primary {
+  background: var(--accent);
+  color: white;
+  border-color: transparent;
+}
+#report .controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+#report .scroll {
+  overflow: auto;
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: white;
+  margin: 15px 0 12px;
+}
+#report table {
+  width: 100%;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  margin: 0;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+#report td,
+#report th {
+  text-align: right;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e6eaec;
+}
+#report th {
+  font-weight: 550;
+  background: #eff2f5;
+}
+#report td:first-child,
+#report th:first-child {
+  text-align: left;
+}
+#report tr:last-child td {
+  border: 0;
+}
+#report summary {
+  color: var(--accent);
+  font-weight: 550;
+  padding: 7px 0;
+  font-size: 15px;
+}
+#report details {
+  margin: 6px 0;
+  text-align: left;
+}
+#report pre {
+  font-size: 13px;
+  max-height: 430px;
+  white-space: pre-wrap;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  background: #f0f3f6;
+  color: var(--ink);
+}
+#report .tint {
+  border-left: 4px solid var(--good);
+  padding: 15px 20px;
+  background: #e8f3ef;
+  margin: 20px 0;
+}
+#report .pass {
+  color: var(--good);
+}
+#report .miss {
+  color: var(--bad);
+}
+#report .panel a {
+  font-weight: 550;
+  font-size: 15px;
+}
+@media (max-width: 850px) {
+  #sections {
+    gap: 0 17px;
+    padding: 5px 0;
+  }
+  #sections a {
+    padding: 8px 0 5px;
+    font-size: 13px;
+  }
+  .gridpair,
+  .grid3 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  #report {
+    padding-top: 23px;
+  }
+  #report .deck {
+    font-size: 16px;
+  }
+  #report .panel {
+    padding: 17px;
+  }
+  #report .chartrow {
+    grid-template-columns: 96px 1fr 48px;
+    gap: 7px;
+    font-size: 13px;
+  }
+  #report th,
+  #report td {
+    padding: 9px 8px;
+    font-size: 13px;
+  }
+  #report .big {
+    font-size: 32px;
+  }
+}

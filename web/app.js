@@ -183,7 +183,6 @@ $("list").onkeydown = (e) => {
 };
 $("query").oninput = $("filter").onchange = () => filter();
 $("metric").onchange = () => openStudy(key, filtered[current]?.id, $("metric").value);
-window.onhashchange = () => openStudy(...location.hash.slice(1).split("/"));
 
 const guide = {
   map: '<b>Qwen3 Next · bAbI Task 19 adaptation</b> &nbsp; Two scouts see different facts → each sends one → a navigator gives two compass directions. A small Transformer trained on 11,978 practice views recommends one fact per scout. “Automatic” forwards those facts directly. The endpoint rule takes the first fact mentioning either end. Advice changed 19 wrong answers to correct and lost six. <a href="#map/347">See a case where the messages stayed the same.</a>',
@@ -258,7 +257,7 @@ $("spend").onclick = () =>
       [...extras.totals, ["Total", extras.totals.reduce((a, r) => a + r[1], 0), total]]
         .map(([name, n, c]) => `<tr><td>${esc(name)}</td><td>${n}</td><td>${usd(c)}</td></tr>`)
         .join("") +
-      "</tbody></table><p>Oregon token rates applied to reported usage. K3 reported just seven input tokens per request. Actual billing can differ. Opening this site makes no inference calls.</p>",
+      "</tbody></table><p>Oregon token rates applied to reported usage. Some earlier K3 pilot calls reported only seven input tokens. Actual billing can differ. Opening this site makes no inference calls.</p>",
   );
 $("strategies").onclick = () =>
   modal(
@@ -339,9 +338,10 @@ function showReplays() {
         .join(""),
   );
 }
+// @@REPORT@@
 const startTrace = location.hash === "#replays";
 const startPlay = location.hash === "#play";
-window.onhashchange();
+renderSection();
 if (startPlay) playMenu();
 if (startTrace) {
   openStudy("plans", "1");

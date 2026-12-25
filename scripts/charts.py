@@ -57,6 +57,74 @@ def plot(file, title, caption, rows, maxval, legend=None):
 
 
 def main():
+    studies = [
+        json.loads((ROOT / "runs" / folder / "results.json").read_text())
+        for folder in ("k3", "repeat")
+    ]
+    plot(
+        "designs",
+        "Can agents write their own strategy?",
+        "Mean success in %, counting failed programs as zero",
+        [
+            (
+                name,
+                [
+                    float(f"{100 * s['groups'][i]['average'] + 1e-8:.1f}")
+                    for s in studies
+                ],
+            )
+            if i is not None
+            else (name, None)
+            for name, i in [
+                ("Room maps · both clues", None),
+                ("Fixed rule", 0),
+                ("Free choice", 1),
+                ("Must train", 2),
+                ("Job splits · optimal pair", None),
+                ("Fixed rule", 3),
+                ("Free choice", 4),
+                ("Must train", 5),
+            ]
+        ],
+        100,
+        ["First run", "Repeat"],
+    )
+    plot(
+        "navigation",
+        "What changes with more reasoning?",
+        "Kimi K3 · exact routes out of 96",
+        [
+            (name, [s["routes"]["stats"][a]["correct"] for s in studies])
+            for name, a in [
+                ("Two auto", "auto"),
+                ("Two auto · low", "low-auto"),
+                ("All five", "all"),
+                ("All five · low", "low-all"),
+                ("Correct two", "oracle"),
+                ("Correct two · low", "low-oracle"),
+            ]
+        ],
+        96,
+        ["First run", "Repeat"],
+    )
+    matched = json.loads((ROOT / "runs/repeat/sources.json").read_text())["summary"]
+    plot(
+        "advice",
+        "Same message, different advice",
+        "Optimal decisions in % among teams that trained",
+        [
+            (
+                title,
+                [
+                    round(100 * matched[t][a]["correct"] / matched[t]["n"], 1)
+                    for a in ("auto", "rule")
+                ],
+            )
+            for title, t in [("Jobs · 320", "jobs"), ("Paths · 352", "paths")]
+        ],
+        100,
+        ["Trained tool", "Cost rule"],
+    )
     lines = (ROOT / "snapshot/recover.txt").read_text().splitlines()
     plot(
         "poems",

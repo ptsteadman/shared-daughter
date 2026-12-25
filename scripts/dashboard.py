@@ -55,4 +55,47 @@ def extras(root):
         totals.append([title, len(calls), sum(calls)])
     probes = [read(p) for p in sorted((root / "runs/planning-probe").glob("*.json"))]
     totals.append(["Planning replays", len(probes), sum(r["usd"] for r in probes)])
-    return {"totals": totals, "drafts": drafts, "probes": probes}
+    return {
+        "latest": replication(root, totals),
+        "totals": totals,
+        "drafts": drafts,
+        "probes": probes,
+    }
+
+
+def replication(root, totals):
+    directory = root / "runs"
+
+    def read(folder, n):
+        return json.loads((directory / folder / (n + ".json")).read_text())
+
+    def logs(folder, n):
+        return {
+            r["key"]: [r["prompt"], r["response"], r["provider_text"]]
+            for r in map(
+                json.loads,
+                (directory / folder / (n + ".jsonl")).read_text().splitlines(),
+            )
+        }
+
+    studies = []
+    for folder, title in [("k3", "First"), ("repeat", "Repeat")]:
+        run = read(folder, "results")
+        for part, (n, costs) in run["costs"].items():
+            totals.append([title + " · " + part, n, costs])
+        run["code"] = logs(folder, "programs")
+        run["plans"] = logs(folder, "plans")
+        run["fits"] = list(read(folder, "fits"))
+        run["full"] = {
+            k.split("/")[0]: v for k, v in logs(folder, "fixed").items() if "/all/" in k
+        }
+        studies.append(run)
+    return {
+        "studies": studies,
+        "teams": read("repeat", "teams"),
+        "sources": read("repeat", "sources"),
+        "byWave": read("repeat", "comparison"),
+        "teamPlans": logs("repeat", "teamplans"),
+        "bids": logs("repeat", "bid"),
+        "repairs": logs("k3", "repairs"),
+    }

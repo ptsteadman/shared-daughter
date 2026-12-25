@@ -473,8 +473,16 @@ if __name__ == "__main__":
 
     data["_extra"] = extras(ROOT)
     html = (ROOT / "web/template.html").read_text()
-    for tag, path in [("STYLE", "styles.css"), ("APP", "app.js")]:
-        html = html.replace("@@" + tag + "@@", (ROOT / "web" / path).read_text())
+    for tag, path in [
+        ("STYLE", "styles.css"),
+        ("APP", "app.js"),
+        ("REPORT", "report.js"),
+        ("THEME", "report.css"),
+    ]:
+        html = html.replace(
+            ("// " if tag == "REPORT" else "") + "@@" + tag + "@@",
+            (ROOT / "web" / path).read_text(),
+        )
     packed = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace(
         "<", "\\u003c"
     )
