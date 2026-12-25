@@ -5,9 +5,10 @@ from unittest.mock import patch
 
 from coordination.tasks import game
 
+from .analysis import summarize
 from .collect import collect
 from .evaluate import verdicts
-from .plan import reserve, review_cases, schedule
+from .plan import designs, reserve, review_cases, schedule
 from .worlds import channel, check_old, offers, radio
 
 
@@ -30,6 +31,27 @@ class Study(unittest.TestCase):
                 collect(jobs, lambda j: (_ for _ in ()).throw(TimeoutError()), p)
             with self.assertRaises(RuntimeError):
                 collect(jobs, None, p)
+
+    def test_summary_keeps_failures(self):
+        data = {}
+        for wave in range(1, 5):
+            data[wave] = {}
+            for j in designs(wave):
+                key = j["key"]
+                arm = key.split("/")[2]
+                data[wave][key] = (
+                    {"failed": "fixture"}
+                    if key.endswith("/0")
+                    else {
+                        "true": {"metrics": {"wins": int(arm != "fixed"), "games": 2}}
+                    }
+                )
+        result = summarize("jobs", data)
+        self.assertAlmostEqual(result["free"]["delta"], 5 / 12)
+        self.assertEqual(result["fixed"]["waves"], [0.0] * 4)
+        lo, hi = result["train"]["interval"]
+        self.assertLess(lo, 5 / 12)
+        self.assertGreater(hi, 5 / 12)
 
     def test_old_paths(self):
         old = check_old()

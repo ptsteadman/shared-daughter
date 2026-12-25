@@ -7,7 +7,6 @@ from collections import Counter
 
 from experiments.preparation import BUILD_INSTRUCTIONS as CONDITIONS
 from experiments.preparation import rotate
-
 from replication.calls import MODEL, price
 
 from .check import OUT, ROOT, TASK
