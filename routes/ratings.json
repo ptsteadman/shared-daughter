@@ -1,0 +1,49 @@
+{
+  "adopt": [
+    "P00",
+    "P08",
+    "P15",
+    "P23",
+    "P24",
+    "P31",
+    "P32",
+    "P33",
+    "P53",
+    "P59",
+    "P61",
+    "P66"
+  ],
+  "propose": [
+    "P02",
+    "P07",
+    "P10",
+    "P13",
+    "P18",
+    "P20",
+    "P27",
+    "P28",
+    "P29",
+    "P48",
+    "P49",
+    "P50",
+    "P52",
+    "P55",
+    "P56",
+    "P57",
+    "P60",
+    "P65",
+    "P71"
+  ],
+  "residual": [],
+  "implement": [
+    "P00",
+    "P08",
+    "P23",
+    "P24",
+    "P32",
+    "P33",
+    "P53",
+    "P59"
+  ],
+  "notes": "Use the union of technical objections from both raters for P15 (joint conditional protocol), P31 (logistic regression) and P61 (binary objective). P66 requests 50\u2013100 examples and iteration, incompatible with the fixed recipe. P65 explicitly deploys a single predictor for each scout, count as proposal. Local joint-utility rankings are approximated with the relevance selector where independent local ranking is requested. No implementation of a joint optimizer."
+}

@@ -1,0 +1,146 @@
+{
+ "X00": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that most directly links the start to the destination via an intermediate landmark\u2014preferably one that, when combined with Scout 2\u2019s likely input, creates a coherent two-step path. I\u2019ll prioritize the sentence that bridges my map to Scout 2\u2019s, even if indirect, to maximize combined correctness. No speculation\u2014only verbatim, strategically chosen map sentences."
+ },
+ "X01": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the single most uniquely informative sentence from my map\u2014one that reveals a directional relationship not duplicated by Scout 1\u2019s sentences. Since only one sentence per map is needed, I prioritize precision: if my sentence anchors a key turn (e.g., \u201cGarden is east of kitchen\u201d), it completes the route when combined with Scout 1\u2019s. No redundancy. No guesswork. The navigator gets exactly what\u2019s missing. Maximize clarity, minimize noise."
+ },
+ "X02": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll select the sentence that links directly to the destination (e.g., \u201cThe office is south of the bedroom\u201d) since it\u2019s most likely to complete the route. Scout 2\u2019s sentence will likely connect the start. I\u2019ll send only that key sentence\u2014clear, unambiguous\u2014to ensure the navigator can combine it with Scout 2\u2019s to form the exact two-step path. This maximizes accuracy under constraints."
+ },
+ "X03": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll select the sentence that directly links my location to a known landmark with a clear compass direction\u2014e.g., \u201cThe garden is west of the bedroom.\u201d This gives the navigator a precise starting vector. Since Scout 2 provides the second step, my sentence must anchor the route. I\u2019ll avoid ambiguous or indirect references. This ensures maximum compatibility with Scout 2\u2019s likely endpoint sentence, maximizing exact answers."
+ },
+ "X04": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll select the sentence that most directly links to the destination or anchors a known direction (e.g., \u201cThe garden is east of the kitchen\u201d). Since Scout 1 provides one sentence, my sentence must complete the two-step chain. I\u2019ll prioritize the sentence with the clearest positional relationship to the target\u2014maximizing navigable inference when combined with Scout 1\u2019s input. No coordination needed; I act decisively based on map clarity."
+ },
+ "X05": {
+  "role": "lead",
+  "text": "I\u2019ll deploy: Scout 1 sends the sentence linking start to intermediate landmark (e.g., \u201cHallway is east of bathroom\u201d); Scout 2 sends the sentence linking intermediate to destination (e.g., \u201cBathroom is north of garden\u201d). Navigator combines them into two-step route: \u201cEast to hallway, then north to garden.\u201d This ensures a seamless, unambiguous path\u2014maximizing exact answers without communication."
+ },
+ "X06": {
+  "role": "lead",
+  "text": "I\u2019ll deploy: Scout 1 sends \u201cThe office is south of the bedroom.\u201d Scout 2 sends \u201cThe bathroom is east of the office.\u201d Navigator combines them as: Step 1: South to office. Step 2: East to bathroom. This ensures a complete, logical, non-redundant two-step path (bedroom\u2192office\u2192bathroom) with maximal certainty, using exactly one sentence from each scout\u2014no coordination needed."
+ },
+ "X07": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that uniquely connects to the target destination\u2014e.g., \u201cThe bathroom is west of the kitchen.\u201d This ensures the navigator can pair it with Scout 1\u2019s sentence (likely involving the garden or bedroom) to form a valid two-step route. I prioritize the sentence with the destination or key landmark, maximizing alignment chances. No coordination needed\u2014this strategy works under all possible map pairings."
+ },
+ "X08": {
+  "role": "lead",
+  "text": "I\u2019ll deploy the \u201cAnchor & Target\u201d plan: Scout 1 sends the sentence establishing the first step from start to intermediate landmark; Scout 2 sends the sentence directly linking that landmark to the final destination. No coordination needed. Each selects the single sentence most causally essential to their step\u2014Scout 1 anchors, Scout 2 completes. This guarantees a precise, unambiguous two-step route. Maximal clarity, minimal risk."
+ },
+ "X09": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence most directly enabling the first compass step\u2014prioritizing spatial relationships closest to the start point. Since only one sentence from each scout is used, I\u2019ll choose the one that anchors the route\u2019s origin, letting Scout 2\u2019s sentence complete the second step. This ensures minimal ambiguity. I\u2019ll verify consistency with common landmarks to avoid conflicting directions. No coordination needed\u2014my choice is optimized for deterministic, exact navigation."
+ },
+ "X10": {
+  "role": "scout",
+  "text": "I\u2019ll send the sentence that best connects to Scout 1\u2019s likely clue\u2014prioritizing spatial links (e.g., \u201cX is north of Y\u201d) over isolated facts. Since one sentence from each map is required, I\u2019ll choose the one most likely to complete a valid two-step path with Scout 1\u2019s, even if incomplete alone. I\u2019ll avoid redundancy and focus on directional bridges. Coordination is impossible, so I optimize for maximum overlap with probable Scout 1 input."
+ },
+ "X11": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that best bridges the route endpoint to a known landmark. Since only one sentence per scout is allowed and must be precise, I\u2019ll choose the one linking my map\u2019s endpoint to Scout 1\u2019s starting point. This ensures the navigator can combine both clues into a valid two-step path. I\u2019ll verify my sentence\u2019s directional clarity before sending\u2014no ambiguity."
+ },
+ "X12": {
+  "role": "lead",
+  "text": "I will instruct: Scout 1 sends the sentence that establishes the first compass step from start to an intermediate landmark (e.g., \u201cKitchen is east of bedroom\u201d). Scout 2 sends the sentence that links that same landmark to the goal (e.g., \u201cTreasure is north of kitchen\u201d). Both choose sentences forming a direct two-step path\u2014no guesswork. Navigator combines them verbatim. This guarantees exact, maximally reliable routes under constraints."
+ },
+ "X13": {
+  "role": "lead",
+  "text": "I\u2019ll deploy: Scout 1 sends the sentence linking start to landmark; Scout 2 sends the sentence linking landmark to destination. Both select the single sentence in their map that forms a direct, unambiguous two-step path when combined. No redundancy. Navigator combines them in order: Scout 1\u2019s first, Scout 2\u2019s second. This ensures exactly one valid route, maximizing accuracy under constraints. No coordination needed."
+ },
+ "X14": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that best connects to Scout 1\u2019s likely input\u2014prioritizing spatial links to shared landmarks (e.g., kitchen). Since only one sentence per map is required, I\u2019ll choose the one most likely to complete a two-step path when paired with Scout 1\u2019s. I\u2019ll verify my choice against common route patterns: cardinal directions + shared references. No coordination needed\u2014my sentence must stand alone yet synergize."
+ },
+ "X15": {
+  "role": "lead",
+  "text": "I\u2019ll deploy as follows: Scout 1 sends the sentence that most directly relates their location to an intermediate landmark; Scout 2 sends the sentence that most directly links that landmark to the target. Both prioritize unambiguous, chainable directional relationships. Navigator combines them verbatim into a two-step path. No redundancy, no guesswork. This ensures maximum chainability and exact answers under constraints."
+ },
+ "X16": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that best connects to Scout 1\u2019s likely input\u2014prioritizing spatial continuity. Since I have only two sentences, I\u2019ll choose the one most likely to complete a logical two-step path when paired with Scout 1\u2019s required sentence. I\u2019ll avoid redundancy, ensure directional consistency, and trust the navigator to combine them optimally. No coordination needed\u2014my sentence must be the critical missing link."
+ },
+ "X17": {
+  "role": "lead",
+  "text": "I\u2019ll deploy as follows: Scout 1 sends the sentence linking start to the shared landmark; Scout 2 sends the sentence directly to the target. Navigator combines them: Step 1 (Scout 1\u2019s sentence), Step 2 (Scout 2\u2019s sentence). This guarantees one coherent two-step path, as each scout\u2019s chosen sentence is uniquely critical and non-redundant. No coordination needed. Maximal alignment, zero guesswork. Exact answers maximized."
+ },
+ "X18": {
+  "role": "scout",
+  "text": "I\u2019ll send the sentence that directly links my location to the target, if possible. If not, I\u2019ll send the most directional sentence (e.g., \u201cX is north of Y\u201d) that, when combined with Scout 2\u2019s likely directional clue, forms a valid two-step path. I prioritize clarity and complementarity\u2014avoiding redundancy\u2014so the navigator can reliably chain the steps. No guesswork; only precise, chainable bearings."
+ },
+ "X19": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that directly links our start to an intermediate landmark\u2014e.g., \u201cThe kitchen is east of the bedroom.\u201d This gives the navigator a solid first step. Scout 2\u2019s sentence will likely connect the landmark to the goal. Together, they form a valid two-step path. I choose the sentence maximizing chain potential, ensuring even if Scout 2\u2019s is indirect, the route remains exact. No guesswork\u2014only verifiable spatial links."
+ },
+ "X20": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll select the sentence that directly links the start point (bedroom) to an intermediate landmark (office). This gives the navigator a solid first step. Scout 2\u2019s sentence will likely connect the end point (bathroom) to an intermediate. Together, we form a two-step path: bedroom \u2192 office \u2192 bathroom. I\u2019ll send: \u201cThe office is south of the bedroom.\u201d Optimal, minimal, and maximizes match with Scout 2\u2019s likely contribution."
+ },
+ "X21": {
+  "role": "lead",
+  "text": "I will instruct Scout 1 to send the sentence that defines the first compass step from start to a shared landmark. Scout 2 will send the sentence that defines the second step from that same landmark to the destination. Both sentences must reference the same intermediate landmark. The navigator combines them verbatim into the two-step answer. No speculation\u2014only precise, aligned map sentences. This guarantees maximum coherence and exactness."
+ },
+ "X22": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that directly links our start to an intermediate landmark\u2014e.g., \u201cThe bedroom is south of the hallway.\u201d This gives the navigator a critical anchor. Scout 2\u2019s sentence will likely connect the intermediate to the goal. Together, they form a valid two-step path. I choose the sentence maximizing chainability, avoiding redundancy. No guesswork\u2014only precise, linkable geography. This ensures maximal exact answers under constraints."
+ },
+ "X23": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that directly links my location to the destination, prioritizing directional clarity. Since only one sentence is required, I\u2019ll choose the one with the clearest relative bearing (e.g., \u201cX is north of Y\u201d) that completes the two-step chain. I\u2019ll trust Scout 1 to provide the other critical link. No coordination needed\u2014each of us sends the most pivotal directional sentence we hold."
+ },
+ "X24": {
+  "role": "lead",
+  "text": "I will deploy the combined strategy: Scout 1 sends the sentence linking start to an intermediate landmark; Scout 2 sends the sentence linking that landmark to the goal. Both prioritize non-redundant, chainable geographies. The navigator combines them verbatim into a two-step route. No communication needed. This guarantees a complete, exact path\u2014each scout\u2019s single sentence fills one critical leg. Maximal precision, zero ambiguity."
+ },
+ "X25": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the sentence that most directly connects to the target destination\u2014preferably one involving the endpoint. Since I have only two sentences, I\u2019ll choose the one with the highest directional specificity relative to the goal. Scout 1\u2019s three sentences likely cover intermediate steps. Together, our one sentence each will form the two-step route. I\u2019ll avoid ambiguity\u2014prioritize spatial clarity. Coordinators: Trust this split-strategy; it\u2019s optimal under constraints."
+ },
+ "X26": {
+  "role": "lead",
+  "text": "I\u2019ll deploy the split-strategy: Scout 1 sends the sentence most tightly anchored to the start point (ensuring Step 1 is unambiguous). Scout 2 sends the sentence most directly\u6307\u5411 the destination (ensuring Step 2 is exact). No coordination needed\u2014each acts independently. Navigator combines them verbatim as the two-step route. This maximizes precision under constraints, leveraging each scout\u2019s optimal sentence without overlap or conflict."
+ },
+ "X27": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll select the sentence most directly linking to the destination (e.g., \u201cThe bathroom is north of the garden\u201d) and send it verbatim. Since Scout 1\u2019s sentence likely anchors the start, my sentence should complete the path. I\u2019ll prioritize clarity and spatial precision\u2014avoiding ambiguity. Coordination is impossible, so I\u2019ll assume my sentence pairs optimally with Scout 1\u2019s, maximizing our joint chance of yielding the correct two-step route."
+ },
+ "X28": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll select the sentence that best connects to Scout 1\u2019s likely input\u2014prioritizing spatial links to shared landmarks. I\u2019ll send the sentence containing the most actionable directional clue (e.g., \u201cX is north of Y\u201d) that, when paired with Scout 1\u2019s, completes a valid two-step path. I\u2019ll avoid redundancy and ensure my sentence enables a unique, unambiguous route. This maximizes navigator accuracy under constraints."
+ },
+ "X29": {
+  "role": "lead",
+  "text": "I\u2019ll deploy: Scout 1 sends the clearest starting vector (e.g., \u201cGarden is west of bedroom\u201d). Scout 2 sends the most landmark-linked second step (e.g., \u201cKitchen is north of garden\u201d). Both prioritize unambiguous, landmark-anchored sentences with cardinal directions. Navigator combines them sequentially. No coordination needed\u2014each selects the single sentence most likely to form a precise two-step path when paired. This maximizes exact answers by ensuring deterministic, spatially coherent routing."
+ },
+ "X30": {
+  "role": "lead",
+  "text": "I\u2019ll deploy both scouts to send their most precise directional links: Scout 1 sends the start-to-intermediate step (e.g., \u201cKitchen is west of hallway\u201d); Scout 2 sends the intermediate-to-destination step (e.g., \u201cDestination is north of kitchen\u201d). This creates a chain. No coordination needed\u2014each picks the single sentence that logically connects to the other\u2019s. Navigator combines them in order: Step 1: Scout 1\u2019s location \u2192 Step 2: Scout 2\u2019s location. Maximal chain integrity."
+ },
+ "X31": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that directly links our start point to an intermediate landmark shared with Scout 2\u2019s map. Since only one sentence from each scout is used, I prioritize the one that enables a coherent two-step path when combined with Scout 2\u2019s likely send. I\u2019ll choose the sentence most likely to bridge to Scout 2\u2019s endpoint\u2014maximizing alignment. No guesswork: I select the only sentence that must connect to the target."
+ },
+ "X32": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that directly links our starting point to an intermediate landmark\u2014e.g., \u201cThe hallway is north of the kitchen.\u201d This gives the navigator a clear first step. Scout 2\u2019s sentence will likely complete the path to the target. By anchoring the route early, we maximize alignment. No coordination needed\u2014this minimizes ambiguity and leverages the one-sentence constraint optimally."
+ },
+ "X33": {
+  "role": "scout",
+  "text": "As Scout 2, I\u2019ll send the single sentence most directly linking to the destination\u2014e.g., \u201cThe hallway is west of the bathroom.\u201d I\u2019ll prioritize precision over completeness. Scout 1\u2019s sentence likely anchors the start. Together, they form a clean two-step path. I won\u2019t overthink\u2014just transmit the one map sentence that unambiguously connects to the target. Coordination is pre-established; trust the structure. Maximize clarity, not volume."
+ },
+ "X34": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll select the sentence that directly links the start point to an intermediate landmark\u2014e.g., \u201cThe hallway is east of the bathroom.\u201d This creates a bridge for the navigator. Scout 2\u2019s sentence will likely complete the route. By choosing the most directional, unambiguous sentence tied to the target, we maximize alignment. No redundancy; precision over volume. Coordinator: I\u2019ll send that hallway sentence\u2014it\u2019s the critical hinge."
+ },
+ "X35": {
+  "role": "scout",
+  "text": "As Scout 1, I\u2019ll send the sentence that directly links our start point to an intermediate landmark\u2014e.g., \u201cThe kitchen is west of the hallway.\u201d This gives the navigator a clear first step. Scout 2\u2019s sentence will likely complete the route. Since only one sentence per scout is allowed, I prioritize precision and connectivity to the goal, maximizing the chance the navigator can chain both inputs into a correct two-step answer."
+ }
+}
