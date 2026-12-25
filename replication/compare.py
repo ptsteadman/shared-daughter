@@ -1,28 +1,13 @@
 """Aggregate disjoint two-offer waves using the paired team as the sampling unit."""
 
 import json
-import random
 from pathlib import Path
-from statistics import mean
+
+from experiments.metrics import interval
 
 from .score import paired
 
 DIR = Path("runs/repeat")
-
-
-def interval(deltas):
-    rng = random.Random(239)
-    n = len(deltas)
-    if not n:
-        return None
-    estimates = sorted(
-        sum(rng.choices(deltas, k=n)) * 100 / (8 * n) for i in range(10000)
-    )
-    return [
-        round(100 * mean(deltas) / 8, 2),
-        round(estimates[249], 2),
-        round(estimates[9749], 2),
-    ]
 
 
 def summary(teams, t, idx):

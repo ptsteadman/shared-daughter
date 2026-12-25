@@ -10,6 +10,7 @@ from data import sample
 from run import heuristic, pick, reader, sender
 
 from coordination.experiment import config_prompt
+from experiments.preparation import Team, prepare
 
 from .calls import ROOT, Log, read, request
 
@@ -18,27 +19,30 @@ def prep(live):
     log = Log("plans", live)
     old = read(Path("routes/plans.jsonl")) + read(Path("routes/minimal.jsonl"))
     rng = random.Random(507)
-    first = [
-        request(r["id"], r["prompt"], 1600, "low")
-        for r in old
-        if not r["id"].endswith("/lead")
-    ]
-    rng.shuffle(first)
-    log.stage(first)
-    leads = []
-    for r in old:
-        if not r["id"].endswith("/lead"):
-            continue
-        team = r["id"].split("/")[0]
-        n = int(team.split("-")[0]) % 2
-        prefix = r["prompt"].split("Proposal: ")[0]
-        msg = "\n".join(
-            "Proposal: " + log.text(team + "/" + str(k)) for k in [n, 1 - n]
+    prompts = {r["id"]: r["prompt"] for r in old}
+    names = [key.split("/")[0] for key in prompts if key.endswith("/lead")]
+    teams = [
+        Team(
+            name,
+            int(name.split("-")[0]),
+            tuple(prompts[f"{name}/{k}"] for k in range(2)),
         )
-        leads.append(request(r["id"], prefix + msg, 1800, "low"))
-    rng.shuffle(leads)
-    log.stage(leads)
-    keys = sorted(j["key"] for j in leads)
+        for name in names
+    ]
+
+    def decision(team, ideas):
+        prefix = prompts[team.key + "/lead"].split("Proposal: ")[0]
+        return prefix + "\n".join("Proposal: " + idea for idea in ideas)
+
+    keys = prepare(
+        teams,
+        log=log,
+        rng=rng,
+        request=request,
+        decision=decision,
+        proposal_cap=1600,
+        decision_cap=1800,
+    )
     rng.shuffle(keys)
     (ROOT / "blind.json").write_text(
         json.dumps({f"B{i}": log.text(k) for i, k in enumerate(keys)}, indent=1)

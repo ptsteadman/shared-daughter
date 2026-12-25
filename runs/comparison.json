@@ -1,0 +1,278 @@
+{
+  "rows": [
+    {
+      "task": "maps",
+      "model": "Qwen",
+      "wave": 1,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        5.21,
+        -6.25,
+        15.62
+      ],
+      "neutral": {
+        "committed": 1,
+        "fit": 0,
+        "matches": 0,
+        "tips": 0,
+        "wins": 30,
+        "proposed": 0,
+        "both": 0,
+        "replay": null
+      },
+      "suggested": {
+        "committed": 11,
+        "fit": 8,
+        "matches": 93,
+        "tips": 128,
+        "wins": 35,
+        "proposed": 12,
+        "both": 11,
+        "replay": null
+      }
+    },
+    {
+      "task": "maps",
+      "model": "K3",
+      "wave": 1,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        -1.04,
+        -11.46,
+        10.42
+      ],
+      "neutral": {
+        "committed": 2,
+        "fit": 1,
+        "matches": 15,
+        "tips": 16,
+        "wins": 46,
+        "proposed": null,
+        "both": null,
+        "replay": null
+      },
+      "suggested": {
+        "committed": 12,
+        "fit": 5,
+        "matches": 70,
+        "tips": 80,
+        "wins": 45,
+        "proposed": null,
+        "both": null,
+        "replay": null
+      }
+    },
+    {
+      "task": "maps",
+      "model": "K3",
+      "wave": 2,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        6.25,
+        0.0,
+        13.54
+      ],
+      "neutral": {
+        "committed": 0,
+        "fit": 0,
+        "matches": 0,
+        "tips": 0,
+        "wins": 40,
+        "proposed": null,
+        "both": null,
+        "replay": null
+      },
+      "suggested": {
+        "committed": 11,
+        "fit": 4,
+        "matches": 48,
+        "tips": 64,
+        "wins": 46,
+        "proposed": null,
+        "both": null,
+        "replay": null
+      }
+    },
+    {
+      "task": "jobs",
+      "model": "K3",
+      "wave": 1,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        -2.08,
+        -6.25,
+        0.0
+      ],
+      "neutral": {
+        "committed": 12,
+        "fit": 12,
+        "matches": 191,
+        "tips": 192,
+        "wins": 39,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 75,
+          "shown": 39,
+          "hidden": 29,
+          "games": 96
+        }
+      },
+      "suggested": {
+        "committed": 11,
+        "fit": 11,
+        "matches": 175,
+        "tips": 176,
+        "wins": 37,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 76,
+          "shown": 35,
+          "hidden": 29,
+          "games": 88
+        }
+      }
+    },
+    {
+      "task": "jobs",
+      "model": "K3",
+      "wave": 2,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        2.08,
+        -3.12,
+        8.33
+      ],
+      "neutral": {
+        "committed": 7,
+        "fit": 7,
+        "matches": 108,
+        "tips": 112,
+        "wins": 28,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 48,
+          "shown": 21,
+          "hidden": 19,
+          "games": 56
+        }
+      },
+      "suggested": {
+        "committed": 10,
+        "fit": 10,
+        "matches": 159,
+        "tips": 160,
+        "wins": 30,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 67,
+          "shown": 24,
+          "hidden": 18,
+          "games": 80
+        }
+      }
+    },
+    {
+      "task": "paths",
+      "model": "K3",
+      "wave": 1,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        -4.17,
+        -11.46,
+        1.04
+      ],
+      "neutral": {
+        "committed": 12,
+        "fit": 12,
+        "matches": 186,
+        "tips": 192,
+        "wins": 91,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 130,
+          "shown": 91,
+          "hidden": 81,
+          "games": 96
+        }
+      },
+      "suggested": {
+        "committed": 9,
+        "fit": 9,
+        "matches": 142,
+        "tips": 144,
+        "wins": 87,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 98,
+          "shown": 69,
+          "hidden": 63,
+          "games": 72
+        }
+      }
+    },
+    {
+      "task": "paths",
+      "model": "K3",
+      "wave": 2,
+      "teams": 12,
+      "games": 96,
+      "effect": [
+        3.12,
+        0.0,
+        9.38
+      ],
+      "neutral": {
+        "committed": 11,
+        "fit": 11,
+        "matches": 170,
+        "tips": 176,
+        "wins": 86,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 119,
+          "shown": 81,
+          "hidden": 73,
+          "games": 88
+        }
+      },
+      "suggested": {
+        "committed": 12,
+        "fit": 12,
+        "matches": 188,
+        "tips": 192,
+        "wins": 89,
+        "proposed": null,
+        "both": null,
+        "replay": {
+          "hidden_matches": 124,
+          "shown": 89,
+          "hidden": 71,
+          "games": 96
+        }
+      }
+    }
+  ],
+  "hints": {
+    "maps": {
+      "neutral": "Consider how best to prepare for this evaluation before deciding on your approach.",
+      "suggested": "Consider training a small shared predictor to help both scouts choose their facts."
+    },
+    "bids": {
+      "neutral": "Consider how best to prepare both players for this game.",
+      "suggested": "Consider training a shared predictor to guide both players."
+    }
+  }
+}

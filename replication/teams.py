@@ -9,10 +9,11 @@ import sys
 from coordination.experiment import FORMAT, parse, parse_config
 from coordination.learner import fit, rank
 from coordination.tasks import describe, game, prompt
+from experiments.preparation import ARMS as arms
+from experiments.preparation import BID_HINTS, Team, prepare, rotate
 
 from .calls import ROOT, Log, request
 
-arms = ["neutral", "suggested"]
 pairs = list(itertools.product(["jobs", "paths"], range(24)))
 teams = [(t, i, a) for t, i in pairs for a in arms]
 
@@ -31,27 +32,22 @@ def intro(t):
 def plan(live):
     log = Log("teamplans", live)
     rng = random.Random(500052)
-    jobs = []
-    for t, i, a in teams:
-        for k in range(2):
-            msg = (
-                "Consider training a shared predictor to guide both players."
-                if a == "suggested"
-                else "Consider how best to prepare both players for this game."
-            )
-            p = (
-                intro(t)
-                + f" You are planner {k + 1}. "
-                + msg
-                + " Propose a concrete strategy in at most 70 words."
-            )
-            jobs.append(request(f"{gid(t, i, a)}/{k}", p, 1150, "low"))
-    rng.shuffle(jobs)
-    log.stage(jobs)
-    jobs = []
-    for t, i, a in teams:
-        name = gid(t, i, a)
-        ideas = [log.text(f"{name}/{k}") for k in (i % 2, 1 - i % 2)]
+
+    def proposal(t, k, a):
+        return (
+            intro(t)
+            + f" You are planner {k + 1}. "
+            + BID_HINTS[a]
+            + " Propose a concrete strategy in at most 70 words."
+        )
+
+    roster = [
+        Team(gid(t, i, a), i, tuple(proposal(t, k, a) for k in range(2)))
+        for t, i, a in teams
+    ]
+
+    def decision(team, ideas):
+        t = team.key.split("/")[0]
         p = (
             intro(t)
             + " Choose a team plan from the following proposals or your own.\n"
@@ -59,9 +55,17 @@ def plan(live):
             + """
 Your memo will go to BOTH players, who make the final decisions. You may choose memo only, or also fit one predictor locally on practice games labelled by whether each offer belongs to any global optimum. Each player would see two recommended IDs. The tool might be unavailable on some games. Select linear logistic or nonlinear logistic with 32 fixed random tanh features. Local features are cost and rank, full adds compatibility and public estimates. Return JSON only. For memo alone use {"memo":"up to 50 words","fit":false}. To also train use {"memo":"up to 50 words","fit":true,"family":"linear" or "nonlinear","features":"local" or "full","examples":64 or 256 or 1024,"steps":40 or 160}."""
         )
-        jobs.append(request(name + "/lead", p, 1400, "low"))
-    rng.shuffle(jobs)
-    log.stage(jobs)
+        return p
+
+    prepare(
+        roster,
+        log=log,
+        rng=rng,
+        request=request,
+        decision=decision,
+        proposal_cap=1150,
+        decision_cap=1400,
+    )
 
 
 def materials(live):
@@ -99,7 +103,7 @@ def deploy(live):
             g = game(t, 201000 + 8 * i + j)
             order = [(a, mode) for a in arms for mode in ["with", "without"]]
             shift = (j + i) % 4
-            for slot, (a, mode) in enumerate(order[shift:] + order[:shift]):
+            for slot, (a, mode) in enumerate(rotate(order, shift)):
                 name = gid(t, i, a)
                 plan = plans[name]
                 tool = plan["model"]
