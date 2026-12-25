@@ -251,4 +251,62 @@ $("strategies").onclick = () =>
         )
         .join(""),
   );
+
+function playMenu() {
+  modal(
+    `<h2>How would you do?</h2><p>Play one role on ten shuffled trials. Compare with the model in the same seat on the same cases. You may have seen some answers while browsing. This is practice, with no stored or transmitted scores.</p><div class="playoptions"><button data-game="all">All map facts</button><button data-game="advice">Scout messages</button><button data-game="jobs">Job bidder</button><button data-game="paths">Robot bidder</button></div><h3>What counts as a fair comparison?</h3><p>On original full-map bAbI Task 19, <a href="https://aclanthology.org/2023.findings-acl.321.pdf#page=6" target="_blank" rel="noopener">Table 1 of this ACL study</a> reports 100% for GPT-3 with a symbolic solver. Our selected maps, message restrictions and prompts differ. <a href="https://arxiv.org/pdf/1502.05698#page=3" target="_blank" rel="noopener">The original authors</a> described perfect human performance as possible. We have no measured human average here.</p><p>The bidding games are custom. Kimi K2.5 peers reached 8/20 optimal job splits and 17/20 optimal robot paths without tips. A public cost rule got 13 and 20. A full-information solver can always find an optimum.</p>`,
+  );
+  $("sheet")
+    .querySelectorAll("[data-game]")
+    .forEach((button) => (button.onclick = () => play(button.dataset.game)));
+}
+function play(mode) {
+  const isMap = mode === "all" || mode === "advice";
+  const model = isMap ? "Qwen3 Next" : "Kimi K2.5";
+  const rows = [...data[isMap ? "map" : mode].rows];
+  for (let i = rows.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [rows[i], rows[j]] = [rows[j], rows[i]];
+  }
+  let n = 0,
+    user = 0,
+    modelScore = 0;
+  function question() {
+    const r = rows[n],
+      c = r.cards[isMap ? (mode === "all" ? 4 : 1) : 5];
+    const options = isMap
+      ? ["North", "East", "South", "West"]
+      : r.play.costs.map((_, i) => String(i));
+    const field = (i) =>
+      `<select aria-label="Choice ${i}" id="pick${i}"><option disabled value="" selected>Choose ${i}</option>${options.map((x) => `<option>${x}</option>`).join("")}</select>`;
+    const prompt = isMap ? c.calls.at(-1)[0] : c.calls[0][0].split("\n\n").at(-1);
+    $("sheet").innerHTML =
+      `<h2>Trial ${n + 1} / 10</h2><p>${isMap ? "You are the navigator. " + (mode === "all" ? "You have all five facts." : "Two scouts with optional advice selected these facts. Some evidence may be missing.") : "Replace bidder 1. Bidder 2 keeps its archived Kimi offers. Your score requires the cheapest feasible pair in the entire game."}</p><pre>${esc(prompt)}</pre><div class="playoptions">${field(1)}${field(2)}<button id="check">Check answer</button></div><div id="feedback" aria-live="polite"></div>`;
+    $("modal").scrollTop = 0;
+    $("check").onclick = () => {
+      const a = $("pick1").value,
+        b = $("pick2").value;
+      if (!a || !b || (!isMap && a === b)) {
+        $("feedback").textContent = "Choose both entries. Bid IDs must be distinct.";
+        return;
+      }
+      const cost = isMap
+        ? null
+        : Math.min(r.play.costs[a] ?? Infinity, r.play.costs[b] ?? Infinity);
+      const right = isMap ? a + " → " + b === r.truth : cost === r.play.min;
+      user += Number(right);
+      modelScore += Number(c.ok);
+      n++;
+      $("pick1").disabled = $("pick2").disabled = $("check").disabled = true;
+      $("feedback").innerHTML =
+        `<h3>${right ? "Correct" : "Missed"}</h3><p>${isMap ? "Route · " + esc(r.truth) : "Partner IDs " + r.play.partner.join(", ") + " · " + (Number.isFinite(cost) ? "Your cost " + cost : "No agreement") + " · Optimum " + r.play.min}</p><p>${model} · ${esc(c.answer)} (${c.ok ? "correct" : "missed"})</p><div class="scoreline">You ${user}/${n} · ${model} ${modelScore}/${n}</div><div class="playoptions"><button id="advance">${n === 10 ? "Choose another task" : "Next trial →"}</button></div>`;
+      $("advance").onclick = n === 10 ? playMenu : question;
+      $("advance").focus();
+    };
+  }
+  question();
+}
+$("play").onclick = playMenu;
+const startPlay = location.hash === "#play";
 window.onhashchange();
+if (startPlay) playMenu();

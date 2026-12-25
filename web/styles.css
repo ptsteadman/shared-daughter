@@ -634,3 +634,27 @@ td:first-child {
     font-size: 13px;
   }
 }
+.actions,
+.playoptions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.actions {
+  flex-shrink: 0;
+}
+.intro #play,
+.playoptions button {
+  color: white;
+  background: var(--accent);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.playoptions select {
+  max-width: 46%;
+}
+.scoreline {
+  color: var(--accent);
+  font-weight: 600;
+}

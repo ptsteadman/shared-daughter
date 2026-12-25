@@ -422,6 +422,20 @@ def games():
                     cards,
                 )
             )
+            partner = d[f"kimi/{t}/plain"][i]["offers"][1]
+            possible = [g.best([[j], partner])[0] for j in range(len(g.options[0]))]
+            items[-1]["play"] = {"partner": partner, "costs": possible, "min": opt}
+            assert (
+                min(
+                    (
+                        possible[j]
+                        for j in d[f"kimi/{t}/plain"][i]["offers"][0]
+                        if possible[j] is not None
+                    ),
+                    default=None,
+                )
+                == d[f"kimi/{t}/plain"][i]["actual"]
+            )
             if t == "paths":
                 items[-1]["paths"] = [
                     positions(g.options[k][j], k) for k, j in enumerate((a, b))
