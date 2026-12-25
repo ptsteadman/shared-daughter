@@ -11,3 +11,4 @@ lab/bedrock-replay.jsonl
 __pycache__/
 .ruff_cache/
 runs/k3/fit-*/
+runs/k3/*.npz
