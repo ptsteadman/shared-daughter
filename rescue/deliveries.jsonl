@@ -1,0 +1,3 @@
+{"bytes": 64, "noisy": false, "peer_packets": 40, "empty": 0, "possible": 60, "by_tick": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4]}
+{"bytes": 128, "noisy": false, "peer_packets": 60, "empty": 0, "possible": 60, "by_tick": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}
+{"bytes": 64, "noisy": true, "peer_packets": 24, "empty": 10, "possible": 60, "by_tick": [3, 2, 3, 4, 2, 3, 2, 3, 1, 1]}

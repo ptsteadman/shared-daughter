@@ -1,0 +1,17 @@
+diff --git a/build.gradle b/build.gradle
+index d782df0..5045ec5 100644
+--- a/build.gradle
++++ b/build.gradle
+@@ -50 +50 @@ repositories {
+-    url = 'http://sourceforge.net/projects/jsi/files/m2_repo'
++    url = 'https://sourceforge.net/projects/jsi/files/m2_repo'
+diff --git a/modules/rescuecore2/src/rescuecore2/connection/ConnectionManager.java b/modules/rescuecore2/src/rescuecore2/connection/ConnectionManager.java
+index c14add0..d2a2ffb 100644
+--- a/modules/rescuecore2/src/rescuecore2/connection/ConnectionManager.java
++++ b/modules/rescuecore2/src/rescuecore2/connection/ConnectionManager.java
+@@ -45 +45 @@ public class ConnectionManager {
+-            ServerSocket socket = new ServerSocket(port);
++            ServerSocket socket = new ServerSocket(port, 50, java.net.InetAddress.getLoopbackAddress());
+@@ -52 +52 @@ public class ConnectionManager {
+-            ServerSocket socketJson = new ServerSocket(port+1);
++            ServerSocket socketJson = new ServerSocket(port+1, 50, java.net.InetAddress.getLoopbackAddress());
