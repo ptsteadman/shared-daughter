@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared Daughter · Experiment browser</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true"><g fill="none" stroke="#2958cf" stroke-width="3"><path d="M4 4h10a16 16 0 0 1 0 32H4z"/><path d="M12 10h10a10 10 0 0 1 0 20H12z"/><path d="M20 16h10a4 4 0 0 1 0 8H20z"/></g></svg><strong>Shared Daughter</strong><span>Experiment browser</span></div><a href="https://github.com/ptsteadman/shared-daughter" target="_blank" rel="noopener">GitHub ↗</a></header>
+<main>
+<nav id="tabs" aria-label="Experiments"></nav>
+<section class="overview"><div><div class="eyebrow" id="caption"></div><h1 id="title"></h1><p id="description"></p><select id="metric" aria-label="Scoring metric" hidden><option value="ok">Optimal pair</option><option value="feasible">Feasible agreement</option></select><div class="meta"><span id="price"></span><a id="source" target="_blank" rel="noopener">Source data ↗</a></div></div><div class="score" id="bars"></div></section>
+<section class="tools"><h2>Trials <span id="count"></span></h2><div class="inputs"><input id="query" type="search" placeholder="Search trials…" aria-label="Search trials"><select aria-label="Filter results" id="filter"><option value="all">All outcomes</option><option value="diff">Mixed outcomes</option><option value="win">All passed</option><option value="loss">All missed</option></select></div></section>
+<div class="explorer">
+<aside><div id="list" role="group" aria-label="Select a trial"></div></aside>
+<article id="detail" aria-live="polite"></article>
+</div>
+<footer>Archived responses · No inference calls <a href="https://github.com/ptsteadman/shared-daughter/tree/main" target="_blank" rel="noopener">Study methods ↗</a></footer>
+</main>
+<script type="application/json" id="results">@@DATA@@</script>
+<script>@@APP@@</script>
+</body></html>
