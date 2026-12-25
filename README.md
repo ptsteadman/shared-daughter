@@ -10,7 +10,7 @@ Can agents use a small shared predictor to coordinate? We examined the public Da
 
 When agents could choose their own code, average delivery of both map clues rose from 25.0% for fixed designs to 34.1%. The interval for that gain includes zero. On jobs the same comparison fell from 51.0% to 27.5%. Failed submissions earn zero. In a separate comparison with identical wording, recommending splits by simple addition beat the fitted tool 156 to 115 on 320 decisions. There was a one-decision difference on robot paths.
 
-The proposed [CooperBench build study](guides/cooperative-build.md) has no trial results yet.
+[Compare preparation across tasks](https://ptsteadman.github.io/shared-daughter/#compare) · [RoboCup Rescue radio checks](rescue/) · [CooperBench reference checks](joint/) · [Next study for review](PROPOSAL.md). The proposed paid runs have not started.
 
 | Question | Implementation | Evidence |
 |---|---|---|

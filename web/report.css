@@ -2,7 +2,7 @@
   display: none !important;
 }
 #sections {
-  gap: 30px;
+  gap: 21px;
   flex-wrap: wrap;
   row-gap: 0;
 }

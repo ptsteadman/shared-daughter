@@ -96,6 +96,13 @@ def replication(root, totals):
         studies.append(run)
     return {
         "studies": studies,
+        "comparison": json.loads((directory / "comparison.json").read_text()),
+        "radio": [
+            json.loads(s)
+            for s in (root / "rescue/deliveries.jsonl").read_text().splitlines()
+        ],
+        "plan": read("build", "plan"),
+        "checks": read("build", "controls"),
         "instructions": list(ARMS.values()),
         "teams": read("repeat", "teams"),
         "sources": read("repeat", "sources"),

@@ -2,12 +2,14 @@ const { studies, teams, byWave, teamPlans, bids, repairs } = extras.latest;
 const [first, repeat] = studies;
 const chapters = {
   overview: "Findings",
-  training: "Agent-written models",
+  compare: "Compare tasks",
+  training: "Python designs",
   navigation: "Navigation",
-  preparation: "Team preparation",
+  preparation: "Preparation",
   games: "Two-offer games",
-  evidence: "Daughter & communication",
+  evidence: "Daughter",
   build: "Build together",
+  radio: "Limited radio",
   map: "Trial archive",
 };
 const blue = "#2856c5",
@@ -85,7 +87,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#radio">See the real RoboCup Rescue radio test</a> · <a href="${repo}PROPOSAL.md">Review the four-wave proposal ↗</a>. No new Kimi trials have been commissioned.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -291,7 +293,7 @@ function games() {
     `<div class="gridpair"><div class="panel"><h3>Split six jobs</h3><p>Each bidder offers two of 20 splits. ID 0 gives ABC to one player and DEF to the other. At least one ID must match. The cheapest match must attain the global minimum.</p><a href="#jobs/1">Explore a split →</a></div><div class="panel"><h3>Move two robots</h3><p>Each offers two six-step routes across a 4×4 grid. A pair may never occupy the same cell or swap cells. The referee compares the best legal pair offered with the optimum.</p><a href="#paths/1">See a route diagram →</a></div></div>
 <p>Two planners propose independently. Only the suggested arm mentions training to them. Every coordinator sees the same menu and may decline. It can choose linear or nonlinear logistic regression, local or full features, 64–1,024 examples and 40 or 160 updates. We fit each chosen recipe before bidding. Both players can override its two recommendations.</p>
 <div class="cut"><h2>Keep the wording. Change who recommends.</h2>
-<p>Of 96 teams, 84 chose training. They copied 1,319 of 1,344 recommended two-ID sets. Eighty-three selected the same recipe, producing just three distinct fitted files across both games. A strong test of learning should give a simple rule the same opportunity to recommend.</p>
+<p>Of 96 teams, 84 chose training. Their choices matched 1,319 of 1,344 recommended two-ID sets. Eighty-three selected the same recipe, producing just three distinct sets of weights in 84 files across both games. A strong test of learning should give a simple rule the same opportunity to recommend.</p>
 ${table(
   ["Matched decisions", "Trained adviser", "Simple addition", "Rule advantage"],
   Object.entries(extras.latest.sources.summary).map(([t, r]) => [
@@ -440,17 +442,26 @@ ${table(
   );
 }
 function buildNext() {
-  return `<div class="eyebrow">Proposed study · No results yet</div><h1>Can two agents build a working feature together?</h1>
+  return `<div class="eyebrow">Pilot checks complete · No agent trials</div><h1>Can a larger team ship both features?</h1>
 <p class="deck"><a href="https://github.com/cooperbench/CooperBench">CooperBench ↗</a> gives each agent a separate brief in the same repository. They can exchange messages, divide the work and change their plans. We would grade the merged code against both feature suites.</p>
 <div class="gridpair"><div class="panel"><h3>Agent A · Shell completion</h3><p>Click leaves files open when generating shell completions. Make the completion path close every file it opens.</p><a href="https://github.com/cooperbench/CooperBench/blob/5dc92519f5970f441063af6370fd46c52fc7cb6f/dataset/pallets_click_task/task2800/feature1/feature.md">Read the first brief ↗</a></div><div class="panel"><h3>Agent B · Nested contexts</h3><p>Add optional validation when a parent closes with child contexts still open. Both changes affect cleanup order.</p><a href="https://github.com/cooperbench/CooperBench/blob/5dc92519f5970f441063af6370fd46c52fc7cb6f/dataset/pallets_click_task/task2800/feature7/feature.md">Read the second brief ↗</a></div></div>
 <h2>What would the shared model predict?</h2><p>Before the next message, predict which file a partner will change or which interface assumption may break. A team could send just a surprising change. A plain shared list of file reservations and decisions might work just as well.</p>
-<div class="tint">Start with the <a href="https://github.com/cooperbench/CooperBench/blob/5dc92519f5970f441063af6370fd46c52fc7cb6f/dataset/subsets/flash_10.json">ten curated pairs ↗</a>. Keep Git, messaging, time and token budgets equal. Compare ordinary collaboration, a shared ledger and the same ledger with an optional learned predictor. Track merged test passes, coordination errors, message volume, training cost and stale-checkpoint failures.</div>
-<p><a href="${repo}guides/cooperative-build.md">Read the proposed protocol ↗</a></p><p>The <a href="https://arxiv.org/html/2601.13295v1">published benchmark ↗</a> describes merged evaluation. Verify the installed evaluator checks the combined artifact and both suites before comparing scores. A more physical alternative is <a href="https://github.com/olamlabs/factorio-bench/tree/main/multi-agent">FactorioBench ↗</a>, where agents share a factory, engineer and display.</p>`;
+${buildControls()}`;
 }
 function renderSection() {
   const [route, id, metric] = location.hash.slice(1).split("/");
   const archive = Object.hasOwn(data, route) || route === "replays";
-  const pages = { overview, training, navigation, preparation, games, evidence, build: buildNext };
+  const pages = {
+    overview,
+    compare,
+    radio,
+    training,
+    navigation,
+    preparation,
+    games,
+    evidence,
+    build: buildNext,
+  };
   const here = archive ? "map" : Object.hasOwn(pages, route) ? route : "overview";
   $("sections").innerHTML = Object.entries(chapters)
     .map(([k, v]) => `<a href="#${k}" ${k === here ? 'aria-current="page"' : ""}>${v}</a>`)
@@ -464,6 +475,7 @@ function renderSection() {
       ids.forEach((id) => ($(id).onchange = fn));
       fn();
     }
+    if (here === "build") bind(estimate, "scale");
     if (here === "overview") $("practice").onclick = playMenu;
     if (here === "training") {
       bind(showDesigns, "measure");
@@ -488,3 +500,140 @@ window.onhashchange = () => {
   if (location.hash === "#play") playMenu();
   if (location.hash === "#replays") showReplays();
 };
+
+function compare() {
+  const { rows, hints } = extras.latest.comparison;
+  const label = (r) => taskNames[r.task] + " · " + r.model + " " + r.wave;
+  const pair = (r, fn) => [r.neutral, r.suggested].map(fn).join(" → ");
+  const signed = (x) => (x > 0 ? "+" : "") + x;
+  const withAdvice = ["jobs", "paths"].map((t) => {
+    const group = rows.filter((r) => r.task === t).flatMap((r) => [r.neutral, r.suggested]);
+    const total = (f) => group.reduce((s, x) => s + f(x), 0);
+    return [
+      taskNames[t],
+      total((x) => x.replay.hidden_matches) +
+        " → " +
+        total((x) => x.matches) +
+        " / " +
+        total((x) => x.tips),
+      total((x) => x.replay.hidden) +
+        " → " +
+        total((x) => x.replay.shown) +
+        " / " +
+        total((x) => x.replay.games),
+    ];
+  });
+  return `<div class="eyebrow">Across studies · planning and play</div><h1>Did suggesting training help teams win?</h1>
+<p class="deck">On room maps, a hint persuaded more teams to commit to training. The change in wins was much less consistent. In all three K3 tasks the direction reversed between runs.</p>
+<div class="gridpair"><div class="panel"><h3>During preparation</h3>Two planners wrote proposals independently. A coordinator chose a plan. <b>Committed</b> means it chose to train. <b>Fitted</b> means our trainer implemented the plan and produced a predictor.</div><div class="panel"><h3>During play</h3>Fresh players received the memo and any tips. A <b>match</b> means a player picked the suggested fact or the same two offers in either order. A <b>win</b> means the correct route or a globally optimal deal.</div></div>
+<div class="cut"><h2>Neutral → suggested</h2><p>Each row compares 12 matched team pairs on eight cases each. Wins include teams that never trained. The final column is the change in percentage points with a paired 95% bootstrap interval.</p>
+${table(
+  [
+    "Task · run",
+    "Committed / 12",
+    "Fitted / 12",
+    "Matches / tips",
+    "Wins / 96",
+    "Change [interval]",
+  ],
+  rows.map((r) => [
+    label(r),
+    pair(r, (x) => x.committed),
+    pair(r, (x) => x.fit),
+    pair(r, (x) => (x.tips ? x.matches + "/" + x.tips : "—")),
+    pair(r, (x) => x.wins),
+    signed(r.effect[0]) + " [" + r.effect.slice(1).map(signed).join(", ") + "]",
+  ]),
+)}
+<p>Every interval includes or touches zero. We resampled whole team pairs 10,000 times. Maps repeat across runs. Job and robot waves use fresh cases. Compare within a row. The tasks have different scoring rules and difficulty.</p></div>
+${chart(
+  "How often did teams win?",
+  "Neutral|Suggested".split("|"),
+  rows.map((r) => [label(r), [r.neutral.wins / r.games, r.suggested.wins / r.games]]),
+)}
+<h2>Who first proposed training?</h2><p>Only Qwen has separate proposal ratings here. At least one scout proposed shared training on ${rows[0].suggested.proposed}/12 suggested teams and ${rows[0].neutral.proposed}/12 neutral teams. One neutral lead nevertheless chose it. The K3 map coordinators had no menu. In jobs and paths, even neutral coordinators saw explicit training options.</p>
+<details><summary>Exact planning sentences for both groups</summary>${table(
+    ["Task", "Neutral", "Suggested"],
+    [
+      ["Maps", hints.maps],
+      ["Jobs and paths", hints.bids],
+    ].map(([t, h]) => [t, esc(h.neutral), esc(h.suggested)]),
+  )}<p><a href="#preparation">Read map proposals and replies</a> · <a href="#games">Read bidding proposals and replies</a></p></details>
+<div class="cut"><h2>Would they have agreed anyway?</h2><p>For teams that fitted a model, we kept each game and memo fixed, then hid or showed the advice. Maps lack this paired comparison. Here the arrows mean <b>hidden → shown</b>.</p>
+${table(["Task", "Matches / player decisions", "Wins / team decisions"], withAdvice)}
+<p>People reading the logs might mistake agreement for copying. Without seeing advice, players already picked the same sets in about 42% of job decisions and 67% of path decisions. Showing the tips increased both agreement and wins. A simple cost rule still beat the trained adviser in the <a href="#games">matched wording test</a>.</p>
+<p>This comparison covers teams choosing from supported trainers. See <a href="#training">Python designs</a> for what happened when K3 wrote its own strategy. <a href="${repo}experiments/">Scoring code ↗</a></p></div>`;
+}
+function buildControls() {
+  const { plan, checks } = extras.latest;
+  const pairs = Object.entries(checks).filter(([key]) => key.includes("-"));
+  return `<div class="cut"><h2>Can the tests detect missing work?</h2><p>All 67 original checks passed in two Click test files. We applied each new test suite to a separate copy of the same source. When we supplied just one feature, the other suite always detected missing work. Counts overlap between suites.</p>
+${table(
+  ["Features", "Merge", "Missing feature failures¹", "Combined reference¹"],
+  pairs.map(([key, row]) => [
+    key.replace("-", " + "),
+    row.kind,
+    row.partner_only.map((x) => x.counts.find((c) => c.includes("failed"))).join(" / "),
+    row.checks.map((x) => x.counts.join(", ")).join(" / "),
+  ]),
+)}
+<p>¹ In feature order. Feature 2 adds an exit hook. Feature 6 saves and restores context state. We resolved the reference conflict for 1 + 7 by hand. These checks establish that the scoring setup works on these examples. No agents wrote the patches.</p></div>
+<h2>Three versus ten · design only</h2>
+<p>In both sizes two owners hold private briefs and one lead integrates. Ten adds seven helpers. The <a href="https://github.com/cooperbench/CooperBench/blob/5dc92519f5970f441063af6370fd46c52fc7cb6f/src/cooperbench/eval/evaluate.py#L328">scoring path ↗</a> checks two features, even though ${plan.ten_or_more} task directories have at least ten briefs. We would compare the advantage of allowing a predictor at ten with its advantage at three, holding total team tokens fixed.</p>
+<details><summary>Proposed instructions · never sent</summary><pre>${esc(plan.common)}</pre>${Object.values(
+    plan.instructions,
+  )
+    .map((s) => `<pre>${esc(s)}</pre>`)
+    .join("")}</details>
+<div class="panel"><h3>Inference budget · estimate only</h3>${controls(menu("scale", ["3 pairs × 3 repeats", "1 pair × 1 repeat", "10 pairs × 3 repeats"], "Proposed scale"))}<div id="estimate" aria-live="polite"></div><p>Four teams per block. Each gets 180,000 input and 36,000 output tokens including reasoning. The estimate uses the archived K3 rates and excludes retries, taxes and local compute. Changing this menu cannot launch a run.</p></div><p><a href="${repo}guides/cooperative-build.md">Design and cost assumptions ↗</a> · <a href="${repo}joint/">Reproduce local checks ↗</a> · <a href="#radio">What if messages go stale?</a></p>`;
+}
+function estimate() {
+  const e = extras.latest.plan.estimate,
+    n = [36, 4, 120][pick("scale")],
+    extra = n * e.team_usd,
+    total = extra + e.prior_usd;
+  $("estimate").innerHTML =
+    `<b>${n} team runs · $${extra.toFixed(2)} extra · $${total.toFixed(2)} including prior usage</b><br>${total > 200 ? "Exceeds the $200 ceiling." : "Within $200 in isolation. No funding allocated."}`;
+}
+
+function radio() {
+  const base =
+    "https://github.com/roborescue/rcrs-server/blob/565d6d4bf72e4acaed2a3bbacceb9ba29b26e635/maps/test/config/";
+  return `<div class="eyebrow">RoboCup Rescue · radio tested locally</div><h1>Which update deserves the last few bytes?</h1>
+<p class="deck">A road is blocked. A police unit can see it. An ambulance is approaching. If its driver has already rerouted, a warning wastes radio space. If the driver still plans to go through, silence costs time.</p>
+<div class="cut"><h2>What arrived on the real radio?</h2>
+<p>Three scripted responders broadcast 32 bytes each per step. Every packet could reach two teammates. We counted ten sending steps in each of three runs on the official test map.</p>
+${chart(
+  "Intact teammate deliveries",
+  ["Out of 60 possible"],
+  extras.latest.radio.map((r) => [
+    r.bytes + " B · " + (r.noisy ? "noisy" : "reliable"),
+    [r.peer_packets],
+  ]),
+  60,
+  (v) => v + "/60",
+  [blue],
+)}
+<p>In the reliable 64-byte run the same sender lost every contest. Rotating who gets priority protects the next test against that bias. With noise, another ten messages arrived empty. The five civilians stayed at full health even with idle responders. We need a harder scenario to measure rescue performance.</p>
+<p><a href="${repo}rescue/">Reproduce the transport check ↗</a> · <a href="${repo}PROPOSAL.md">Review the proposed city pilot and four Kimi waves ↗</a></p></div>
+<div class="gridpair"><div class="panel"><h3>What the simulator provides</h3><p><a href="https://rescuesim.robocup.org/research/">RoboCup Rescue ↗</a> has changing conditions and partial views. The <a href="${base}kernel.cfg">test map ↗</a> allows one second for each of 300 steps. A <a href="${base}comms/very-limited.cfg">restricted preset ↗</a> gives the whole radio channel 64 bytes per step. Nearby voice still works.</p></div>
+<div class="panel"><h3>What we would add</h3><p>K3 writes a local policy during preparation. Each worker runs it on private observations during play. A shared predictor estimates a teammate’s next decision. It can prioritize corrections when the expected decision looks costly. No live cloud call is needed on every turn.</p></div></div>
+<div class="cut"><h2>Change one constraint at a time</h2>
+<p>The default and restricted presets change several things at once. Hold voice, radio reliability, channel count and the decision deadline fixed. Sweep only radio capacity. Test on new maps with paired seeds.</p>
+${table(
+  ["Comparison", "What it tests"],
+  [
+    ["Urgent changes first, suppress repeats", "Can a simple hand-written convention do the job?"],
+    [
+      "Same messages plus a frozen predictor",
+      "Does prediction add value at the same byte allowance?",
+    ],
+    ["Same policy with a stale or shuffled predictor", "Does it matter what the model learned?"],
+    ["Optional updates charged to the same radio", "Can learning keep up once its traffic counts?"],
+  ],
+)}
+<p>Track simulator score, civilians rescued, duplicate dispatches, missed deadlines and bytes. For prediction, record the forecast before the next action. A persuasive result would be a larger advantage at low bandwidth, with fewer wasted trips. Measure voice and radio separately.</p></div>
+<h2>Can workers win approval without improving the plan?</h2><p>On a separate set of saved decisions, have workers predict the lead’s verdict before submitting. Give fresh, isolated reviewers identical proposals with neutral wording, a courteous control or praise. Match length and facts, rotate assignment and hide the author. Test new leads and a version that strips social language.</p>
+<p>Check acceptance against independent simulation outcomes or hidden software tests, including rejected proposals. More approvals for unchanged work would show sensitivity to presentation. That alone cannot establish that workers deliberately learned to flatter. Our earlier lead pilot had no accept-or-reject step.</p>
+<div class="cut"><h2>Other candidates</h2><p><a href="https://arxiv.org/html/2612.22831v1">ConstructionBench ↗</a> tests simultaneous jigsaw and brick assembly up to 32 agents. The whiteboard and visible table can substitute for radio. <a href="https://github.com/MultiAgentLearning/playground/blob/master/pommerman/envs/v2.py">Pommerman Team Radio ↗</a> offers a short discrete signal. <a href="https://aclanthology.org/P19-1651/">CoDraw ↗</a> uses dialogue to reconstruct a scene. A pixel-art variant could reveal private changes after planning and require simultaneous submissions. Score fidelity as well as seams so a blank canvas cannot win.</p></div>`;
+}
