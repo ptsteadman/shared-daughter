@@ -8,3 +8,5 @@ snapshot/worker.cjs
 .DS_Store
 node_modules/
 lab/bedrock-replay.jsonl
+__pycache__/
+.ruff_cache/
