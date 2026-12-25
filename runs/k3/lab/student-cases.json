@@ -1,0 +1,3618 @@
+[
+  {
+    "t": 0,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Traffic Holds Outside",
+        "Traffic Holds Outside",
+        "Signal Lost Off Point",
+        "Cable Parted Midchannel",
+        "Fairway Gone Silent",
+        "Anchored Awaiting Turn",
+        "Anchored Awaiting Turn",
+        "Cable Parted Midchannel",
+        "Signal Lost Off Point",
+        "Cable Parted Midchannel",
+        "Anchored Awaiting Turn",
+        "Tanks At Brim"
+      ],
+      [
+        "patient saplings gather",
+        "patient saplings gather",
+        "patient saplings gather",
+        "path fallen silent",
+        "path fallen silent",
+        "branches burdened heavy",
+        "queued ferns anticipate",
+        "path fallen silent",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "path fallen silent",
+        "heat devours pines"
+      ],
+      [
+        "verses crowd doorway",
+        "mic loses room",
+        "valves burn mid solo",
+        "cues stack before downbeat",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "amp cable gone silent",
+        "amps glow too hot",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "amp cable gone silent"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          4.978944192099913,
+          1.035136968937579,
+          5.934103773139015,
+          0.05181506582349135
+        ],
+        "error": [
+          3.477568784810697,
+          -0.7510510565091328,
+          -1.5283933742595117,
+          -1.1981243540420543
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.9907503754509475,
+          1.0300773220565052,
+          5.931281739797969,
+          1.0478905626945796
+        ],
+        "error": [
+          2.485230956581556,
+          -0.7743498877943029,
+          -1.515132841827751,
+          -0.19574822695950034
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.015278417881471,
+          0.08001377532596143,
+          7.9000624492381535,
+          2.004645357554414
+        ],
+        "error": [
+          0.5171333594027161,
+          -1.7383073846982366,
+          0.44997294221356654,
+          0.771201083081952
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 3,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 1,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Hold Nears Full",
+        "Hold Nears Full",
+        "Hold Nears Full",
+        "Bearings Smoking Badly",
+        "Bearings Smoking Badly",
+        "Cargo To Coamings",
+        "Signal Lost Off Point",
+        "Cargo To Coamings",
+        "Hold Nears Full",
+        "Fairway Gone Silent"
+      ],
+      [
+        "branches burdened heavy",
+        "branches burdened heavy",
+        "embers kiss bark",
+        "branches burdened heavy",
+        "queued ferns anticipate",
+        "wind ceases whispering",
+        "branches burdened heavy",
+        "streams overflow hollows",
+        "branches burdened heavy",
+        "moss swells brimful",
+        "branches burdened heavy",
+        "moss swells brimful"
+      ],
+      [
+        "harmonies squeeze rafters",
+        "mic loses room",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "chorus swells past brim",
+        "stage packed with echoes",
+        "cues stack before downbeat",
+        "cues stack before downbeat",
+        "stage packed with echoes"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.048480166415974704,
+          7.910901414774716,
+          2.017716678015409,
+          2.022901740793902
+        ],
+        "error": [
+          -1.7558159663516348,
+          0.5975674958347792,
+          0.6720925291501141,
+          0.48615594136674134
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 1
+      },
+      {
+        "raw": [
+          1.0411027013601268,
+          8.913644818108214,
+          1.0245269297453208,
+          1.0207255507863386
+        ],
+        "error": [
+          -0.7660948244993742,
+          1.599735667075425,
+          -0.32119897855074164,
+          -0.5124418640253072
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.0304020112888517,
+          6.92129904571235,
+          1.0414938621039873,
+          2.006805080894812
+        ],
+        "error": [
+          0.22975550779284637,
+          -0.38532083283292273,
+          -0.323961869106004,
+          0.4795271941460817
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 0,
+      "oneStream": 2,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 2,
+    "c": 1,
+    "target": 2,
+    "messages": [
+      [
+        "Hold Nears Full",
+        "Stokers Past Safe",
+        "Cable Parted Midchannel",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Hold Nears Full",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Tanks At Brim",
+        "Anchored Awaiting Turn",
+        "Tanks At Brim",
+        "Traffic Holds Outside"
+      ],
+      [
+        "streams overflow hollows",
+        "branches burdened heavy",
+        "bridge of roots severed",
+        "path fallen silent",
+        "moss swells brimful",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "branches burdened heavy",
+        "branches burdened heavy",
+        "wind ceases whispering",
+        "path fallen silent",
+        "streams overflow hollows"
+      ],
+      [
+        "stage packed with echoes",
+        "valves burn mid solo",
+        "chorus swells past brim",
+        "chorus swells past brim",
+        "cues stack before downbeat",
+        "valves burn mid solo",
+        "chorus swells past brim",
+        "stage packed with echoes",
+        "chorus swells past brim",
+        "cues stack before downbeat",
+        "stage packed with echoes",
+        "stage packed with echoes"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0243236370745645,
+          7.9438050852168764,
+          1.0073598008112834,
+          1.0245114768972772
+        ],
+        "error": [
+          0.22002750430695506,
+          0.6304711662769398,
+          -0.33826434805401173,
+          -0.5122343225298833
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.047715934483320455,
+          5.95619780162711,
+          5.945054064733612,
+          0.05103219915595866
+        ],
+        "error": [
+          -1.7594815913761805,
+          -1.3577113494056787,
+          4.59932815643755,
+          -1.4821352156556873
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.0257356542662883,
+          7.925777802053849,
+          0.04960150495758098,
+          1.9988850387222823
+        ],
+        "error": [
+          0.22508915077028302,
+          0.6191579235085767,
+          -1.3158542262524104,
+          0.47160715197355185
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 3,
+    "c": 1,
+    "target": 3,
+    "messages": [
+      [
+        "Bearings Smoking Badly",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Tanks At Brim",
+        "Stokers Past Safe",
+        "Cargo To Coamings",
+        "Stokers Past Safe",
+        "Boiler Crown Runs Hot",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Hold Nears Full",
+        "Boats Queue Astern"
+      ],
+      [
+        "moss swells brimful",
+        "moss swells brimful",
+        "bridge of roots severed",
+        "moss swells brimful",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "moss swells brimful",
+        "streams overflow hollows",
+        "heat devours pines",
+        "embers kiss bark",
+        "streams overflow hollows",
+        "heat devours pines"
+      ],
+      [
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "stage packed with echoes",
+        "chorus swells past brim",
+        "chorus swells past brim",
+        "chorus swells past brim",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "harmonies squeeze rafters",
+        "harmonies squeeze rafters",
+        "verses crowd doorway",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0474813994259933,
+          6.934120426618285,
+          0.026298659614288972,
+          3.992099514341434
+        ],
+        "error": [
+          -0.7568147333416162,
+          -0.3792134923216519,
+          -1.3193254892510062,
+          2.4553537149142732
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          0.05309642155104842,
+          5.959906503047404,
+          1.0171300499793636,
+          4.969867025422186
+        ],
+        "error": [
+          -1.7541011043084527,
+          -1.3540026479853848,
+          -0.3285958583166988,
+          3.43669961061054
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0399187231656768,
+          5.96366118010736,
+          0.041556759978685257,
+          4.954863336748278
+        ],
+        "error": [
+          -0.7607277803303285,
+          -1.3429586984379123,
+          -1.323898971231306,
+          3.4275854499995475
+        ],
+        "direct": 1,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 1,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 4,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Traffic Holds Outside",
+        "Hold Nears Full",
+        "Boiler Crown Runs Hot",
+        "Boiler Crown Runs Hot",
+        "Fairway Gone Silent",
+        "Anchored Awaiting Turn",
+        "Anchored Awaiting Turn",
+        "Fairway Gone Silent",
+        "Anchored Awaiting Turn",
+        "Cable Parted Midchannel",
+        "Fairway Gone Silent",
+        "Fairway Gone Silent"
+      ],
+      [
+        "embers kiss bark",
+        "branches burdened heavy",
+        "bridge of roots severed",
+        "branches burdened heavy",
+        "embers kiss bark",
+        "queued ferns anticipate",
+        "queued ferns anticipate",
+        "wind ceases whispering",
+        "patient saplings gather",
+        "patient saplings gather",
+        "wind ceases whispering",
+        "queued ferns anticipate"
+      ],
+      [
+        "signal misses rehearsal",
+        "mic loses room",
+        "amp cable gone silent",
+        "mic loses room",
+        "amp cable gone silent",
+        "verses crowd doorway",
+        "cues stack before downbeat",
+        "backbeat waits offstage",
+        "mic loses room",
+        "cues stack before downbeat",
+        "verses crowd doorway",
+        "amp cable gone silent"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          3.9859467056394444,
+          1.0272839995013874,
+          4.974200875954848,
+          2.0125684189043187
+        ],
+        "error": [
+          2.484571298350229,
+          -0.7589040259453244,
+          -2.488296271443679,
+          0.7626289990387731
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.990668455073129,
+          2.0045878050091903,
+          2.9962699782934528,
+          2.008473761624229
+        ],
+        "error": [
+          3.4851490362037367,
+          0.20016059515838225,
+          -4.450144603332268,
+          0.764834971970149
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.974550337295907,
+          0.05315655075631691,
+          6.93179208790719,
+          0.04050102404058728
+        ],
+        "error": [
+          3.4764052788171513,
+          -1.7651646092678812,
+          -0.5182974191173972,
+          -1.1929432504318749
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 2,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 5,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Cable Parted Midchannel",
+        "Anchored Awaiting Turn",
+        "Bearings Smoking Badly",
+        "Bearings Smoking Badly",
+        "Signal Lost Off Point",
+        "Stokers Past Safe",
+        "Cable Parted Midchannel",
+        "Fairway Gone Silent",
+        "Hold Nears Full",
+        "Tanks At Brim"
+      ],
+      [
+        "waiting leaves align",
+        "branches burdened heavy",
+        "streams overflow hollows",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "path fallen silent",
+        "path fallen silent",
+        "waiting leaves align",
+        "heat devours pines",
+        "moss swells brimful",
+        "patient saplings gather",
+        "branches burdened heavy"
+      ],
+      [
+        "cues stack before downbeat",
+        "backbeat waits offstage",
+        "amp cable gone silent",
+        "cues stack before downbeat",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "harmonies squeeze rafters",
+        "stage packed with echoes",
+        "signal misses rehearsal",
+        "amp cable gone silent",
+        "amp cable gone silent",
+        "chorus swells past brim"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0385174407496376,
+          3.9842526953199395,
+          3.9744246826490905,
+          3.002805181281332
+        ],
+        "error": [
+          -0.4628579665395782,
+          2.1980646698732276,
+          -3.4880724647494366,
+          1.7528657614157865
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.008384028853728,
+          3.9878217029124956,
+          3.967377547674918,
+          1.0364167205588601
+        ],
+        "error": [
+          1.502864609984336,
+          2.1833944930616873,
+          -3.479037033950802,
+          -0.20722206909521979
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.0078954606709365,
+          3.0099500656231233,
+          5.958233674796752,
+          0.023920798909189488
+        ],
+        "error": [
+          1.5097504021921815,
+          1.191628905598925,
+          -1.4918558322278352,
+          -1.2095234755632727
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 6,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Boiler Crown Runs Hot",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe",
+        "Signal Lost Off Point",
+        "Boiler Crown Runs Hot",
+        "Fairway Gone Silent",
+        "Cargo To Coamings",
+        "Cable Parted Midchannel",
+        "Stokers Past Safe",
+        "Boiler Crown Runs Hot",
+        "Cable Parted Midchannel",
+        "Fairway Gone Silent"
+      ],
+      [
+        "heat devours pines",
+        "path fallen silent",
+        "path fallen silent",
+        "wind ceases whispering",
+        "path fallen silent",
+        "heat devours pines",
+        "moss swells brimful",
+        "sun scorches canopy",
+        "bridge of roots severed",
+        "heat devours pines",
+        "bridge of roots severed",
+        "embers kiss bark"
+      ],
+      [
+        "signal misses rehearsal",
+        "amps glow too hot",
+        "signal misses rehearsal",
+        "harmonies squeeze rafters",
+        "mic loses room",
+        "signal misses rehearsal",
+        "mic loses room",
+        "tempo redlines dangerously",
+        "amp cable gone silent",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "harmonies squeeze rafters"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.033932656652834556,
+          1.0184176991891416,
+          4.96422374905422,
+          5.983425895103804
+        ],
+        "error": [
+          -1.4142369440850886,
+          -0.4346640901862484,
+          3.21787551702275,
+          -1.3689744827514154
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          0.04244349625599751,
+          1.04225759175341,
+          5.9375036638481,
+          4.977795248142493
+        ],
+        "error": [
+          -1.399667810347061,
+          -0.42792726375994605,
+          4.1885412291687,
+          -2.3609461550616953
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          0.04294680101154841,
+          2.054895854971277,
+          7.888246872489584,
+          2.01391047152759
+        ],
+        "error": [
+          -1.4002372877375941,
+          0.5773381613533435,
+          6.144270678978611,
+          -5.321371552594359
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 7,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Fairway Gone Silent",
+        "Boiler Crown Runs Hot",
+        "Bearings Smoking Badly",
+        "Stokers Past Safe",
+        "Bearings Smoking Badly",
+        "Cable Parted Midchannel",
+        "Boats Queue Astern",
+        "Cargo To Coamings",
+        "Fairway Gone Silent",
+        "Stokers Past Safe",
+        "Bearings Smoking Badly",
+        "Cargo To Coamings"
+      ],
+      [
+        "waiting leaves align",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "streams overflow hollows",
+        "patient saplings gather",
+        "embers kiss bark",
+        "heat devours pines",
+        "embers kiss bark",
+        "wind ceases whispering",
+        "heat devours pines",
+        "embers kiss bark",
+        "sun scorches canopy"
+      ],
+      [
+        "cues stack before downbeat",
+        "amps glow too hot",
+        "amps glow too hot",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "verses crowd doorway",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "signal misses rehearsal",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.044520131487406,
+          1.991353934529558,
+          2.996878964552995,
+          5.967246969430041
+        ],
+        "error": [
+          -0.40364946925051726,
+          0.5382721451541679,
+          1.2505307325215254,
+          -1.385153408425178
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.029580180005745,
+          1.0257576183640178,
+          1.0321959259364673,
+          7.91246627569377
+        ],
+        "error": [
+          0.5874688734026867,
+          -0.4444272371493383,
+          -0.7167665087429322,
+          0.5737248724895823
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.027866924915583,
+          0.06425264208397696,
+          1.0107400254853307,
+          8.89714040751511
+        ],
+        "error": [
+          0.5846828361664407,
+          -1.4133050515339565,
+          -0.733236168025643,
+          1.5618583833931616
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 0,
+      "hardLookup": 3,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 8,
+    "c": 3,
+    "target": 0,
+    "messages": [
+      [
+        "Anchored Awaiting Turn",
+        "Cable Parted Midchannel",
+        "Stokers Past Safe",
+        "Boats Queue Astern",
+        "Stokers Past Safe",
+        "Anchored Awaiting Turn",
+        "Signal Lost Off Point",
+        "Fairway Gone Silent",
+        "Traffic Holds Outside",
+        "Hold Nears Full",
+        "Cargo To Coamings",
+        "Stokers Past Safe"
+      ],
+      [
+        "branches burdened heavy",
+        "waiting leaves align",
+        "branches burdened heavy",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "heat devours pines",
+        "queued ferns anticipate",
+        "moss swells brimful",
+        "queued ferns anticipate",
+        "embers kiss bark",
+        "embers kiss bark",
+        "heat devours pines"
+      ],
+      [
+        "stage packed with echoes",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "backbeat waits offstage",
+        "valves burn mid solo",
+        "chorus swells past brim",
+        "amp cable gone silent",
+        "valves burn mid solo",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "amps glow too hot",
+        "cues stack before downbeat"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          4.0024475234241,
+          2.0077975418356684,
+          2.986241343206804,
+          3.0035135915334266
+        ],
+        "error": [
+          2.5542779226861763,
+          0.5547157524602784,
+          1.2398931111753344,
+          -4.348886786321793
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.0144281380070903,
+          3.001005881024993,
+          0.04181173711363328,
+          5.942754243854283
+        ],
+        "error": [
+          1.572316831404032,
+          1.530821025511637,
+          -1.7071506975657662,
+          -1.3959871593499047
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.0134331858982124,
+          2.013185810288057,
+          1.0288341656787312,
+          6.944546838135
+        ],
+        "error": [
+          0.5702490971490699,
+          0.5356281166701236,
+          -0.7151420278322425,
+          -0.3907351859869479
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 9,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Cable Parted Midchannel",
+        "Boiler Crown Runs Hot",
+        "Fairway Gone Silent",
+        "Signal Lost Off Point",
+        "Bearings Smoking Badly",
+        "Signal Lost Off Point",
+        "Traffic Holds Outside",
+        "Fairway Gone Silent",
+        "Cable Parted Midchannel",
+        "Signal Lost Off Point",
+        "Boiler Crown Runs Hot",
+        "Hold Nears Full"
+      ],
+      [
+        "moss swells brimful",
+        "bridge of roots severed",
+        "wind ceases whispering",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "waiting leaves align",
+        "moss swells brimful",
+        "path fallen silent",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "path fallen silent",
+        "branches burdened heavy"
+      ],
+      [
+        "chorus swells past brim",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "harmonies squeeze rafters",
+        "verses crowd doorway",
+        "harmonies squeeze rafters",
+        "mic loses room",
+        "signal misses rehearsal",
+        "chorus swells past brim",
+        "backbeat waits offstage",
+        "chorus swells past brim",
+        "mic loses room"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0229241228807906,
+          1.0184003707676434,
+          6.9443356775131955,
+          3.0143398288383705
+        ],
+        "error": [
+          -0.4784512844084252,
+          -0.7677876546790683,
+          -0.5181614698853316,
+          1.764400408972825
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0280941209463574,
+          3.01881479360467,
+          3.9749090906992435,
+          3.9781819947497294
+        ],
+        "error": [
+          -0.47742529792303445,
+          1.2143875837538618,
+          -3.4715054909264764,
+          2.7345432050956493
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.0142576241362757,
+          6.95394056129896,
+          2.982146181758792,
+          0.04965563280597473
+        ],
+        "error": [
+          0.5161125656575207,
+          5.135619401274762,
+          -4.467943325265795,
+          -1.1837886416664873
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 10,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Boiler Crown Runs Hot",
+        "Hold Nears Full",
+        "Cable Parted Midchannel",
+        "Bearings Smoking Badly",
+        "Stokers Past Safe",
+        "Cable Parted Midchannel",
+        "Cable Parted Midchannel",
+        "Cable Parted Midchannel",
+        "Hold Nears Full",
+        "Fairway Gone Silent",
+        "Boiler Crown Runs Hot",
+        "Bearings Smoking Badly"
+      ],
+      [
+        "path fallen silent",
+        "branches burdened heavy",
+        "embers kiss bark",
+        "heat devours pines",
+        "wind ceases whispering",
+        "heat devours pines",
+        "queued ferns anticipate",
+        "sun scorches canopy",
+        "sun scorches canopy",
+        "path fallen silent",
+        "heat devours pines",
+        "streams overflow hollows"
+      ],
+      [
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "amp cable gone silent",
+        "signal misses rehearsal",
+        "tempo redlines dangerously",
+        "mic loses room",
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "signal misses rehearsal",
+        "amps glow too hot",
+        "tempo redlines dangerously",
+        "amps glow too hot"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.037824847888987684,
+          2.0076366260254455,
+          4.952057461397745,
+          5.002481064687822
+        ],
+        "error": [
+          -1.4103447528489355,
+          0.5545548366500554,
+          3.205709229366275,
+          -2.3499193131673977
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0361059420844534,
+          2.0237442598070863,
+          2.9829245258927126,
+          5.957225272215748
+        ],
+        "error": [
+          -0.406005364518605,
+          0.5535594042937302,
+          1.2339620912133131,
+          -1.38151613098844
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          0.05375950849262526,
+          0.07805418090716951,
+          3.9650791715876395,
+          7.903107139012566
+        ],
+        "error": [
+          -1.3894245802565173,
+          -1.399503512710764,
+          2.221102978076666,
+          0.5678251148906179
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 11,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Bearings Smoking Badly",
+        "Cargo To Coamings",
+        "Anchored Awaiting Turn",
+        "Bearings Smoking Badly",
+        "Anchored Awaiting Turn",
+        "Boiler Crown Runs Hot",
+        "Boiler Crown Runs Hot",
+        "Cargo To Coamings",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe",
+        "Bearings Smoking Badly",
+        "Boiler Crown Runs Hot"
+      ],
+      [
+        "patient saplings gather",
+        "heat devours pines",
+        "heat devours pines",
+        "sun scorches canopy",
+        "heat devours pines",
+        "sun scorches canopy",
+        "path fallen silent",
+        "streams overflow hollows",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "embers kiss bark"
+      ],
+      [
+        "cues stack before downbeat",
+        "verses crowd doorway",
+        "tempo redlines dangerously",
+        "chorus swells past brim",
+        "tempo redlines dangerously",
+        "harmonies squeeze rafters",
+        "cues stack before downbeat",
+        "amps glow too hot",
+        "amps glow too hot",
+        "amps glow too hot",
+        "valves burn mid solo",
+        "amp cable gone silent"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.026343621924817,
+          1.9983597621313272,
+          0.03081373940062325,
+          7.944482876543232
+        ],
+        "error": [
+          0.578174021186894,
+          0.5452779727559371,
+          -1.7155344926308465,
+          0.5920824986880122
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0331482330419337,
+          1.0378467401068194,
+          1.018902127351058,
+          8.910102899500188
+        ],
+        "error": [
+          -0.4089630735611247,
+          -0.43233811540653666,
+          -0.7300603073283416,
+          1.5713614962960003
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          3.010714011834469,
+          2.0224234162129324,
+          1.023045798138476,
+          5.943816773814122
+        ],
+        "error": [
+          1.5675299230853266,
+          0.5448657225949989,
+          -0.7209303953724977,
+          -1.3914652503078262
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 12,
+    "c": 0,
+    "target": 0,
+    "messages": [
+      [
+        "Traffic Holds Outside",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Anchored Awaiting Turn",
+        "Anchored Awaiting Turn",
+        "Boats Queue Astern",
+        "Cable Parted Midchannel",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Anchored Awaiting Turn",
+        "Traffic Holds Outside",
+        "Cargo To Coamings"
+      ],
+      [
+        "wind ceases whispering",
+        "queued ferns anticipate",
+        "moss swells brimful",
+        "patient saplings gather",
+        "streams overflow hollows",
+        "heat devours pines",
+        "queued ferns anticipate",
+        "moss swells brimful",
+        "wind ceases whispering",
+        "waiting leaves align",
+        "waiting leaves align",
+        "patient saplings gather"
+      ],
+      [
+        "backbeat waits offstage",
+        "mic loses room",
+        "backbeat waits offstage",
+        "cues stack before downbeat",
+        "amps glow too hot",
+        "verses crowd doorway",
+        "backbeat waits offstage",
+        "backbeat waits offstage",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "verses crowd doorway",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          9.94307205859636,
+          1.0184269652784055,
+          0.9996824348087868,
+          0.038818541316445646
+        ],
+        "error": [
+          2.742573263568832,
+          -0.46958930283373235,
+          -0.5031119355599111,
+          -1.769872025175188
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          5.979074993161123,
+          2.999824651681767,
+          1.9896241745860737,
+          1.031476180571037
+        ],
+        "error": [
+          -1.2128273018355857,
+          1.509140901400537,
+          0.4870113646893399,
+          -0.7833249642542905
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          6.966218100118008,
+          0.04818802764148789,
+          1.0104448965450545,
+          3.9751489756954483
+        ],
+        "error": [
+          -0.226924862206487,
+          -1.438099452202955,
+          -0.5042914762549522,
+          2.169315790664394
+        ],
+        "direct": 0,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 13,
+    "c": 0,
+    "target": 1,
+    "messages": [
+      [
+        "Stokers Past Safe",
+        "Boats Queue Astern",
+        "Anchored Awaiting Turn",
+        "Boats Queue Astern",
+        "Anchored Awaiting Turn",
+        "Cargo To Coamings",
+        "Bearings Smoking Badly",
+        "Anchored Awaiting Turn",
+        "Tanks At Brim",
+        "Anchored Awaiting Turn",
+        "Hold Nears Full",
+        "Tanks At Brim"
+      ],
+      [
+        "waiting leaves align",
+        "queued ferns anticipate",
+        "waiting leaves align",
+        "queued ferns anticipate",
+        "queued ferns anticipate",
+        "bridge of roots severed",
+        "queued ferns anticipate",
+        "patient saplings gather",
+        "queued ferns anticipate",
+        "waiting leaves align",
+        "heat devours pines",
+        "waiting leaves align"
+      ],
+      [
+        "cues stack before downbeat",
+        "harmonies squeeze rafters",
+        "valves burn mid solo",
+        "stage packed with echoes",
+        "tempo redlines dangerously",
+        "chorus swells past brim",
+        "backbeat waits offstage",
+        "amp cable gone silent",
+        "backbeat waits offstage",
+        "harmonies squeeze rafters",
+        "backbeat waits offstage",
+        "cues stack before downbeat"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          5.991970594950691,
+          3.984128515108218,
+          0.022876586806861464,
+          2.00102430313423
+        ],
+        "error": [
+          -1.208528200076838,
+          2.49611224699608,
+          -1.4799177835618365,
+          0.19233373664259612
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          9.924488369735851,
+          0.04046232293014909,
+          1.0076430676385297,
+          1.0274062396954726
+        ],
+        "error": [
+          2.7325860747391424,
+          -1.450221427351081,
+          -0.494969742258204,
+          -0.787394905129855
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          4.9915422849862034,
+          3.971614349477894,
+          1.0319062490913993,
+          2.004937116444503
+        ],
+        "error": [
+          -2.2016006773382912,
+          2.485326869633451,
+          -0.48283012370860745,
+          0.19910393141344862
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 14,
+    "c": 2,
+    "target": 2,
+    "messages": [
+      [
+        "Cable Parted Midchannel",
+        "Signal Lost Off Point",
+        "Tanks At Brim",
+        "Signal Lost Off Point",
+        "Cable Parted Midchannel",
+        "Cargo To Coamings",
+        "Boiler Crown Runs Hot",
+        "Boats Queue Astern",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Bearings Smoking Badly"
+      ],
+      [
+        "wind ceases whispering",
+        "branches burdened heavy",
+        "moss swells brimful",
+        "wind ceases whispering",
+        "bridge of roots severed",
+        "path fallen silent",
+        "path fallen silent",
+        "path fallen silent",
+        "bridge of roots severed",
+        "path fallen silent",
+        "path fallen silent",
+        "wind ceases whispering"
+      ],
+      [
+        "signal misses rehearsal",
+        "backbeat waits offstage",
+        "valves burn mid solo",
+        "chorus swells past brim",
+        "cues stack before downbeat",
+        "backbeat waits offstage",
+        "backbeat waits offstage",
+        "mic loses room",
+        "verses crowd doorway",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "amp cable gone silent"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0350846484884328,
+          1.9988318234459614,
+          6.937420472743483,
+          2.028663055322122
+        ],
+        "error": [
+          -0.46629075880078297,
+          0.2126437979992497,
+          -0.5250766746550442,
+          0.7787236354565763
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          0.038739496781760786,
+          2.03591007938099,
+          9.87260925089833,
+          0.05274117293891849
+        ],
+        "error": [
+          -1.4667799220876312,
+          0.23148286953018204,
+          2.4261946692726104,
+          -1.1908976167151615
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          4.980545522261306,
+          1.0552318100803537,
+          4.941577628845967,
+          1.0226450388123727
+        ],
+        "error": [
+          3.482400463782551,
+          -0.7630893499438445,
+          -2.50851187817862,
+          -0.2107992356600894
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 15,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Signal Lost Off Point",
+        "Bearings Smoking Badly",
+        "Stokers Past Safe",
+        "Fairway Gone Silent",
+        "Boiler Crown Runs Hot",
+        "Signal Lost Off Point",
+        "Anchored Awaiting Turn",
+        "Cable Parted Midchannel",
+        "Signal Lost Off Point",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe",
+        "Tanks At Brim"
+      ],
+      [
+        "heat devours pines",
+        "patient saplings gather",
+        "heat devours pines",
+        "heat devours pines",
+        "heat devours pines",
+        "heat devours pines",
+        "embers kiss bark",
+        "heat devours pines",
+        "heat devours pines",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "heat devours pines"
+      ],
+      [
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "amps glow too hot",
+        "amps glow too hot",
+        "verses crowd doorway",
+        "amps glow too hot",
+        "backbeat waits offstage",
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "tempo redlines dangerously",
+        "amps glow too hot"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0346748832164194,
+          1.0213510351376636,
+          4.968052510736541,
+          4.975921570909375
+        ],
+        "error": [
+          -0.4134947175215038,
+          -0.43173075423772644,
+          3.2217042787050714,
+          -2.376478806945844
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.044544403763628,
+          0.03810594081880254,
+          0.0305802795006582,
+          10.886769375916911
+        ],
+        "error": [
+          -0.3975669028394304,
+          -1.4320789146945536,
+          -1.7183821551787413,
+          3.548027972712723
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.0210061481324244,
+          0.06604792611238106,
+          0.025774490388557336,
+          9.88717143536664
+        ],
+        "error": [
+          0.5778220593832819,
+          -1.4115097675055526,
+          -1.7182017031224164,
+          2.551889411244691
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 2,
+      "oneStream": 2,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 16,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Signal Lost Off Point",
+        "Cable Parted Midchannel",
+        "Tanks At Brim",
+        "Stokers Past Safe",
+        "Stokers Past Safe",
+        "Boats Queue Astern",
+        "Fairway Gone Silent",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Bearings Smoking Badly"
+      ],
+      [
+        "path fallen silent",
+        "wind ceases whispering",
+        "branches burdened heavy",
+        "streams overflow hollows",
+        "streams overflow hollows",
+        "waiting leaves align",
+        "path fallen silent",
+        "path fallen silent",
+        "bridge of roots severed",
+        "path fallen silent",
+        "branches burdened heavy",
+        "path fallen silent"
+      ],
+      [
+        "backbeat waits offstage",
+        "amp cable gone silent",
+        "mic loses room",
+        "amp cable gone silent",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "mic loses room",
+        "backbeat waits offstage",
+        "cues stack before downbeat",
+        "stage packed with echoes",
+        "tempo redlines dangerously",
+        "backbeat waits offstage"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0416192599285212,
+          1.0141983786201554,
+          6.946847960588319,
+          2.9973344008630027
+        ],
+        "error": [
+          -0.4597561473606946,
+          -0.7719896468265564,
+          -0.515649186810208,
+          1.7473949809974572
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0325765871177952,
+          3.996366121663168,
+          6.917752969933396,
+          0.05330432128564036
+        ],
+        "error": [
+          -0.4729428317515967,
+          2.1919389118123602,
+          -0.528661611692324,
+          -1.1903344683684396
+        ],
+        "direct": 2,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.998080361362536,
+          1.045404770416228,
+          5.9414925524575,
+          1.0150223157637361
+        ],
+        "error": [
+          2.499935302883781,
+          -0.7729163896079703,
+          -1.5085969545670865,
+          -0.21842195870872594
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 3,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 17,
+    "c": 3,
+    "target": 1,
+    "messages": [
+      [
+        "Tanks At Brim",
+        "Hold Nears Full",
+        "Stokers Past Safe",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Boiler Crown Runs Hot",
+        "Cargo To Coamings",
+        "Traffic Holds Outside",
+        "Boiler Crown Runs Hot",
+        "Signal Lost Off Point",
+        "Stokers Past Safe",
+        "Traffic Holds Outside"
+      ],
+      [
+        "branches burdened heavy",
+        "moss swells brimful",
+        "sun scorches canopy",
+        "patient saplings gather",
+        "moss swells brimful",
+        "sun scorches canopy",
+        "queued ferns anticipate",
+        "patient saplings gather",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "bridge of roots severed",
+        "sun scorches canopy"
+      ],
+      [
+        "verses crowd doorway",
+        "harmonies squeeze rafters",
+        "amp cable gone silent",
+        "tempo redlines dangerously",
+        "tempo redlines dangerously",
+        "stage packed with echoes",
+        "backbeat waits offstage",
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "chorus swells past brim"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0216748313446518,
+          4.970054906324778,
+          1.0118099958739386,
+          3.9964602664566327
+        ],
+        "error": [
+          0.5735052306067285,
+          3.516973116949388,
+          -0.734538236157531,
+          -3.3559401113985867
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.000782250003225,
+          3.0128553506040094,
+          1.0171765197359677,
+          4.969185879656799
+        ],
+        "error": [
+          1.5586709434001664,
+          1.5426704950906533,
+          -0.7317859149434318,
+          -2.3695555235473886
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.0370119297936395,
+          4.953590474330138,
+          1.0531997552467998,
+          3.9561978406294225
+        ],
+        "error": [
+          0.593827841044497,
+          3.4760327807122042,
+          -0.6907764382641739,
+          -3.379084183492526
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 0,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 18,
+    "c": 2,
+    "target": 2,
+    "messages": [
+      [
+        "Fairway Gone Silent",
+        "Cable Parted Midchannel",
+        "Cargo To Coamings",
+        "Fairway Gone Silent",
+        "Cable Parted Midchannel",
+        "Boiler Crown Runs Hot",
+        "Fairway Gone Silent",
+        "Bearings Smoking Badly",
+        "Traffic Holds Outside",
+        "Fairway Gone Silent",
+        "Tanks At Brim",
+        "Cable Parted Midchannel"
+      ],
+      [
+        "bridge of roots severed",
+        "path fallen silent",
+        "wind ceases whispering",
+        "bridge of roots severed",
+        "path fallen silent",
+        "branches burdened heavy",
+        "path fallen silent",
+        "waiting leaves align",
+        "sun scorches canopy",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "bridge of roots severed"
+      ],
+      [
+        "amp cable gone silent",
+        "cues stack before downbeat",
+        "tempo redlines dangerously",
+        "amp cable gone silent",
+        "signal misses rehearsal",
+        "verses crowd doorway",
+        "mic loses room",
+        "stage packed with echoes",
+        "harmonies squeeze rafters",
+        "mic loses room",
+        "amp cable gone silent",
+        "amp cable gone silent"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0243623054779654,
+          2.007451935342115,
+          6.938757541931668,
+          2.0294282172482507
+        ],
+        "error": [
+          -0.47701310181125045,
+          0.22126390989540323,
+          -0.5237396054668588,
+          0.7794887973827052
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0221895766395737,
+          1.0393097489078431,
+          8.900872724072677,
+          1.0376279503799068
+        ],
+        "error": [
+          -0.48332984222981823,
+          -0.765117460942965,
+          1.4544581424469571,
+          -0.20601083927417307
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.0163800012465587,
+          2.0100518224290025,
+          6.958913547343628,
+          1.0146546289808116
+        ],
+        "error": [
+          0.5182349427678037,
+          0.1917306624048043,
+          -0.49117595968095884,
+          -0.21878964549165048
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 19,
+    "c": 0,
+    "target": 3,
+    "messages": [
+      [
+        "Stokers Past Safe",
+        "Boats Queue Astern",
+        "Anchored Awaiting Turn",
+        "Boats Queue Astern",
+        "Stokers Past Safe",
+        "Cargo To Coamings",
+        "Anchored Awaiting Turn",
+        "Boats Queue Astern",
+        "Traffic Holds Outside",
+        "Boats Queue Astern",
+        "Traffic Holds Outside",
+        "Boats Queue Astern"
+      ],
+      [
+        "waiting leaves align",
+        "wind ceases whispering",
+        "embers kiss bark",
+        "queued ferns anticipate",
+        "waiting leaves align",
+        "waiting leaves align",
+        "patient saplings gather",
+        "path fallen silent",
+        "queued ferns anticipate",
+        "wind ceases whispering",
+        "patient saplings gather",
+        "waiting leaves align"
+      ],
+      [
+        "mic loses room",
+        "verses crowd doorway",
+        "cues stack before downbeat",
+        "amp cable gone silent",
+        "cues stack before downbeat",
+        "tempo redlines dangerously",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "tempo redlines dangerously",
+        "backbeat waits offstage",
+        "cues stack before downbeat",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          8.96026227714903,
+          1.015775493336675,
+          0.018443597045455364,
+          2.0055186324688408
+        ],
+        "error": [
+          1.7597634821215005,
+          -0.4722407747754629,
+          -1.4843507733232426,
+          0.19682806597720703
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          7.950122727137884,
+          0.04546165945965479,
+          2.9813852720695255,
+          1.0230303413329367
+        ],
+        "error": [
+          0.758220432141175,
+          -1.4452220908215752,
+          1.4787724621727918,
+          -0.7917708034923909
+        ],
+        "direct": 0,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          5.005350769183852,
+          2.0095869454524533,
+          2.017882674713841,
+          2.9671796106498554
+        ],
+        "error": [
+          -2.187792193140643,
+          0.5232994656080103,
+          0.5031463019138342,
+          1.161346425618801
+        ],
+        "direct": 0,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 20,
+    "c": 2,
+    "target": 0,
+    "messages": [
+      [
+        "Fairway Gone Silent",
+        "Fairway Gone Silent",
+        "Hold Nears Full",
+        "Fairway Gone Silent",
+        "Signal Lost Off Point",
+        "Cable Parted Midchannel",
+        "Boats Queue Astern",
+        "Fairway Gone Silent",
+        "Signal Lost Off Point",
+        "Signal Lost Off Point",
+        "Fairway Gone Silent",
+        "Cargo To Coamings"
+      ],
+      [
+        "waiting leaves align",
+        "patient saplings gather",
+        "wind ceases whispering",
+        "heat devours pines",
+        "path fallen silent",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "embers kiss bark",
+        "wind ceases whispering",
+        "wind ceases whispering",
+        "path fallen silent",
+        "wind ceases whispering"
+      ],
+      [
+        "verses crowd doorway",
+        "valves burn mid solo",
+        "backbeat waits offstage",
+        "mic loses room",
+        "amp cable gone silent",
+        "signal misses rehearsal",
+        "valves burn mid solo",
+        "verses crowd doorway",
+        "mic loses room",
+        "amp cable gone silent",
+        "mic loses room",
+        "chorus swells past brim"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0273016787220175,
+          1.9944483498581929,
+          8.938648462571157,
+          0.03960150884863116
+        ],
+        "error": [
+          -0.4740737285671983,
+          0.20826032441148112,
+          1.47615131517263,
+          -1.2103379110169143
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          2.0229940439579446,
+          0.049279765615150156,
+          7.91311346244195,
+          2.014612727984955
+        ],
+        "error": [
+          0.5174746250885527,
+          -1.7551474442356578,
+          0.4666988808162298,
+          0.7709739383308751
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.9938576784473687,
+          1.0426901771676815,
+          5.9415988621941676,
+          2.0218532821907824
+        ],
+        "error": [
+          1.4957126199686137,
+          -0.7756309828565167,
+          -1.5084906448304194,
+          0.7884090077183203
+        ],
+        "direct": 2,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 2,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 21,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Fairway Gone Silent",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Anchored Awaiting Turn",
+        "Cargo To Coamings",
+        "Anchored Awaiting Turn",
+        "Cargo To Coamings",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Boats Queue Astern",
+        "Cargo To Coamings",
+        "Boiler Crown Runs Hot"
+      ],
+      [
+        "bridge of roots severed",
+        "moss swells brimful",
+        "branches burdened heavy",
+        "moss swells brimful",
+        "path fallen silent",
+        "moss swells brimful",
+        "heat devours pines",
+        "streams overflow hollows",
+        "branches burdened heavy",
+        "branches burdened heavy",
+        "moss swells brimful",
+        "heat devours pines"
+      ],
+      [
+        "chorus swells past brim",
+        "stage packed with echoes",
+        "stage packed with echoes",
+        "harmonies squeeze rafters",
+        "stage packed with echoes",
+        "chorus swells past brim",
+        "harmonies squeeze rafters",
+        "backbeat waits offstage",
+        "backbeat waits offstage",
+        "harmonies squeeze rafters",
+        "chorus swells past brim",
+        "amps glow too hot"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          3.0134351446305163,
+          6.935643319138593,
+          1.0184120148489284,
+          1.0325095213819628
+        ],
+        "error": [
+          1.2091390118629068,
+          -0.377690599801344,
+          -0.32721213401636673,
+          -0.5042362780451977
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          0.04853280683718321,
+          7.936720251999494,
+          1.9939098716619,
+          2.020837069501424
+        ],
+        "error": [
+          -1.7586647190223177,
+          0.6228111009667057,
+          0.6481839633658375,
+          0.4876696546897781
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.019141692520981,
+          8.9018529301158,
+          0.04883609189124863,
+          1.0301692854719715
+        ],
+        "error": [
+          0.21849518902497556,
+          1.5952330515705269,
+          -1.3166196393187426,
+          -0.49710860127675893
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 0,
+      "hardLookup": 1,
+      "commonRelabel": 0,
+      "independentMaps": 1,
+      "oneStream": 0,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 22,
+    "c": 3,
+    "target": 2,
+    "messages": [
+      [
+        "Cable Parted Midchannel",
+        "Cable Parted Midchannel",
+        "Anchored Awaiting Turn",
+        "Stokers Past Safe",
+        "Cable Parted Midchannel",
+        "Fairway Gone Silent",
+        "Cable Parted Midchannel",
+        "Boiler Crown Runs Hot",
+        "Cable Parted Midchannel",
+        "Anchored Awaiting Turn",
+        "Signal Lost Off Point",
+        "Fairway Gone Silent"
+      ],
+      [
+        "sun scorches canopy",
+        "heat devours pines",
+        "embers kiss bark",
+        "wind ceases whispering",
+        "heat devours pines",
+        "embers kiss bark",
+        "embers kiss bark",
+        "heat devours pines",
+        "path fallen silent",
+        "heat devours pines",
+        "wind ceases whispering",
+        "patient saplings gather"
+      ],
+      [
+        "backbeat waits offstage",
+        "amps glow too hot",
+        "valves burn mid solo",
+        "harmonies squeeze rafters",
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "amp cable gone silent",
+        "valves burn mid solo",
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "valves burn mid solo"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          2.0089909195591185,
+          0.04239982928842041,
+          7.906009330787246,
+          2.0425999203652143
+        ],
+        "error": [
+          0.5608213188211952,
+          -1.4106819600869696,
+          6.159661098755776,
+          -5.309800457490005
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0414973630215283,
+          0.04418472911565241,
+          2.9931535479355262,
+          7.921164359927294
+        ],
+        "error": [
+          -0.40061394358153013,
+          -1.4260001263977036,
+          1.2441911132561267,
+          0.5824229567231063
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          1.0365968676147757,
+          1.0134293064602482,
+          1.0380031184793292,
+          8.911970707445647
+        ],
+        "error": [
+          -0.40658722113436685,
+          -0.46412838715768534,
+          -0.7059730750316444,
+          1.5766886833236988
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 2,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 23,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Fairway Gone Silent",
+        "Boiler Crown Runs Hot",
+        "Anchored Awaiting Turn",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe",
+        "Stokers Past Safe",
+        "Hold Nears Full",
+        "Stokers Past Safe",
+        "Hold Nears Full",
+        "Stokers Past Safe",
+        "Boiler Crown Runs Hot",
+        "Fairway Gone Silent"
+      ],
+      [
+        "patient saplings gather",
+        "waiting leaves align",
+        "sun scorches canopy",
+        "path fallen silent",
+        "waiting leaves align",
+        "embers kiss bark",
+        "embers kiss bark",
+        "embers kiss bark",
+        "heat devours pines",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "heat devours pines"
+      ],
+      [
+        "cues stack before downbeat",
+        "signal misses rehearsal",
+        "chorus swells past brim",
+        "amps glow too hot",
+        "harmonies squeeze rafters",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "stage packed with echoes",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "tempo redlines dangerously",
+        "amps glow too hot"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0305708126199657,
+          2.0092536604400992,
+          2.0130979399923445,
+          6.94707758694759
+        ],
+        "error": [
+          -0.4175987881179575,
+          0.5561718710647092,
+          0.26674970796087494,
+          -0.4053227909076291
+        ],
+        "direct": 3,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          3.011069749684134,
+          0.04708946918982028,
+          1.0288696200615186,
+          7.912971161064528
+        ],
+        "error": [
+          1.5689584430810755,
+          -1.4230953863235358,
+          -0.7200928146178809,
+          0.5742297578603397
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          1.0382608501500372,
+          3.0128637121782527,
+          1.0165789686378717,
+          6.932296469033839
+        ],
+        "error": [
+          -0.4049232385991053,
+          1.5353060185603191,
+          -0.727397224873102,
+          -0.40298555508810896
+        ],
+        "direct": 3,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 24,
+    "c": 1,
+    "target": 0,
+    "messages": [
+      [
+        "Cargo To Coamings",
+        "Anchored Awaiting Turn",
+        "Cargo To Coamings",
+        "Signal Lost Off Point",
+        "Hold Nears Full",
+        "Anchored Awaiting Turn",
+        "Fairway Gone Silent",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Signal Lost Off Point",
+        "Anchored Awaiting Turn"
+      ],
+      [
+        "branches burdened heavy",
+        "streams overflow hollows",
+        "streams overflow hollows",
+        "sun scorches canopy",
+        "waiting leaves align",
+        "patient saplings gather",
+        "branches burdened heavy",
+        "branches burdened heavy",
+        "patient saplings gather",
+        "path fallen silent",
+        "moss swells brimful",
+        "branches burdened heavy"
+      ],
+      [
+        "cues stack before downbeat",
+        "verses crowd doorway",
+        "cues stack before downbeat",
+        "verses crowd doorway",
+        "backbeat waits offstage",
+        "amp cable gone silent",
+        "chorus swells past brim",
+        "cues stack before downbeat",
+        "cues stack before downbeat",
+        "stage packed with echoes",
+        "backbeat waits offstage",
+        "backbeat waits offstage"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          5.984546281259129,
+          2.9823385479902265,
+          2.99562437598137,
+          0.03749079476927493
+        ],
+        "error": [
+          4.1802501484915195,
+          -4.33099537094971,
+          1.6500002271160747,
+          -1.4992550046578856
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.013142035950293,
+          6.940036548539571,
+          1.0139328156177556,
+          1.0328885998923802
+        ],
+        "error": [
+          1.2059445100907922,
+          -0.3738726024932175,
+          -0.3317930926783068,
+          -0.5002788149192656
+        ],
+        "direct": 1,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          8.941737391286164,
+          2.0069687264672025,
+          1.024899671121585,
+          0.026394211125050904
+        ],
+        "error": [
+          7.141090887790159,
+          -5.29965115207807,
+          -0.34055606008840633,
+          -1.5008836756236796
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 2,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 0
+    }
+  },
+  {
+    "t": 25,
+    "c": 2,
+    "target": 1,
+    "messages": [
+      [
+        "Cargo To Coamings",
+        "Hold Nears Full",
+        "Fairway Gone Silent",
+        "Cargo To Coamings",
+        "Signal Lost Off Point",
+        "Boats Queue Astern",
+        "Fairway Gone Silent",
+        "Cargo To Coamings",
+        "Tanks At Brim",
+        "Fairway Gone Silent",
+        "Bearings Smoking Badly",
+        "Stokers Past Safe"
+      ],
+      [
+        "path fallen silent",
+        "streams overflow hollows",
+        "wind ceases whispering",
+        "branches burdened heavy",
+        "streams overflow hollows",
+        "streams overflow hollows",
+        "bridge of roots severed",
+        "moss swells brimful",
+        "wind ceases whispering",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "bridge of roots severed"
+      ],
+      [
+        "verses crowd doorway",
+        "valves burn mid solo",
+        "signal misses rehearsal",
+        "stage packed with echoes",
+        "mic loses room",
+        "amps glow too hot",
+        "stage packed with echoes",
+        "amp cable gone silent",
+        "valves burn mid solo",
+        "signal misses rehearsal",
+        "signal misses rehearsal",
+        "cues stack before downbeat"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0397598696285149,
+          4.950577950645546,
+          3.9943850566061654,
+          2.0152771231197737
+        ],
+        "error": [
+          -0.46161553766070096,
+          3.1643899251988348,
+          -3.4681120907923617,
+          0.7653377032542281
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.05336221865607293,
+          4.969050787488131,
+          4.962454434914715,
+          2.0151325589410813
+        ],
+        "error": [
+          -1.452157200213319,
+          3.1646235776373226,
+          -2.483960146711005,
+          0.7714937692870014
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          2.0212443826299316,
+          2.024825993090676,
+          4.960898867650721,
+          2.9930307566286727
+        ],
+        "error": [
+          0.5230993241511765,
+          0.2065048330664776,
+          -2.4891906393738656,
+          1.7595864821562106
+        ],
+        "direct": 2,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 26,
+    "c": 1,
+    "target": 2,
+    "messages": [
+      [
+        "Tanks At Brim",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Cargo To Coamings",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Bearings Smoking Badly",
+        "Signal Lost Off Point",
+        "Hold Nears Full",
+        "Fairway Gone Silent",
+        "Cargo To Coamings",
+        "Cargo To Coamings"
+      ],
+      [
+        "streams overflow hollows",
+        "moss swells brimful",
+        "path fallen silent",
+        "moss swells brimful",
+        "wind ceases whispering",
+        "path fallen silent",
+        "streams overflow hollows",
+        "bridge of roots severed",
+        "moss swells brimful",
+        "moss swells brimful",
+        "moss swells brimful",
+        "streams overflow hollows"
+      ],
+      [
+        "tempo redlines dangerously",
+        "cues stack before downbeat",
+        "amp cable gone silent",
+        "harmonies squeeze rafters",
+        "signal misses rehearsal",
+        "mic loses room",
+        "chorus swells past brim",
+        "amp cable gone silent",
+        "backbeat waits offstage",
+        "harmonies squeeze rafters",
+        "signal misses rehearsal",
+        "cues stack before downbeat"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.052551773560281526,
+          8.898849031944984,
+          2.008755800511066,
+          1.0398433939836689
+        ],
+        "error": [
+          -1.7517443592073279,
+          1.585515113005047,
+          0.663131651645771,
+          -0.4969024054434916
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.05073807105310413,
+          7.938472798615275,
+          3.957022224864873,
+          0.053766905466749115
+        ],
+        "error": [
+          -1.756459454806397,
+          0.6245636475824865,
+          2.6112963165688106,
+          -1.4794005093448968
+        ],
+        "direct": 1,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          3.0098810822643234,
+          3.0122196138430763,
+          4.9589874270788465,
+          1.018911876813755
+        ],
+        "error": [
+          1.209234578768318,
+          -4.294400264702196,
+          3.5935316958688555,
+          -0.5083660099349754
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 2,
+      "hardLookup": 2,
+      "commonRelabel": 2,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 27,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Boiler Crown Runs Hot",
+        "Boiler Crown Runs Hot",
+        "Bearings Smoking Badly",
+        "Bearings Smoking Badly",
+        "Stokers Past Safe",
+        "Bearings Smoking Badly",
+        "Bearings Smoking Badly",
+        "Tanks At Brim",
+        "Cable Parted Midchannel",
+        "Bearings Smoking Badly",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe"
+      ],
+      [
+        "wind ceases whispering",
+        "embers kiss bark",
+        "sun scorches canopy",
+        "path fallen silent",
+        "heat devours pines",
+        "heat devours pines",
+        "waiting leaves align",
+        "path fallen silent",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "embers kiss bark",
+        "sun scorches canopy"
+      ],
+      [
+        "tempo redlines dangerously",
+        "amps glow too hot",
+        "amps glow too hot",
+        "valves burn mid solo",
+        "valves burn mid solo",
+        "valves burn mid solo",
+        "valves burn mid solo",
+        "mic loses room",
+        "mic loses room",
+        "valves burn mid solo",
+        "amps glow too hot",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          0.059299826170382874,
+          1.0151237731169396,
+          1.0155278899052695,
+          9.910048510807407
+        ],
+        "error": [
+          -1.3888697745675405,
+          -0.43795801625845043,
+          -0.7308203421262001,
+          2.5576481329521874
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          1.0312826556952563,
+          0.0594518242445468,
+          2.9932636474271597,
+          7.9160018726330375
+        ],
+        "error": [
+          -0.4108286509078021,
+          -1.4107330312688093,
+          1.2443012127477602,
+          0.5772604694288495
+        ],
+        "direct": 3,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          0.042360058332853404,
+          0.05632599464202366,
+          1.9937892717265622,
+          9.907524675298559
+        ],
+        "error": [
+          -1.4008240304162891,
+          -1.42123169897591,
+          0.2498130782155885,
+          2.5722426511766106
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 0,
+      "oneStream": 3,
+      "pooled": 3,
+      "singleReader": 3,
+      "sameVoice36": 3
+    }
+  },
+  {
+    "t": 28,
+    "c": 0,
+    "target": 0,
+    "messages": [
+      [
+        "Traffic Holds Outside",
+        "Anchored Awaiting Turn",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Bearings Smoking Badly",
+        "Fairway Gone Silent",
+        "Anchored Awaiting Turn",
+        "Anchored Awaiting Turn",
+        "Signal Lost Off Point",
+        "Boats Queue Astern",
+        "Traffic Holds Outside",
+        "Stokers Past Safe"
+      ],
+      [
+        "queued ferns anticipate",
+        "queued ferns anticipate",
+        "patient saplings gather",
+        "waiting leaves align",
+        "patient saplings gather",
+        "patient saplings gather",
+        "waiting leaves align",
+        "waiting leaves align",
+        "queued ferns anticipate",
+        "patient saplings gather",
+        "patient saplings gather",
+        "patient saplings gather"
+      ],
+      [
+        "harmonies squeeze rafters",
+        "cues stack before downbeat",
+        "mic loses room",
+        "mic loses room",
+        "verses crowd doorway",
+        "cues stack before downbeat",
+        "valves burn mid solo",
+        "verses crowd doorway",
+        "chorus swells past brim",
+        "backbeat waits offstage",
+        "cues stack before downbeat",
+        "signal misses rehearsal"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          7.964762013077168,
+          0.03448926263615517,
+          2.001509055181896,
+          1.9992396691047798
+        ],
+        "error": [
+          0.7642632180496394,
+          -1.4535270054759826,
+          0.49871468481319803,
+          0.19054910261314606
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          11.900590796242913,
+          0.027392409484511666,
+          0.018672508608249018,
+          0.05334428566432816
+        ],
+        "error": [
+          4.708688501246204,
+          -1.4632913407967183,
+          -1.4839403012884846,
+          -1.7614568591609994
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          5.971283624931517,
+          2.0253603314941415,
+          2.9690966304021114,
+          1.0342594131722298
+        ],
+        "error": [
+          -1.2218593373929778,
+          0.5390728516496985,
+          1.4543602576021046,
+          -0.7715737718588245
+        ],
+        "direct": 0,
+        "residual": 2,
+        "hard": 2
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 29,
+    "c": 1,
+    "target": 1,
+    "messages": [
+      [
+        "Stokers Past Safe",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Cargo To Coamings",
+        "Bearings Smoking Badly",
+        "Anchored Awaiting Turn",
+        "Hold Nears Full",
+        "Hold Nears Full",
+        "Tanks At Brim",
+        "Hold Nears Full",
+        "Hold Nears Full",
+        "Signal Lost Off Point"
+      ],
+      [
+        "streams overflow hollows",
+        "embers kiss bark",
+        "wind ceases whispering",
+        "branches burdened heavy",
+        "sun scorches canopy",
+        "streams overflow hollows",
+        "streams overflow hollows",
+        "moss swells brimful",
+        "streams overflow hollows",
+        "moss swells brimful",
+        "streams overflow hollows",
+        "moss swells brimful"
+      ],
+      [
+        "stage packed with echoes",
+        "chorus swells past brim",
+        "harmonies squeeze rafters",
+        "mic loses room",
+        "chorus swells past brim",
+        "harmonies squeeze rafters",
+        "harmonies squeeze rafters",
+        "chorus swells past brim",
+        "verses crowd doorway",
+        "stage packed with echoes",
+        "chorus swells past brim",
+        "stage packed with echoes"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          1.0375785128726767,
+          7.926617855291052,
+          1.0230051843139876,
+          2.0127984475222864
+        ],
+        "error": [
+          -0.7667176198949328,
+          0.6132839363511149,
+          -0.32261896455130756,
+          0.47605264809512593
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          0.062025282260559284,
+          8.907616911152404,
+          1.0155903389766008,
+          2.0147674676104357
+        ],
+        "error": [
+          -1.7451722435989416,
+          1.5937077601196155,
+          -0.33013556931946164,
+          0.4816000527987898
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      },
+      {
+        "raw": [
+          1.0282604012203413,
+          9.892969010231436,
+          1.0315674097326926,
+          0.04720317881552958
+        ],
+        "error": [
+          -0.772386102275664,
+          2.5863491316861635,
+          -0.33388832147729874,
+          -1.4800747079332008
+        ],
+        "direct": 1,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 1,
+      "residual": 1,
+      "hardLookup": 1,
+      "commonRelabel": 1,
+      "independentMaps": 1,
+      "oneStream": 1,
+      "pooled": 1,
+      "singleReader": 1,
+      "sameVoice36": 1
+    }
+  },
+  {
+    "t": 30,
+    "c": 0,
+    "target": 2,
+    "messages": [
+      [
+        "Boiler Crown Runs Hot",
+        "Boiler Crown Runs Hot",
+        "Traffic Holds Outside",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Traffic Holds Outside",
+        "Traffic Holds Outside",
+        "Boats Queue Astern",
+        "Tanks At Brim",
+        "Boats Queue Astern",
+        "Boats Queue Astern",
+        "Boats Queue Astern"
+      ],
+      [
+        "queued ferns anticipate",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "patient saplings gather",
+        "waiting leaves align",
+        "patient saplings gather",
+        "path fallen silent",
+        "wind ceases whispering",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "bridge of roots severed",
+        "wind ceases whispering"
+      ],
+      [
+        "chorus swells past brim",
+        "verses crowd doorway",
+        "valves burn mid solo",
+        "backbeat waits offstage",
+        "amp cable gone silent",
+        "backbeat waits offstage",
+        "tempo redlines dangerously",
+        "stage packed with echoes",
+        "amp cable gone silent",
+        "stage packed with echoes",
+        "verses crowd doorway",
+        "backbeat waits offstage"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          8.956110896440507,
+          1.0187059245457466,
+          0.018282492847486467,
+          2.0069006861662606
+        ],
+        "error": [
+          1.7556121014129777,
+          -0.46931034356639123,
+          -1.4845118775212114,
+          0.19821011967462687
+        ],
+        "direct": 0,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          3.992502737542369,
+          0.03778603440284141,
+          7.916242645673458,
+          0.05346858238133223
+        ],
+        "error": [
+          -3.1993995574543397,
+          -1.4528977158783887,
+          6.4136298357767245,
+          -1.7613325624439953
+        ],
+        "direct": 2,
+        "residual": 2,
+        "hard": 2
+      },
+      {
+        "raw": [
+          4.985802815644014,
+          2.98382496365369,
+          2.036280376850758,
+          1.9940918438515383
+        ],
+        "error": [
+          -2.2073401466804805,
+          1.497537483809247,
+          0.5215440040507511,
+          0.18825865882048398
+        ],
+        "direct": 0,
+        "residual": 1,
+        "hard": 1
+      }
+    ],
+    "predictions": {
+      "majority": 0,
+      "residual": 0,
+      "hardLookup": 0,
+      "commonRelabel": 0,
+      "independentMaps": 0,
+      "oneStream": 0,
+      "pooled": 2,
+      "singleReader": 2,
+      "sameVoice36": 2
+    }
+  },
+  {
+    "t": 31,
+    "c": 3,
+    "target": 3,
+    "messages": [
+      [
+        "Traffic Holds Outside",
+        "Traffic Holds Outside",
+        "Bearings Smoking Badly",
+        "Cargo To Coamings",
+        "Bearings Smoking Badly",
+        "Boiler Crown Runs Hot",
+        "Stokers Past Safe",
+        "Bearings Smoking Badly",
+        "Traffic Holds Outside",
+        "Bearings Smoking Badly",
+        "Anchored Awaiting Turn",
+        "Traffic Holds Outside"
+      ],
+      [
+        "embers kiss bark",
+        "sun scorches canopy",
+        "waiting leaves align",
+        "sun scorches canopy",
+        "waiting leaves align",
+        "sun scorches canopy",
+        "heat devours pines",
+        "sun scorches canopy",
+        "sun scorches canopy",
+        "embers kiss bark",
+        "embers kiss bark",
+        "heat devours pines"
+      ],
+      [
+        "amps glow too hot",
+        "backbeat waits offstage",
+        "amps glow too hot",
+        "backbeat waits offstage",
+        "mic loses room",
+        "amps glow too hot",
+        "tempo redlines dangerously",
+        "valves burn mid solo",
+        "mic loses room",
+        "amps glow too hot",
+        "tempo redlines dangerously",
+        "tempo redlines dangerously"
+      ]
+    ],
+    "reports": [
+      {
+        "raw": [
+          4.9949301652437015,
+          1.0201526126368994,
+          0.024307680912264165,
+          5.960609541207136
+        ],
+        "error": [
+          3.546760564505778,
+          -0.43292917673849063,
+          -1.7220405511192054,
+          -1.3917908366480836
+        ],
+        "direct": 3,
+        "residual": 0,
+        "hard": 0
+      },
+      {
+        "raw": [
+          2.016475294637978,
+          0.060678440186135094,
+          0.042480088838274206,
+          9.880366176337615
+        ],
+        "error": [
+          0.5743639880349194,
+          -1.409506415327221,
+          -1.7064823458411253,
+          2.541624773133427
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      },
+      {
+        "raw": [
+          2.021786198333436,
+          0.07171051875856503,
+          1.9839297711076904,
+          7.9225735118003096
+        ],
+        "error": [
+          0.5786021095842935,
+          -1.4058471748593686,
+          0.23995357759671676,
+          0.5872914876783613
+        ],
+        "direct": 3,
+        "residual": 3,
+        "hard": 3
+      }
+    ],
+    "predictions": {
+      "majority": 3,
+      "residual": 3,
+      "hardLookup": 3,
+      "commonRelabel": 3,
+      "independentMaps": 3,
+      "oneStream": 0,
+      "pooled": 0,
+      "singleReader": 0,
+      "sameVoice36": 3
+    }
+  }
+]

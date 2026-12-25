@@ -1,0 +1,28 @@
+{
+  "params": 5568,
+  "scores": {
+    "48": {
+      "raw": 1024,
+      "residual": 1037,
+      "pooled": 1031,
+      "n": 4096
+    },
+    "384": {
+      "raw": 1760,
+      "residual": 3263,
+      "pooled": 3485,
+      "n": 4096
+    },
+    "1536": {
+      "raw": 1619,
+      "residual": 3450,
+      "pooled": 3706,
+      "n": 4096
+    }
+  },
+  "examples": [
+    "@0 boats queue astern <end> #0",
+    "@1 queued ferns anticipate <end> #0",
+    "@2 backbeat waits offstage <end> #0"
+  ]
+}

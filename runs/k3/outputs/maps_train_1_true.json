@@ -1,0 +1,1 @@
+{"name": "maps_train_1", "condition": "true", "error": "Memory budget exceeded by design. In occ, multiplying (n,3) by (n,1,3) allocates (n,n,3) for every feature. Both runs stopped."}

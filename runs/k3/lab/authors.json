@@ -1,0 +1,28 @@
+{
+ "model": "us.moonshotai.kimi-k3",
+ "events": [
+  "requests waiting in a queue",
+  "memory nearly full",
+  "network link down",
+  "processor overheating"
+ ],
+ "styles": [
+  "harbor pilot writing a logbook",
+  "poet describing a forest",
+  "musician describing a rehearsal"
+ ],
+ "turns": [
+  {
+   "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a harbor pilot writing a logbook. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+   "reply": "[[\"Traffic Holds Outside\",\"Anchored Awaiting Turn\",\"Boats Queue Astern\"],[\"Hold Nears Full\",\"Cargo To Coamings\",\"Tanks At Brim\"],[\"Cable Parted Midchannel\",\"Signal Lost Off Point\",\"Fairway Gone Silent\"],[\"Boiler Crown Runs Hot\",\"Bearings Smoking Badly\",\"Stokers Past Safe\"]]"
+  },
+  {
+   "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a poet describing a forest. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+   "reply": "[[\"patient saplings gather\",\"waiting leaves align\",\"queued ferns anticipate\"],[\"moss swells brimful\",\"streams overflow hollows\",\"branches burdened heavy\"],[\"path fallen silent\",\"bridge of roots severed\",\"wind ceases whispering\"],[\"sun scorches canopy\",\"embers kiss bark\",\"heat devours pines\"]]"
+  },
+  {
+   "prompt": "You monitor four server events. Invent your own short code phrases in the voice of a musician describing a rehearsal. For each event invent three distinct descriptions of two to four words each. Never reuse a phrase. Events in order: requests waiting in a queue, memory nearly full, network link down, processor overheating. Return ONLY a JSON array of four arrays of three strings each, in event order. No markdown, no explanations.",
+   "reply": "[[\"backbeat waits offstage\",\"verses crowd doorway\",\"cues stack before downbeat\"],[\"chorus swells past brim\",\"harmonies squeeze rafters\",\"stage packed with echoes\"],[\"amp cable gone silent\",\"mic loses room\",\"signal misses rehearsal\"],[\"amps glow too hot\",\"valves burn mid solo\",\"tempo redlines dangerously\"]]"
+  }
+ ]
+}

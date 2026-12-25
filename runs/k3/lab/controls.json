@@ -1,0 +1,25 @@
+{
+  "before": {
+    "all": {
+      "n": 4096,
+      "raw": 1633,
+      "error": 3449,
+      "likelihood": 3527,
+      "joint": 3843
+    },
+    "same": {
+      "n": 1024,
+      "raw": 1024,
+      "error": 701,
+      "likelihood": 821,
+      "joint": 938
+    },
+    "different": {
+      "n": 3072,
+      "raw": 609,
+      "error": 2748,
+      "likelihood": 2706,
+      "joint": 2905
+    }
+  }
+}
