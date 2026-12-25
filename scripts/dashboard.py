@@ -3,6 +3,7 @@
 import json
 
 from coordination.experiment import cost
+from replication.designs import ARMS, PROMPTS, RULES
 
 
 def extras(root):
@@ -84,6 +85,9 @@ def replication(root, totals):
         for part, (n, costs) in run["costs"].items():
             totals.append([title + " · " + part, n, costs])
         run["code"] = logs(folder, "programs")
+        for key, (text, _, _) in run["code"].items():
+            task, arm, _ = key.split("/")
+            assert text == PROMPTS[task] + " " + ARMS[arm] + RULES
         run["plans"] = logs(folder, "plans")
         run["fits"] = list(read(folder, "fits"))
         run["full"] = {
@@ -92,6 +96,7 @@ def replication(root, totals):
         studies.append(run)
     return {
         "studies": studies,
+        "instructions": list(ARMS.values()),
         "teams": read("repeat", "teams"),
         "sources": read("repeat", "sources"),
         "byWave": read("repeat", "comparison"),

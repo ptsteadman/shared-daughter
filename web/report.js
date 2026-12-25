@@ -68,10 +68,14 @@ function designChart(metric) {
     )
     .join("")}</div>`;
 }
+function instructions() {
+  return `<div class="grid3">${rates.map((label, i) => `<div class="panel"><h3>${label}</h3><p>“${esc(extras.latest.instructions[i])}”</p></div>`).join("")}</div>`;
+}
 function overview() {
   return `<div class="eyebrow">Research notebook · 25 Dec 2026</div>
 <h1>Does letting agents train their own model improve teamwork?</h1>
 <p class="deck">Kimi K3 designers picked better map clues on average when free to learn. The gain varied between runs. On jobs, a simple cost rule beat the trained adviser even when both sent exactly the same kind of message.</p>
+<details><summary>What exactly did we ask each designer?</summary>${instructions()}</details>
 ${designChart("average")}
 <p class="notes">Mean success across six independent Kimi K3 submissions per bar. A program that fails earns zero. Both players use the same code on private inputs. The repeat uses fresh designers on the same games. Fixed disallows training. Free choice allows it. Must train requires a fitted predictor.</p>
 ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<button id="practice">Try a task</button>')}
@@ -90,7 +94,8 @@ function training() {
       "What if the agents write the code?",
       "One fresh K3 session designs a program. Both players apply that program independently. The test measures the strategy it produced. The language model does not get to revise individual plays.",
     ) +
-    `<p>Each run has six submissions per instruction per task. Fixed means no learning. Free choice permits any strategy. Must train requires learning from practice. All prompts provide a fit function, labels, NumPy and up to 30 CPU minutes per fit. Architecture, size, loss and optimizer are open.</p>` +
+    `<p>Each run has six submissions per instruction per task. Only this sentence changed across conditions. All prompts provide a fit function, labels, NumPy and up to 30 CPU minutes per fit. Architecture, size, loss and optimizer are open.</p>${instructions()}
+<details><summary>Read all six complete prompts</summary>${["maps", "jobs"].map((t) => ["fixed", "free", "train"].map((a, i) => `<details><summary>${taskNames[t]} · ${rates[i]}</summary><pre>${esc(first.code[t + "/" + a + "/0"][0])}</pre></details>`).join("")).join("")}</details>` +
     controls(
       menu(
         "measure",
