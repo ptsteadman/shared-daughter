@@ -1,0 +1,49 @@
+pilot calls, new calls, USD across both 324 480 0.26456653
+deepseek jobs
+plain optimal 5 feasible 8 invalid 0
+shared optimal 7 feasible 8 invalid 0
+lead-plain optimal 2 feasible 5 invalid 0
+lead-shared optimal 5 feasible 7 invalid 0
+auto optimal 8 feasible 8 invalid 0
+public optimal 13 feasible 13 invalid 0
+plain to shared gained/lost 3 1
+lead-plain to lead-shared gained/lost 3 0
+plain to lead-plain gained/lost 0 3
+shared to lead-shared gained/lost 0 2
+plain echo worker optimal 12
+shared echo worker optimal 14
+deepseek paths
+plain optimal 7 feasible 19 invalid 0
+shared optimal 17 feasible 20 invalid 0
+lead-plain optimal 3 feasible 20 invalid 0
+lead-shared optimal 18 feasible 20 invalid 0
+auto optimal 20 feasible 20 invalid 0
+public optimal 20 feasible 20 invalid 0
+plain to shared gained/lost 10 0
+lead-plain to lead-shared gained/lost 15 0
+plain to lead-plain gained/lost 0 4
+shared to lead-shared gained/lost 1 0
+kimi jobs
+plain optimal 8 feasible 11 invalid 0
+shared optimal 8 feasible 9 invalid 0
+lead-plain optimal 3 feasible 5 invalid 0
+lead-shared optimal 3 feasible 3 invalid 0
+auto optimal 8 feasible 8 invalid 0
+public optimal 13 feasible 13 invalid 0
+plain to shared gained/lost 3 3
+lead-plain to lead-shared gained/lost 2 2
+plain to lead-plain gained/lost 1 6
+shared to lead-shared gained/lost 0 5
+plain echo worker optimal 10
+shared echo worker optimal 14
+kimi paths
+plain optimal 17 feasible 20 invalid 0
+shared optimal 18 feasible 20 invalid 0
+lead-plain optimal 18 feasible 20 invalid 0
+lead-shared optimal 17 feasible 20 invalid 0
+auto optimal 20 feasible 20 invalid 0
+public optimal 20 feasible 20 invalid 0
+plain to shared gained/lost 2 1
+lead-plain to lead-shared gained/lost 0 1
+plain to lead-plain gained/lost 1 0
+shared to lead-shared gained/lost 0 1
