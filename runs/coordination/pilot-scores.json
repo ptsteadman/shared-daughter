@@ -1,0 +1,7747 @@
+{
+ "deepseek/jobs/plain": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "deepseek/jobs/shared": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    [
+     14,
+     16
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    [
+     15,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     19,
+     9
+    ],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "deepseek/jobs/auto": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "deepseek/jobs/public": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     19,
+     17
+    ],
+    [
+     16,
+     13
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     0,
+     3
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     3,
+     15
+    ],
+    [
+     3,
+     18
+    ]
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     14,
+     1
+    ],
+    [
+     14,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     8,
+     4
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     15
+    ]
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": 10,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     12,
+     17
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     19,
+     5
+    ],
+    [
+     6,
+     17
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     3,
+     15
+    ],
+    [
+     2,
+     15
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     2,
+     18
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": 41,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "deepseek/paths/plain": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "optimal": 26,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     0,
+     7
+    ],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "deepseek/paths/shared": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "optimal": 26,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "deepseek/paths/auto": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": 34,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": 46,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": 42,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "optimal": 26,
+   "actual": 26,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": 53,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": 47,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": 58,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": 35,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "deepseek/paths/public": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": 34,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": 46,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": 42,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "optimal": 26,
+   "actual": 26,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     2,
+     9
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": 53,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": 47,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": 58,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": 35,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "kimi/jobs/plain": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    [
+     15,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    [
+     14,
+     19
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "kimi/jobs/shared": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "kimi/jobs/auto": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "kimi/jobs/public": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     19,
+     17
+    ],
+    [
+     16,
+     13
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     5
+    ],
+    [
+     16,
+     4
+    ]
+   ],
+   "optimal": 44,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     0,
+     3
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     12
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 36,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     3,
+     15
+    ],
+    [
+     3,
+     18
+    ]
+   ],
+   "tips": [
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     14,
+     1
+    ],
+    [
+     14,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     14,
+     1
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     7,
+     17
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     8,
+     4
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "optimal": 17,
+   "actual": 17,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     13,
+     10
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     15
+    ]
+   ],
+   "tips": [
+    [
+     11,
+     13
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     8,
+     14
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     17
+    ],
+    [
+     3,
+     9
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     16,
+     10
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     14
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 10,
+   "actual": 10,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     12,
+     17
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "tips": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     19,
+     5
+    ],
+    [
+     6,
+     17
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     15
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 39,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     3,
+     15
+    ],
+    [
+     2,
+     15
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     15,
+     2
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     2,
+     18
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     2
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "optimal": 41,
+   "actual": 41,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     12
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 27,
+   "actual": 27,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     7
+    ]
+   ],
+   "optimal": 29,
+   "actual": 29,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "kimi/paths/plain": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 26,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    [
+     8,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     5,
+     6
+    ],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     0,
+     8
+    ],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "kimi/paths/shared": [
+  {
+   "case": 0,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 1,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 2,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 3,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 4,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 5,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 26,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 6,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 7,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 8,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 9,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 10,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 11,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 12,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 13,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 14,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 15,
+   "offers": [
+    [],
+    [
+     8,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 16,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 17,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 18,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  },
+  {
+   "case": 19,
+   "offers": [
+    [],
+    []
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": null,
+   "solved": false,
+   "invalid": true
+  }
+ ],
+ "kimi/paths/auto": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": 34,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": 46,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": 42,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 26,
+   "actual": 26,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": 53,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": 47,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": 58,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": 35,
+   "solved": true,
+   "invalid": false
+  }
+ ],
+ "kimi/paths/public": [
+  {
+   "case": 0,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "optimal": 34,
+   "actual": 34,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 1,
+   "offers": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     8,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "optimal": 46,
+   "actual": 46,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 2,
+   "offers": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     3
+    ],
+    [
+     9,
+     3
+    ]
+   ],
+   "optimal": 42,
+   "actual": 42,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 3,
+   "offers": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 4,
+   "offers": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     6
+    ]
+   ],
+   "optimal": 22,
+   "actual": 22,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 5,
+   "offers": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "tips": [
+    [
+     2,
+     0
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "optimal": 26,
+   "actual": 26,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 6,
+   "offers": [
+    [
+     2,
+     9
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "optimal": 53,
+   "actual": 53,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 7,
+   "offers": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     2
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "optimal": 47,
+   "actual": 47,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 8,
+   "offers": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     1
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "optimal": 21,
+   "actual": 21,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 9,
+   "offers": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     9,
+     0
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 10,
+   "offers": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "optimal": 37,
+   "actual": 37,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 11,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     9
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 12,
+   "offers": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 13,
+   "offers": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     6,
+     8
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "optimal": 33,
+   "actual": 33,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 14,
+   "offers": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "optimal": 30,
+   "actual": 30,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 15,
+   "offers": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "tips": [
+    [
+     5,
+     7
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 16,
+   "offers": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     1,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "optimal": 51,
+   "actual": 51,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 17,
+   "offers": [
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     7
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "optimal": 58,
+   "actual": 58,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 18,
+   "offers": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "tips": [
+    [
+     3,
+     6
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "optimal": 38,
+   "actual": 38,
+   "solved": true,
+   "invalid": false
+  },
+  {
+   "case": 19,
+   "offers": [
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "tips": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "optimal": 35,
+   "actual": 35,
+   "solved": true,
+   "invalid": false
+  }
+ ]
+}

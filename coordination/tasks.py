@@ -158,3 +158,11 @@ def prompt(g, side, tips):
         + "\n".join(rows)
         + "\nReturn ONLY two different integer IDs separated by a comma."
     )
+
+
+def lead_prompt(g, side, tips, worker):
+    bids = ",".join(map(str, worker)) if worker else "invalid"
+    return prompt(g, side, tips).replace(
+        "Independently offer",
+        f"You are the lead. The worker has already submitted IDs {bids}. You cannot change them. Now offer",
+    )

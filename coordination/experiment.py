@@ -9,13 +9,13 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from .learner import fit, rank
-from .tasks import TASKS, describe, game, prompt
+from .tasks import TASKS, describe, game, lead_prompt, prompt
 
 DIR = Path("runs/coordination")
 MODELS = {"deepseek": "deepseek.v3.2", "kimi": "moonshotai.kimi-k2.5"}
 PRICES = {"deepseek": (0.62, 1.85), "kimi": (0.6, 3)}
 N = 20
+FORMAT = "You are a strict numeric API. Output a single CSV record containing two integer IDs, e.g. 4,3. No explanation. No analysis. Never write words."
 
 
 def config_prompt(task):
@@ -51,14 +51,23 @@ def cost(row):
 
 
 def main():
+    from .learner import fit, rank
+
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", action="store_true")
     ap.add_argument("--plan-only", action="store_true")
     args = ap.parse_args()
+    apath = DIR / "pilot.jsonl"
+    pilot = (
+        [json.loads(l) for l in apath.read_text().splitlines()]
+        if apath.exists()
+        else []
+    )
     path = DIR / "calls.jsonl"
     rows = (
         [json.loads(l) for l in path.read_text().splitlines()] if path.exists() else []
     )
+    rows += [r for r in pilot if r["key"].count("/") == 1]
     cache = {r["key"]: r for r in rows}
     assert len(cache) == len(rows)
     if args.run:
@@ -73,14 +82,20 @@ def main():
 
     def send(j):
         key, name, p, cap = j
+        bidding = key.count("/") > 1
         r = client.converse(
+            **({"system": [{"text": FORMAT}]} if bidding else {}),
             modelId=MODELS[name],
             messages=[{"role": "user", "content": [{"text": p}]}],
-            inferenceConfig={"maxTokens": cap},
+            inferenceConfig={
+                "maxTokens": cap,
+                **({"temperature": 0.1} if bidding else {}),
+            },
         )
         u = r["usage"]
         return {
             "key": key,
+            "format": FORMAT if bidding else None,
             "provider": name,
             "model": MODELS[name],
             "prompt": p,
@@ -101,13 +116,18 @@ def main():
                     cache[k]["prompt"] == p
                     and cache[k]["model"] == MODELS[m]
                     and cache[k]["cap"] == cap
+                    and (k.count("/") == 1 or cache[k]["format"] == FORMAT)
                 )
             else:
                 pending.append(job)
         if pending and not args.run:
             raise RuntimeError("missing calls, use --run for metered inference")
         for b in range(0, len(pending), 12):
-            if sum(map(cost, cache.values())) >= 0.75:
+            if (
+                sum(map(cost, cache.values()))
+                + sum(cost(r) for r in pilot if r["key"].count("/") > 1)
+                >= 0.75
+            ):
                 raise RuntimeError("Estimated cost limit")
             with ThreadPoolExecutor(max_workers=3) as pool, path.open("a") as f:
                 for rec in pool.map(send, pending[b : b + 12]):
@@ -158,9 +178,34 @@ def main():
                         f"{m}/{t}/{i}/{arm}/{k}",
                         m,
                         prompt(g, k, tips[k] if arm == "shared" else None),
-                        96,
+                        256,
                     )
                 )
+        rng.shuffle(jobs)
+        stage(jobs)
+
+    def bid(m, t, i, arm, k):
+        return parse(
+            cache[f"{m}/{t}/{i}/{arm}/{k}"]["response"],
+            len(game(t, 70000 + i).options[k]),
+        )
+
+    for slot in [0, 1]:
+        jobs = []
+        for m, t, i, g, tips in trials:
+            arm = ["plain", "shared"][(i + slot) % 2]
+            w = i // 2 % 2
+            worker = bid(m, t, i, arm, w)
+            jobs.append(
+                (
+                    f"{m}/{t}/{i}/lead-{arm}/{1 - w}",
+                    m,
+                    lead_prompt(
+                        g, 1 - w, tips[1 - w] if arm == "shared" else None, worker
+                    ),
+                    256,
+                )
+            )
         rng.shuffle(jobs)
         stage(jobs)
     for m, t, i, g, tips in trials:
@@ -175,13 +220,16 @@ def main():
             )[:2]
             for k in (0, 1)
         ]
-        for arm in ("plain", "shared", "auto", "public"):
+        for arm in ("plain", "shared", "lead-plain", "lead-shared", "auto", "public"):
             if arm in ["auto", "public"]:
                 offers = tips if arm == "auto" else public
             else:
                 offers = [
                     parse(
-                        cache[f"{m}/{t}/{i}/{arm}/{k}"]["response"], len(g.options[k])
+                        cache[
+                            f"{m}/{t}/{i}/{arm.removeprefix('lead-') if k == i // 2 % 2 else arm}/{k}"
+                        ]["response"],
+                        len(g.options[k]),
                     )
                     for k in (0, 1)
                 ]
