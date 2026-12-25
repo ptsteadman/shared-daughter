@@ -15,7 +15,7 @@ python3 -B lab/test_offline.py
 Run from the repository root. Grade and audit default to the original archive;
 `--student` selects the student archive and `--bedrock` selects the Bedrock
 decisions with student cases. Compare pairs the student and Bedrock readers.
-Replay-check validates the saved JSONL and completed decisions; it lists any
+Replay-check validates the local progress log when present and falls back to the committed decisions in a clean checkout. It compares prompts with the source and it lists any
 missing IDs without making model calls. Use `--model` to check another model ID.
 
 Scores preserve the JavaScript tie-breaking order and displayed two-decimal
