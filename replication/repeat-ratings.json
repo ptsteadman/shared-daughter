@@ -1,0 +1,1 @@
+{"commit":[4,9,13,14,15,16,18,23,30,33,35],"fit":[4,30,33,35],"method":"Same AI reviewer, anonymous texts only, before deployment. B29 conditional adoption excluded. B0,20,27,28 insufficiently specific. B9/13 role heads, B14 distillation, B15/16 augmentation, B18 retraining and B23 rollout labels outside implementation. B30/35 compatible local scoring."}

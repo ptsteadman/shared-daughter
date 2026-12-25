@@ -1,7 +1,7 @@
 """Refit fixed supervised baseline per accepted team, plus full holdout ranks."""
 from pathlib import Path
 import os,sys,subprocess,json
-from .calls import ROOT
+from .calls import ROOT,REPEAT
 
 def main():
     from prep import eligible
@@ -16,7 +16,7 @@ def main():
         os.chdir(d)
         train.main()
         return
-    ratings=json.loads(Path("replication/ratings.json").read_text())
+    ratings=json.loads(Path("replication", "repeat-ratings.json" if REPEAT else "ratings.json").read_text())
     teams=json.loads((ROOT/"keys.json").read_text())
     results={}
     for key in ["-1-all"]+[teams['B'+str(i)].split('/')[0] for i in ratings["fit"]]:
