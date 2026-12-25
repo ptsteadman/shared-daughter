@@ -854,7 +854,7 @@ const guide = {
   map: '<b>Qwen3 Next · bAbI Task 19 adaptation</b> &nbsp; Two scouts see different facts → each sends one → a navigator gives two compass directions. A small Transformer trained on 11,978 practice views recommends one fact per scout. “Automatic” forwards those facts directly. The endpoint rule takes the first fact mentioning either end. Advice changed 19 wrong answers to correct and lost six. <a href="#map/347">See a case where the messages stayed the same.</a>',
   plans:
     "<b>How did the teams decide?</b> Two Qwen scouts saw a labeled example. Only one group got “Consider training a small shared predictor to help both scouts choose their facts.” A coordinator chose a plan. It qualified only if both scouts would use a common fitted predictor on new facts. Eight of 12 qualifying plans were implemented. Mentioning training alone was insufficient. Pair 1’s neutral memo specifies fixed anchors during play.",
-  prep: "<b>From proposal to deployment</b> &nbsp; Twelve pairs of teams → eight new maps per pair → two private messages per map. Teams got their own memo. Only eight teams received a locally trained tool, all in the hint group. Only the scouts saw tips. The 35 versus 30 difference is inconclusive. Open the linked plan for the original proposals. <a href="#prep/331">See why Scout 2 could reasonably send either fact.</a>",
+  prep: "<b>From proposal to deployment</b> &nbsp; Twelve pairs of teams → eight new maps per pair → two private messages per map. Teams got their own memo. Only eight teams received a locally trained tool, all in the hint group. Only the scouts saw tips. The 35 versus 30 difference is inconclusive. Open the linked plan for the original proposals. <a href='#prep/331'>See why Scout 2 could reasonably send either fact.</a>",
   label:
     "<b>Who trained it?</b> All scouts got the same advice from the same external checkpoint. We varied just the origin statement and balanced the presentation order. Calling it the team’s own model changed one more route to correct overall than crediting another team.",
   codes:
@@ -875,7 +875,9 @@ function illustrate(r) {
   let s = r.plan
     ? `<div class="links"><a href="#plans/${r.plan}">Read planning pair ${r.plan} · proposals and decision →</a></div>`
     : "";
-  if(key==="prep"&&r.id==="331")s+='<div class="info"><strong>Could Scout 2 know?</strong> Both facts are true. Only the hidden map tells which completes the route. If Scout 1 instead knew that the office was north of the bathroom, north → east via the office would work. In 16 practice views with this same pattern, fact 1 was needed 7 times and fact 2 was needed 9 times. The model recommended 2 here. The successful scout chose 1.</div>';
+  if (key === "prep" && r.id === "331")
+    s +=
+      '<div class="info"><strong>Could Scout 2 know?</strong> Both facts are true. Only the hidden map tells which completes the route. If Scout 1 instead knew that the office was north of the bathroom, north → east via the office would work. In 16 practice views with this same pattern, fact 1 was needed 7 times and fact 2 was needed 9 times. The model recommended 2 here. The successful scout chose 1.</div>';
   if (r.route) {
     const [a, b, path, m] = r.route;
     const arrows = path
