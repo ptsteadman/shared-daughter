@@ -10,3 +10,4 @@ node_modules/
 lab/bedrock-replay.jsonl
 __pycache__/
 .ruff_cache/
+runs/k3/fit-*/

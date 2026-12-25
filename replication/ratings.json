@@ -1,0 +1,1 @@
+{"commit":[1,4,9,13,14,15,16,18,23,29,30,32,33,35],"fit":[9,13,16,18,23,32],"method":"One blinded independent AI reviewer applied the original rubric before deployment. Only local ranking is implemented. Excluded extra hard-negative, augmented, joint, partner, linear, binary or custom-feature training requirements."}
