@@ -2,8 +2,8 @@
 
 import json
 import re
-from pathlib import Path
 from html import escape
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / "docs"
@@ -70,13 +70,13 @@ def main():
             for i, n in enumerate(("1", "4", "8", "17"))
         ],
         128,
-        ["Unrestricted", "32 words blocked"],
+        ["Unrestricted", "32 characters blocked"],
     )
     raw = (ROOT / "routes/counts.txt").read_text()
     counts = {
         k: [int(a), int(b)]
         for k, a, b in re.findall(
-            r"^(\w+) \{'received': (\d+), 'correct': (\d+)", raw, re.M
+            r"^(\w+) \{'received': (\d+), 'correct': (\d+)", raw, re.MULTILINE
         )
     }
     plot(

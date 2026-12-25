@@ -1,6 +1,7 @@
 """Compact cost ledger and design artifacts for the offline dashboard."""
 
 import json
+
 from coordination.experiment import cost
 
 

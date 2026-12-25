@@ -4,7 +4,9 @@ import importlib
 import json
 import time
 from pathlib import Path
+
 import numpy as np
+
 from coordination.tasks import game
 
 
@@ -89,11 +91,11 @@ def main():
             assert callable(choose)
             elapsed = time.process_time() - t
             trials = score(choose, test, labels)
-            runs[name] = dict(
-                optimal=sum(r[2] for r in trials),
-                feasible=sum(r[1] for r in trials),
-                trials=trials,
-            )
+            runs[name] = {
+                "optimal": sum(r[2] for r in trials),
+                "feasible": sum(r[1] for r in trials),
+                "trials": trials,
+            }
             print(
                 name,
                 runs[name]["optimal"],
@@ -101,7 +103,7 @@ def main():
                 round(elapsed, 4),
                 flush=True,
             )
-        except Exception as e:
+        except (NameError, ValueError) as e:
             print(name, type(e).__name__, str(e), flush=True)
             runs[name] = {"error": str(e).strip()}
     Path("runs/design/results.json").write_text(

@@ -1,9 +1,10 @@
 """Post hoc mechanical controls. No hosted inference."""
 
 import json
-from .tasks import TASKS, game
+
+from .experiment import DIR, MODELS
 from .learner import rank
-from .experiment import MODELS, DIR
+from .tasks import TASKS, game
 
 
 def main():
