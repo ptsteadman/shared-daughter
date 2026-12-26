@@ -1,0 +1,102 @@
+{
+  "audit": {
+    "all_cross_power_orders": 201,
+    "directed_events_before_legality_checks": 200
+  },
+  "ai_sample": {
+    "rows": 23358,
+    "with_mail": 21014,
+    "eligible": 23358,
+    "positive": 304
+  },
+  "ai_dev": {
+    "rows": 23096,
+    "with_mail": 19843,
+    "eligible": 23096,
+    "positive": 200
+  },
+  "original": {
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.038744,
+      "always_no": 0.045204,
+      "four_rates": 0.039721
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.01691,
+      "always_no": 0.00866,
+      "four_rates": 0.026846
+    }
+  },
+  "original_plus_ai": {
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.04195,
+      "always_no": 0.045204,
+      "four_rates": 0.043458,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 8,
+        "mean_change": 0.003075,
+        "interval": [
+          0.0018229,
+          0.004459
+        ]
+      }
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.008727,
+      "always_no": 0.00866,
+      "four_rates": 0.008869,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 32,
+        "mean_change": -0.008222,
+        "interval": [
+          -0.0094468,
+          -0.0070709
+        ]
+      }
+    }
+  },
+  "ai_only": {
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.043788,
+      "always_no": 0.045204,
+      "four_rates": 0.04418,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 5,
+        "mean_change": 0.0047873,
+        "interval": [
+          0.0030374,
+          0.0066917
+        ]
+      }
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.008584,
+      "always_no": 0.00866,
+      "four_rates": 0.008617,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 31,
+        "mean_change": -0.0083661,
+        "interval": [
+          -0.0096398,
+          -0.0071559
+        ]
+      }
+    }
+  }
+}

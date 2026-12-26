@@ -1,0 +1,121 @@
+{
+  "source": "dipnet",
+  "extra_train": {
+    "rows": 46253,
+    "with_mail": 13656,
+    "eligible": 46253,
+    "positive": 2348
+  },
+  "new_dev": {
+    "rows": 11061,
+    "with_mail": 2861,
+    "eligible": 11061,
+    "positive": 500
+  },
+  "extra_support_with_mail": 1575,
+  "added_0": {
+    "original_dev": {
+      "n": 194,
+      "positives": 19,
+      "submitted": 0.070201,
+      "always_no": 0.097938,
+      "four_rates": 0.073481
+    },
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.038744,
+      "always_no": 0.045204,
+      "four_rates": 0.039721
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.01691,
+      "always_no": 0.00866,
+      "four_rates": 0.026846
+    }
+  },
+  "added_32": {
+    "original_dev": {
+      "n": 194,
+      "positives": 19,
+      "submitted": 0.06624,
+      "always_no": 0.097938,
+      "four_rates": 0.071587
+    },
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.038074,
+      "always_no": 0.045204,
+      "four_rates": 0.039615,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 21,
+        "mean_change": -0.0005999,
+        "interval": [
+          -0.0009929,
+          -0.0002477
+        ]
+      }
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.019045,
+      "always_no": 0.00866,
+      "four_rates": 0.035471,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 0,
+        "mean_change": 0.002152,
+        "interval": [
+          0.0018651,
+          0.0024599
+        ]
+      }
+    }
+  },
+  "added_128": {
+    "original_dev": {
+      "n": 194,
+      "positives": 19,
+      "submitted": 0.066142,
+      "always_no": 0.097938,
+      "four_rates": 0.071994
+    },
+    "new_dev": {
+      "n": 11061,
+      "positives": 500,
+      "submitted": 0.038004,
+      "always_no": 0.045204,
+      "four_rates": 0.039523,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 19,
+        "mean_change": -0.0006566,
+        "interval": [
+          -0.0010865,
+          -0.0002781
+        ]
+      }
+    },
+    "ai_dev": {
+      "n": 23096,
+      "positives": 200,
+      "submitted": 0.018524,
+      "always_no": 0.00866,
+      "four_rates": 0.035814,
+      "vs_original_fit": {
+        "games": 32,
+        "lower_error": 0,
+        "mean_change": 0.0016345,
+        "interval": [
+          0.0013027,
+          0.0019938
+        ]
+      }
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 **Can the workers choose the tool?** [All three voters approved a previous bundle](negotiation/lab/VOTE.md). Both workers predicted they would consult it. Neither did. In new preparations, tell participants they use the same model in separate sessions. Give each group 33 training games and up to 36 simulated rival decisions. Require two of three votes to adopt a bundle. First compare binding and advisory worker votes on the same proposals using subscription sessions.
 
+**Which games should teach the predictor?** [Adding 32 human games hurt forecasts in every AI game checked](negotiation/lab/ARCHIVES.md). An AI-trained constant came close to the fitted model. Before paying for games, test the contribution of correspondence on separate AI matches.
+
 ## Diplomacy first
 
 Six Kimi K3 players prepare in three isolated pairs. Each then governs one country. Play Fall, Spring and the next Fall, including retreats and the intervening winter. Players can talk privately with anyone before each movement phase, counteroffer, stay silent or betray an ally. Orders lock simultaneously. Mail arrives intact.

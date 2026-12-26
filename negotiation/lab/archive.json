@@ -1,0 +1,10 @@
+{
+  "records": 30423,
+  "no_bilateral_movement_mail": 4856,
+  "retained": 25518,
+  "bilateral_letters": 6011857,
+  "movement_phases": 466517,
+  "missing_opening": 49,
+  "original_openings": 52,
+  "member_crc": 2938549451
+}

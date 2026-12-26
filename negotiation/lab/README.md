@@ -2,7 +2,9 @@
 
 The [first Munich rehearsal](../munich/) squeezed correspondence into counts and support flags. Its one predictor gave the same answer to “Yes” and “No.” The runner allowed 30 CPU seconds, one practice example and one revision. We found no evidence that the fit timed out.
 
-**Latest check.** [The team voted 3–0 for the bundle, then skipped it four times](VOTE.md). The new runner uses 33 training games and allows 36 simulated decisions. The earlier rehearsal below used 24 games and 12 decisions.
+**New archives.** [25,518 human games and 200 AI games](ARCHIVES.md). Adding human games made support predictions worse on all 32 AI games checked.
+
+**Voting check.** [The team voted 3–0 for the bundle, then skipped it four times](VOTE.md). The new runner uses 33 training games and allows 36 simulated decisions. The earlier rehearsal below used 24 games and 12 decisions.
 
 ## Original lab
 
