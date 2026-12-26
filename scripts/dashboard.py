@@ -58,6 +58,8 @@ def extras(root):
     totals.append(["Planning replays", len(probes), sum(r["usd"] for r in probes)])
     rv = read("rendezvous/pilot/results.json")
     totals.append(["Dispatch · K3 preparation", rv["calls"], rv["usd"]])
+    live = read("rendezvous/live-pilot/summary.json")
+    totals.append(["Live dispatch · optional tools", live["calls"], live["usd"]])
     city = read("rescue/city/summary.json")
     for mode, (count, usd) in city["ledger"].items():
         totals.append(["Rescue · " + mode.replace("_", " "), count, usd])

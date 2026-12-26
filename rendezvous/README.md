@@ -1,4 +1,6 @@
-# One-byte dispatch
+# One-byte dispatch · earlier program benchmark
+
+Here Python made every decision. The [current design](LIVE.md) gives live workers optional tools. The former 24-pair expansion below is archived.
 
 [Proposal](../PROPOSAL.md) · [Pilot scores](pilot/results.json) · [Task code](game.py) · [Preparation](prepare.py) · [Scorer](run.py) · [Analysis](analyze.py)
 
@@ -59,9 +61,9 @@ python -m rendezvous.game rendezvous/fixed.py --fixture --block 1
 
 For an offline replay, copy each archived pilot directory (0, 25, 26) into a fresh runs/pending/rendezvous/ in a disposable checkout. Review source before execution. Run the validation and scoring commands below for each block without running preparation. Compare scores.json against the archive.
 
-### Paid collection after review
+### Archived collection plan
 
-Use boto3, Bedrock in Oregon, and a working session for US Kimi K3. Check prices before collection. Run blocks 1–24 sequentially. Keep one ledger per block. The alternating order gives each instruction 12 first positions. A block permits at most $0.50 estimated spend, including revision. The three pilot blocks cost $0.66 total. At those rates, 24 pairs would cost about $5.26. The $12 reservation would put cumulative estimated spend at $43.30 against the $200 ceiling. AWS billing can differ.
+Use boto3, Bedrock in Oregon, and a working session for US Kimi K3. Check prices before collection. The former plan called for blocks 1–24 in sequence. Keep one ledger per block. The alternating order gives each instruction 12 first positions. A block permits at most $0.50 estimated spend, including revision. The three pilot blocks cost $0.66 total. At those rates, 24 pairs would cost about $5.26. The $12 reservation would put cumulative estimated spend at $43.30 against the $200 ceiling. AWS billing can differ.
 
 ```sh
 b=1

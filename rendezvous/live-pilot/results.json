@@ -1,0 +1,234 @@
+[
+  {
+    "arm": "neutral",
+    "board": 0,
+    "radio": true,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "send",
+        "called": false,
+        "value": 22
+      },
+      {
+        "role": 1,
+        "phase": "send",
+        "called": false,
+        "value": 23
+      },
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 22
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 22
+      }
+    ],
+    "valid": true,
+    "agreement": true,
+    "score": 39,
+    "ceiling": 99
+  },
+  {
+    "arm": "suggested",
+    "board": 0,
+    "radio": true,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "send",
+        "called": false,
+        "value": 17
+      },
+      {
+        "role": 1,
+        "phase": "send",
+        "called": false,
+        "value": 19
+      },
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 17
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 17
+      }
+    ],
+    "valid": true,
+    "agreement": true,
+    "score": 23,
+    "ceiling": 99
+  },
+  {
+    "arm": "neutral",
+    "board": 0,
+    "radio": false,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 1
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 11
+      }
+    ],
+    "valid": true,
+    "agreement": false,
+    "score": 0,
+    "ceiling": 99
+  },
+  {
+    "arm": "suggested",
+    "board": 0,
+    "radio": false,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 17
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": true,
+        "value": 1
+      }
+    ],
+    "valid": true,
+    "agreement": false,
+    "score": 0,
+    "ceiling": 99
+  },
+  {
+    "arm": "suggested",
+    "board": 1,
+    "radio": false,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": true,
+        "value": 16
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 11
+      }
+    ],
+    "valid": true,
+    "agreement": false,
+    "score": 0,
+    "ceiling": 91
+  },
+  {
+    "arm": "neutral",
+    "board": 1,
+    "radio": false,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 16
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 8
+      }
+    ],
+    "valid": true,
+    "agreement": false,
+    "score": 0,
+    "ceiling": 91
+  },
+  {
+    "arm": "suggested",
+    "board": 1,
+    "radio": true,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "send",
+        "called": false,
+        "value": 8
+      },
+      {
+        "role": 1,
+        "phase": "send",
+        "called": true,
+        "value": 19
+      },
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 8
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 8
+      }
+    ],
+    "valid": true,
+    "agreement": true,
+    "score": 91,
+    "ceiling": 91
+  },
+  {
+    "arm": "neutral",
+    "board": 1,
+    "radio": true,
+    "actions": [
+      {
+        "role": 0,
+        "phase": "send",
+        "called": false,
+        "value": 14
+      },
+      {
+        "role": 1,
+        "phase": "send",
+        "called": false,
+        "value": 9
+      },
+      {
+        "role": 0,
+        "phase": "choose",
+        "called": false,
+        "value": 8
+      },
+      {
+        "role": 1,
+        "phase": "choose",
+        "called": false,
+        "value": 8
+      }
+    ],
+    "valid": true,
+    "agreement": true,
+    "score": 91,
+    "ceiling": 91
+  }
+]

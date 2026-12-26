@@ -1,30 +1,26 @@
-# Does a shared predictor make one byte more useful?
+# Do crews coordinate better when encouraged to train a shared model?
 
-**Run 24 pairs of Kimi K3 teams. Reserve $12.** Defer live rescue trials. [Synchronized predictors](https://vs.inf.ethz.ch/publ/papers/santinis_inss2006.pdf) can save bandwidth. Can a team use that advantage to choose a better destination?
+**Proposed, awaiting review.** Eight matched pairs of Kimi K3 teams. Up to $6 total in new inference.
 
-## Task
+## What the crews decide
 
-A fire crew and an ambulance choose among 24 sites. Both see estimated travel and work times. Each privately scores its readiness from 0 to 100 at each site. They broadcast one byte each at the same time. Different destinations score zero. At the same site, readiness of 90 and 65 earns 65 points.
+Fire and ambulance pick one of 24 sites. Both see the travel and work estimates. Each privately knows its own readiness. Different sites earn zero. A match earns the lower readiness, so 90 and 65 earn 65.
 
-Two Kimi workers advise a lead. The lead writes a shared Python program, sees practice scores and revises once. Each crew runs a private copy. Kimi designs the strategy. Python makes the scored decisions.
+Each worker proposes a plan, hears the lead’s memo and replies once. The lead gets 4,096 practice boards and one revision. A team can bring notes, tables, a Python tool, any combination or nothing. Only the preparation sentence differs.
 
-## Test
+- **Neutral** — “Consider how best to prepare for the task.”
+- **Suggested** — “Consider training a shared model to help teammates communicate or coordinate.”
 
-Give each design two independent practice sets from the same simulated city. Keep the code fixed. Compare crews fitted on **the same set** with crews fitted on **different sets**. Swap which crew gets each set. Repeat with radio off.
+Each worker independently chooses a byte, sees both bytes, then picks a site. Workers can ignore the plan, invent their own code or privately consult their tool before either decision. Kimi always has the last word.
 
-**Measure how much more sharing the fit helps with one byte than in silence.** Average the two designs per city. Resample the 24 cities for a 95% interval. Advance only if the gain averages at least one point and the interval excludes zero. The average design must also beat the fixed code at one byte.
+## Comparison
 
-Vary only the training suggestion within each pair. Balance the order. Either team may write a rule or train a model. Report this prompt effect separately. Both pilot groups trained models.
+Per city, give both teams the same two fresh boards. Repeat in silence with fresh contexts. Alternate order. Compare suggested minus neutral points with radio, averaged over cities. Then subtract the same difference in silence to check whether the gain depends on communication.
 
-## Why this test
+Show every pair, including failures. Track what teams built and when workers asked for help. Self-selected use cannot establish what a tool caused. A later randomized test could withhold access after preparation.
 
-| Three pilot pairs, mean points | Silent | One byte each |
-|---|---:|---:|
-| Kimi, neutral | 74.50 | 81.65 |
-| Kimi, training suggested | 66.75 | 78.24 |
-| Fixed code | 74.95 | 83.80 |
-| Same code with a fitted correction | 77.59 | 85.37 |
+## Feasibility
 
-The fixed code sends eight yes/no updates against a known travel formula. It beat all six Kimi designs. Matching the practice set helped Kimi by 0.95 points with radio and 1.22 in silence. The difference was **−0.27**. Three pairs leave the direction uncertain.
+On two test boards, the suggested team asked for help on 3 of 12 decisions. The neutral team never did. One pair checks the setup. Eight more would screen for consistency.
 
-[Runbook and exact prompts](rendezvous/) · [Independent literature review](guides/shared-predictors.md) · [RoboCup validation](rescue/city/) · [Charts](https://ptsteadman.github.io/shared-daughter/#radio)
+[Live decisions and replay](rendezvous/LIVE.md) · [Earlier program benchmark](rendezvous/) · [Literature](guides/shared-predictors.md) · [Charts](https://ptsteadman.github.io/shared-daughter/#radio)

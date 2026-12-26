@@ -19,11 +19,11 @@
   },
   "common": "Each owner receives only their own feature brief. Share information deliberately. Assign work to teammates as needed. Ship a single integration that satisfies both features. The evaluation suites are unavailable during development. Record commitments and later changes. Charge all preparation, coding, review, tool feedback and integration to the same team token budget.",
   "estimate": {
-    "prior_usd": 31.3,
+    "prior_usd": 31.6,
     "team_usd": 1.188,
     "block_usd": 4.752,
     "pilot_usd": 42.77,
-    "projected_usd": 74.07,
+    "projected_usd": 74.37,
     "expanded_usd": 142.56
   },
   "status": "Design only. No model requests.",

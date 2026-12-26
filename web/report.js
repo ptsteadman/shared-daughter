@@ -87,7 +87,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the 24-pair proposal ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the live team proposal ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -604,7 +604,25 @@ function radio() {
   return `<div class="eyebrow">Radio · validation</div><h1>What can two crews do with one byte?</h1>
 <p class="deck">A fire crew and an ambulance must pick the same site out of 24. Each knows how ready it is. Neither sees the other’s readiness. A good message has to change where both go.</p>
 <p><a href="${repo}PROPOSAL.md">Read the short proposal ↗</a> · <a href="${repo}guides/shared-predictors.md">Independent literature review ↗</a></p>
-<div class="cut"><h2>All six Kimi designs agreed. The fixed code picked better sites.</h2>
+<div class="cut"><h2>When could the crews ignore their tools?</h2>
+<p>In the new test, Kimi workers chose every byte and destination. The lead could leave a memo, a table, a private tool or nothing. We tried two teams on the same two boards, each with and without radio.</p>
+${table(
+  ["Preparation", "What the lead left", "Tool requests", "Radio points", "Silent points"],
+  [
+    ["Neutral", "Note and travel rule", "0 of 12 decisions", "39, 91", "0, 0"],
+    [
+      "Training suggested",
+      "Note and two fitted regressions",
+      "3 of 12 decisions",
+      "23, 91",
+      "0, 0",
+    ],
+  ],
+)}
+<p>The second lead wrote “Use the tool exactly.” On the second board, the crews sent 8 and 19. Both chose site 8 without consulting the tool. It would have decoded those bytes as site 7. The crews earned 91 points, the maximum, where the tool’s choice would have earned 43 with the same messages.</p>
+<p>The workers may have missed the one-site offset. These two boards show that the players could depart from the program. They tell us little about which strategy wins.</p>
+<p><a href="${repo}rendezvous/LIVE.md">What each worker saw and how to replay it ↗</a> · <a href="${repo}rendezvous/live-pilot/ledger.jsonl">Prompts and answers ↗</a></p></div>
+<div class="cut"><h2>Earlier test · Python made every decision</h2>
 <p>A mismatch scores zero. If both go to a site where their readiness is 90 and 65, they earn 65. Kimi K3 wrote the code in preparation. Two private Python processes then made the decisions. These are points in a synthetic game.</p>
 ${chart(
   "One byte per crew · mean points",
@@ -614,7 +632,7 @@ ${chart(
   (v) => v.toFixed(1),
   [gray, blue, "#a85822", green],
 )}
-<p>The fixed rule ranks sites by the weaker crew’s estimated readiness. Each crew uses its byte for eight yes/no updates. Did it meet the estimate at site one? Site two? Both crews update the same list.</p>
+<p>Our hand-written comparison beat all six designs on their respective boards. It ranks sites by the weaker crew’s estimated readiness. Each crew uses its byte for eight yes/no updates. Did it meet the estimate at site one? Site two? Both crews update the same list.</p>
 <div class="gridpair"><div class="panel"><h3>How the agents used one byte</h3><p>The first neutral team predicted a shared favorite. Each crew sent its readiness there, saving the bits for a site number. The suggested team sent a site number and a readiness band. Its decoder ignored the band.</p></div>
 <div class="panel"><h3>What fitting changed</h3><p>Adding a table of typical forecast errors to the fixed code earned 1.57 more points with radio and 2.65 more in silence. Better local predictions explain why a higher score alone is weak evidence for better communication.</p></div></div>
 <details><summary>See all three pairs and the preparation instructions</summary>
@@ -632,7 +650,7 @@ ${table(
 <p><b>Neutral</b> “Consider how best to prepare for the task.”</p>
 <p><b>Suggested</b> “Consider training a shared model to help teammates communicate or coordinate.”</p>
 <p><a href="${repo}rendezvous/pilot/0/ledger.jsonl">Full first pair ↗</a> · <a href="${repo}rendezvous/">Runbook and programs ↗</a></p></details>
-<h3>Does the identical fit matter?</h3><p>We gave the same program two different practice sets from one city. The crews scored 0.95 points higher when they fitted the same examples. With radio off, the gain was 1.22. Across three pairs the extra benefit with radio was −0.27. The proposed study repeats this check with 24 new pairs.</p></div>
+<h3>Does the identical fit matter?</h3><p>We gave the same program two different practice sets from one city. The crews scored 0.95 points higher when they fitted the same examples. With radio off, the gain was 1.22. Across three pairs the extra benefit with radio was −0.27. The next study lets Kimi workers choose whether to consult their tools.</p></div>
 <div class="cut"><h2>Can a real radio report change a rescue?</h2>
 <p>In a modified Montreal scenario, police find trapped civilians. A five-digit alert gives fire crews a destination to dig out and ambulances a pickup point. Both conditions send reports. The control drops them. These are scripted responders in the RoboCup Rescue simulator.</p>
 ${chart(

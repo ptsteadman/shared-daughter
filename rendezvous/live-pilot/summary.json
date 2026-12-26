@@ -1,0 +1,30 @@
+{
+  "calls": 41,
+  "usd": 0.2978547,
+  "teams": {
+    "neutral": {
+      "decisions": 12,
+      "tool_calls": 0,
+      "radio": [
+        39,
+        91
+      ],
+      "silent": [
+        0,
+        0
+      ]
+    },
+    "suggested": {
+      "decisions": 12,
+      "tool_calls": 3,
+      "radio": [
+        23,
+        91
+      ],
+      "silent": [
+        0,
+        0
+      ]
+    }
+  }
+}

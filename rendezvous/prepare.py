@@ -19,9 +19,9 @@ OUT = Path("runs/pending/rendezvous")
 CAP = 0.50
 
 
-def plan(block, submit):
+def plan(block, submit, *, brief=BRIEF, api=API, namespace="rv", hints=HINTS):
     rng = random.Random(71802 + block)
-    arms = list(HINTS)
+    arms = list(hints)
     if block % 2:
         arms.reverse()
 
@@ -29,8 +29,8 @@ def plan(block, submit):
         result = {}
         for a, key, body, tokens, effort in items:
             j = request(
-                f"rv/{block}/{a}/{key}",
-                BRIEF + " " + HINTS[a] + " " + body,
+                f"{namespace}/{block}/{a}/{key}",
+                brief + " " + hints[a] + " " + body,
                 tokens,
                 effort,
             )
@@ -87,7 +87,7 @@ def plan(block, submit):
             (
                 a,
                 "code",
-                API
+                api
                 + "\nYour plan: "
                 + memo[a, "memo"]
                 + "\nWorker replies: "

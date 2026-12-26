@@ -14,7 +14,9 @@ OUT = Path("runs/pending")
 LIMIT = 25.0
 
 
-def collect(jobs, send, folder=OUT):
+def collect(jobs, send, folder=OUT, *, limit=None):
+    if limit is None:
+        limit = LIMIT
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "ledger.jsonl").open("a+") as f:
         fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -44,7 +46,7 @@ def collect(jobs, send, folder=OUT):
                     raise ValueError("changed prompt")
                 continue
             spent = sum(q["usd"] for q in done.values())
-            if spent + reserve(job) > LIMIT:
+            if spent + reserve(job) > limit:
                 raise RuntimeError("Cost stop")
             record({"job": job, "reserved": reserve(job)})
             usage, answer, stop = send(job)

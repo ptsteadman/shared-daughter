@@ -6,7 +6,7 @@ Can agents use a small shared predictor to coordinate? We examined the public Da
 
 ## Proposed experiment
 
-[Does a shared predictor make one byte more useful?](PROPOSAL.md) · [Reproduce three pilot pairs](rendezvous/) · [Literature review](guides/shared-predictors.md)
+[Live team proposal](PROPOSAL.md) · [How workers used optional tools](rendezvous/LIVE.md) · [Earlier program benchmark](rendezvous/) · [Literature review](guides/shared-predictors.md)
 
 ## Can teammates act on what they hear?
 

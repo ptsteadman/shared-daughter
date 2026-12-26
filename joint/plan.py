@@ -15,7 +15,11 @@ DATA = ROOT / "cooper/dataset"
 PAIRS = [(1, 7), (1, 6), (2, 6)]
 PRIOR = 29.18370023 + sum(
     json.loads((OUT.parent.parent / path).read_text())["usd"]
-    for path in ("rescue/city/summary.json", "rendezvous/pilot/results.json")
+    for path in (
+        "rescue/city/summary.json",
+        "rendezvous/pilot/results.json",
+        "rendezvous/live-pilot/summary.json",
+    )
 )
 RULES = """Each owner receives only their own feature brief. Share information deliberately. Assign work to teammates as needed. Ship a single integration that satisfies both features. The evaluation suites are unavailable during development. Record commitments and later changes. Charge all preparation, coding, review, tool feedback and integration to the same team token budget."""
 
