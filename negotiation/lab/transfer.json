@@ -1,0 +1,28 @@
+{
+  "original": {
+    "n": 194,
+    "positives": 19,
+    "submitted": 0.070798,
+    "always_no": 0.097938,
+    "four_rates": 0.071892,
+    "positive_with_mail": 59
+  },
+  "expanded": {
+    "n": 194,
+    "positives": 19,
+    "submitted": 0.070201,
+    "always_no": 0.097938,
+    "four_rates": 0.073481,
+    "positive_with_mail": 248
+  },
+  "fleet_after_support": {
+    "NC": "F POR",
+    "SC": "F SPA/SC"
+  },
+  "assignment_checks": {
+    "conflicting_unit_accepted": false,
+    "reciprocal_conflict_accepted": false,
+    "opposite_coast_paired": true,
+    "unconfirmed_convoy_paired": true
+  }
+}

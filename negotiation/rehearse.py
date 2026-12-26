@@ -257,7 +257,7 @@ def match(args, api, histories, final, rows, helpers=None):
                 tools[p] = (code, state)
             context[p] = (
                 histories[p]
-                + " Lead handoff "
+                + (" Lead handoff " if helpers is None else " Preparation handoff ")
                 + (entry["memo"][:1600] if helpers is None else entry["memo"])
                 + "\nIndividual victory. Maximize your own country’s score. No obligation to the prep partner. Fall 1908. Your private tool is "
                 + ("available" if code or helpers and p in helpers else "unavailable")
@@ -465,8 +465,16 @@ def main():
     )
     parser.add_argument("--hide-focal", action="store_true")
     args = parser.parse_args()
-    api = Sessions(args.log, args.chatgpt)
     if args.handoffs:
+        from .subscription import MODEL
+
+        models = {
+            json.loads((folder / "handoff.txt").read_text()).get("model")
+            for folder in args.handoffs
+        }
+        if models != {MODEL} and models != {None}:
+            raise ValueError("Use three handoffs from the same model")
+        api = Sessions(args.log, args.chatgpt, model=models.pop())
         if args.stage != "game":
             parser.error("Use --stage game with handoffs")
         from diplomacy.engine import game as engine
@@ -486,6 +494,7 @@ def main():
         return
     if args.hide_focal:
         parser.error("--hide-focal requires --handoffs")
+    api = Sessions(args.log, args.chatgpt)
     histories, leads, drafts = prepare(api)
     if args.stage == "draft":
         return

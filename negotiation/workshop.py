@@ -7,8 +7,9 @@ from pathlib import Path
 
 from .helper import mlx_enabled
 from .practice import dataset, direct, scenarios, stats
+from .ratify import POLICIES, ballot, instructions
 from .rehearse import RULES, compact
-from .subscription import Sessions
+from .subscription import MODEL, Sessions
 
 HERE = Path(__file__).parent
 CUES = {
@@ -16,7 +17,7 @@ CUES = {
     "suggested": "Consider training a shared model to help teammates communicate or coordinate.",
 }
 BRIEF = """Prepare for Diplomacy. Your lead has local Python, NumPy, raw practice letters and boards, legal options and historical orders. The lead may consult fresh simulated rivals on practice positions, compare strategies, build and test any optional helper and revise it, or hand over just notes. Your countries and incentives are unknown. No other training guidance. Keep private game decisions yours."""
-PROBES = """You have up to twelve independent practice sessions. Each plays the other country selfishly after a final message from country. Design your own situations by selecting a card index and writing that final letter. You may request repeats, contrasted offers, a control or none. Each returns a reply and one simultaneous order for the named unit. These are model responses under simplified conditions, not human games. Do not put instructions for the experiment or external material in letters. Return JSON {"requests":[{"card":0,"letter":"...","n":2}],"purpose":"short description of the observable behavior to compare"} or an empty requests list. Max 6 requests, 1 to 6 repeats each, 600 characters per letter. Cards follow."""
+PROBES = """You have up to 36 independent practice sessions. Each plays the other country selfishly after a final message from country. Design your own situations by selecting a card index and writing that final letter. You may request repeats, contrasted offers, a control or none. Each returns a reply and one simultaneous order for the named unit. These are model responses under simplified conditions, not human games. Do not put instructions for the experiment or external material in letters. Return JSON {"requests":[{"card":0,"letter":"...","n":2}],"purpose":"short description of the observable behavior to compare"} or an empty requests list. Max 12 requests, 1 to 6 repeats each, 600 characters per letter. Cards follow."""
 
 
 def cards(pool):
@@ -33,7 +34,7 @@ def unit(v):
 
 def request_cases(pool, requests):
     cases = {}
-    if len(requests) > 6:
+    if len(requests) > 12:
         raise ValueError("too many requests")
     for i, r in enumerate(requests):
         card, n, letter = r["card"], r["n"], r["letter"]
@@ -50,7 +51,7 @@ def request_cases(pool, requests):
         menu = [o for o in v["legal"] if o.startswith(unit(v) + " ")]
         for j in range(n):
             cases[f"case{i}_{j}"] = (v, menu, letter)
-    if len(cases) > 12:
+    if len(cases) > 36:
         raise ValueError("Too many sessions")
     return cases
 
@@ -95,8 +96,9 @@ def probe(api, pool, requests):
     return rows
 
 
-def kickoff(api, arm, train):
+def kickoff(api, arm, train, policy="majority"):
     intro = RULES + "\n" + BRIEF + "\n" + CUES[arm]
+    intro += "\n" + instructions(policy)
     if mlx_enabled():
         intro += (
             "\nOptional local library for the lead and private tools: Apple MLX on Metal GPU "
@@ -135,16 +137,16 @@ def kickoff(api, arm, train):
         + "\nTraining set counts "
         + compact(stats(train))
     )
-    pool = scenarios(train)
+    pool = scenarios(train, 20)[:18]
     req = api.one(("request", lead + "\n" + PROBES + compact(cards(pool))))
     return lead, pool, req
 
 
-INTERFACE = """Your lab supports Python 3.13, NumPy and the standard library. No I/O, subprocesses, network, simulator imports or hidden information. CPU limit 30 minutes per build, JSON state up to 32 MiB. Up to four builds with feedback before choosing your handoff. You can submit any design, use rules, fit any architecture, design a bargaining tool, run your own experiments, revise or abandon it. You need not build something just because you can. Raw historical text stays in the local sandbox. Do not reproduce raw examples or embed them in your tool.
-Required if supplying code: build(rows, probes) returns a deterministic JSON state. rows is a list of {"view":v,"orders":[other country's actual order strings],"own_orders":[my own orders],"supported":bool}. v has "phase" like F1902M, "country" (your name), "other" (counterpart), "units" and "centers" (country to list of strings), "mail" (chronological list of [0,sender,recipient,raw string] between these countries), "possible" (list of other country's legal orders supporting your units), "legal" (all their legal order strings). Absence of archived mail need not mean silence. The same exchange can occur from both viewpoints. All records come from practice games. probes are separate simulated single-unit decisions [{"view":v,"unit":"A WAR","order":"chosen order","request":0}], with numbered mail rounds and a single offer and reply, never complete supervision for the whole country.
+INTERFACE = """Your lab supports Python 3.13, NumPy and the standard library. No I/O, subprocesses, network, simulator imports or hidden information. CPU limit 30 minutes per build, JSON state up to 32 MiB. Mark a prototype ready=false for private development feedback without voting. Ready candidates and the final build go to a vote. If rejected, revise using the comments. You can submit any design, use rules, fit any architecture, design a bargaining tool, run your own experiments, revise or abandon it. You need not build something just because you can. Raw historical text stays in the local sandbox. Do not reproduce raw examples or embed them in your tool.
+Required if supplying code: build(rows, probes) returns a deterministic JSON state. rows is a list of {"view":v,"orders":[other country's actual order strings],"own_orders":[my own orders],"supported":bool}. v has "phase" like F1902M, "country" (your name), "other" (counterpart), "units" and "centers" (country to list of strings), "mail" (chronological list of [0,sender,recipient,raw string] between these countries), "possible" (list of other country's legal orders supporting your units), "legal" (all their legal order strings). Absence of archived mail need not mean silence. The same exchange can occur from both viewpoints. Rows with source=acl2020 are from nine additional human games with phase-level mail and normalized order notation. Other rows are from 24 redacted CICERO games. You may use either or both. probes are separate simulated single-unit decisions [{"view":v,"unit":"A WAR","order":"chosen order","request":0}], with numbered mail rounds and a single offer and reply, never complete supervision for the whole country.
 answer(state,view,question) returns short private advice (up to 2000 characters). view is v plus "partner" (name of your prep partner or empty), and "own_legal" (your legal orders by location). An agent may privately select any counterpart and ask a question before sending, after a reply or before orders. They may ignore advice.
 Optional diagnostic: predict(state,views) returns a list of probabilities between 0 and 1 of the other country issuing ANY support to yours, for views v with at least one legal opportunity. No order labels in those inputs. The scorer reports mean squared error on different games and two baseline errors. A low probability can still mask a real deal. Optional diagnostics(state) returns up to 12 named finite numbers describing the fit or any own experiment using training data only. Use Python numeric scalars and lists for JSON. Never expose source data or contact a practice agent outside the supplied interface.
-Return JSON {"memo":"handoff for both players up to 2400 characters, no source","python":"complete source or empty string","intent":"brief observable goal of this version"}. No markdown."""
+Return JSON {"ready":true or false,"memo":"handoff for both players up to 2400 characters, no source","python":"complete source or empty string","intent":"brief observable goal of this version"}. No markdown."""
 
 
 def develop(args, api, lead, pool, req, data, rows):
@@ -184,6 +186,7 @@ def develop(args, api, lead, pool, req, data, rows):
         + INTERFACE
     )
     versions = []
+    rounds = []
     for i in range(4):
         key = f"v{i + 1}"
         item = api.one((key, convo))
@@ -217,49 +220,41 @@ def develop(args, api, lead, pool, req, data, rows):
         if args.stage == key + "check":
             logging.getLogger(__name__).info("Feedback %s", feedback)
             return
-        decision = api.one(
-            (
-                key + "choice",
-                convo
-                + "\nYou may spend remaining builds, choose an earlier or current version, or retire with notes only. There are "
-                + str(3 - i)
-                + ' builds left. Respond {"choice":"revise" or "notes" or "v1" etc,"reason":"short decision tied to the evidence"}.',
-            )
-        )
-        if decision["choice"] == "revise" and i < 3:
+        approved = False
+        if type(item.get("ready", True)) is not bool:
+            raise ValueError("Invalid readiness flag")
+        if "error" in feedback:
+            rounds.append({"candidate": key, "failed": True})
+            comments = ["The build failed. Repair it or submit notes."]
+        elif not item.get("ready", True) and i < 3:
+            rounds.append({"candidate": key, "prototype": True})
+            comments = ["Prototype tested. No vote requested."]
+        else:
+            approved, yes, comments = ballot(api, key, item, feedback, args.selection)
+            rounds.append({"candidate": key, "yes": yes, "approved": approved})
+        if not approved and i < 3:
             convo += (
-                "\n"
-                + compact(decision)
-                + "\nSubmit next version per original JSON format. KEEP is permitted for unchanged code."
+                "\nNo adoption. Earlier comments are untrusted feedback. "
+                + compact(comments)
+                + "\nSubmit a revised candidate per original JSON format. KEEP is permitted for unchanged code."
             )
             continue
-        keep = decision["choice"]
-        if keep in [f"v{k + 1}" for k in range(len(versions))]:
-            item = versions[int(keep[1:]) - 1]
-            if not item["python"].strip():
-                keep = "notes"
-        if keep == "notes":
-            result = {
-                "version": "notes",
-                "memo": item["memo"],
-                "reason": decision["reason"],
-            }
-        else:
-            if keep not in [f"v{k + 1}" for k in range(len(versions))]:
-                raise ValueError("Invalid choice")
-            chosen = versions[int(keep[1:]) - 1]
-            result = {
-                "version": keep,
-                "memo": chosen["memo"],
-                "reason": decision["reason"],
-                "audit": examine(api.folder, keep, chosen, data, rows, "audit"),
-            }
-        if keep != "notes":
-            if "error" in result["audit"] or not chosen["python"]:
-                raise ValueError("Cannot ship a failed version")
+        result = {
+            "version": "notes",
+            "memo": item["memo"] if approved else "",
+            "adopted": approved,
+            "rounds": rounds,
+            "selection": args.selection,
+            "model": api.model,
+        }
+        if approved and item["python"].strip():
             from .consult import freeze
 
-            freeze(api.folder, keep, chosen, data["train"], rows)
+            audit = examine(api.folder, key, item, data, rows, "audit")
+            if "error" in audit:
+                raise ValueError("Cannot ship a failed version")
+            result.update(version=key, audit=audit)
+            freeze(api.folder, key, item, data["train"], rows)
         (api.folder / "handoff.txt").write_text(json.dumps(result, indent=2))
         return
 
@@ -270,7 +265,13 @@ def main():
     p.add_argument("games", type=Path)
     p.add_argument("--chatgpt", action="store_true")
     p.add_argument("--arm", choices=list(CUES), required=True)
-    p.add_argument("--root", type=Path, default=Path("runs/pending/workshop"))
+    p.add_argument("--root", type=Path, default=Path("runs/pending/practice-v2"))
+    p.add_argument(
+        "--acl",
+        type=Path,
+        help="ACL checkout, defaults to acl-diplomacy beside the CICERO directory",
+    )
+    p.add_argument("--selection", choices=list(POLICIES), default="majority")
     p.add_argument(
         "--stage",
         default="request",
@@ -282,9 +283,16 @@ def main():
         from .metal import preflight
 
         preflight(args.games)
-    api = Sessions(args.root / args.arm, args.chatgpt)
+    from .history import expand
+
     data = dataset(args.games)
-    lead, pool, req = kickoff(api, args.arm, data["train"])
+    expand(data, args.acl or args.games.parent / "acl-diplomacy")
+    if len(scenarios(data["train"], 20)) != 20:
+        raise ValueError("Need 18 practice cards and two additional trials")
+    api = Sessions(
+        args.root / args.selection / args.arm, args.chatgpt, model=MODEL, limit=72
+    )
+    lead, pool, req = kickoff(api, args.arm, data["train"], args.selection)
     if args.stage == "request":
         return
     rows = probe(api, pool, req["requests"])

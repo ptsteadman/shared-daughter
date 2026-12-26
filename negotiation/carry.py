@@ -4,6 +4,7 @@ import hashlib
 import json
 
 from .consult import consult, read_bundle
+from .ratify import decision_notice
 from .records import province, supports
 from .rehearse import PAIRS, PLAYERS, RULES, compact, json_load
 
@@ -25,6 +26,7 @@ def load(folders, hide_focal=False):
             ]
             histories[p] = (
                 RULES
+                + decision_notice(result)
                 + " Your own proposal, the lead reply and your response "
                 + compact(private)
             )

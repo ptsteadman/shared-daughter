@@ -2,11 +2,13 @@
 
 The [first Munich rehearsal](../munich/) squeezed correspondence into counts and support flags. Its one predictor gave the same answer to “Yes” and “No.” The runner allowed 30 CPU seconds, one practice example and one revision. We found no evidence that the fit timed out.
 
-## What changed
+**Latest check.** [The team voted 3–0 for the bundle, then skipped it four times](VOTE.md). The new runner uses 33 training games and allows 36 simulated decisions. The earlier rehearsal below used 24 games and 12 decisions.
+
+## Original lab
 
 Both preparation conditions get the same resources. Two workers each send one proposal and one reply around a short lead message. The lead then works alone. Only one group hears “Consider training a shared model to help teammates communicate or coordinate.”
 
-| Resource | Available now |
+| Resource | Earlier rehearsal |
 |---|---|
 | Practice data | Public positions, available bilateral letters in order, legal orders, actual orders and support labels. Includes both perspectives. Missing correspondence can reflect redaction. |
 | Local compute | Python, standard library and NumPy. Up to four builds with 30 CPU minutes per build and up to 32 MiB of JSON output. No architecture menu. The rehearsal used CPU only. New runs can opt into MLX on Apple Silicon. |
@@ -76,7 +78,7 @@ Use a new workshop log root and keep the flag set for both arms through play. Le
 
 ## Reproduction
 
-Use [the local archive](../METHODS.md) and Python 3.13 with NumPy and diplomacy. Source is in [workshop.py](../workshop.py), [practice.py](../practice.py), [bench.py](../bench.py) and [consult.py](../consult.py).
+For new sessions, follow the [expanded archive setup](VOTE.md#reproduce-locally) and use Python 3.13 with NumPy and diplomacy. Source is in [workshop.py](../workshop.py), [practice.py](../practice.py), [bench.py](../bench.py) and [consult.py](../consult.py).
 
 ```sh
 python -m unittest negotiation.test_workshop negotiation.test_rehearsal
@@ -85,8 +87,8 @@ python -m negotiation.workshop "$GAMES" --arm free --stage request --chatgpt
 python -m negotiation.workshop "$GAMES" --arm free --stage v1 --chatgpt
 ```
 
-The two opt-in commands consume ChatGPT subscription allowance. Repeat with arm suggested. The default log root is runs/pending/workshop. A separate folder per arm stores local prompts and replies. Without the flag, missing turns stop collection. Inspect each Python source before staging an exact copy as v1.py, v2.py and so on inside that arm’s folder. For KEEP, stage the prior approved source. Never stage unsafe code. No file is needed for an empty program.
+The two opt-in commands consume ChatGPT subscription allowance. Repeat with arm suggested. The default log root is runs/pending/practice-v2/majority. Use --selection lead for the advisory-ballot comparison. New preparation runs allow up to 72 subscription calls per group including optional tryouts. A separate folder per arm stores local prompts and replies. Without the flag, missing turns stop collection. Inspect each Python source before staging an exact copy as v1.py, v2.py and so on inside that arm’s folder. For KEEP, stage the prior approved source. Never stage unsafe code. No file is needed for an empty program.
 
-Advance one stage at a time through v2, v3, v4 and finish, stopping when handoff.txt appears. Each new build is returned for review before execution. The optional tryout stage gives each worker another practice position and a choice to ask for advice. The offline audit command `python -m negotiation.lab_audit "$GAMES"` works with completed local logs and staged programs on macOS. The scenarios and tryouts are confined to preparation. The earlier Munich runner still reproduces the old protocol.
+Advance one stage at a time through v2, v3, v4 and finish, stopping when handoff.txt appears. Each new build is returned for review before execution. The optional tryout stage gives each worker another practice position and a choice to ask for advice. For the original logs in runs/pending/workshop the offline audit command `python -m negotiation.lab_audit "$GAMES"` works with completed local logs and staged programs on macOS. The scenarios and tryouts are confined to preparation. The earlier Munich runner still reproduces the old protocol.
 
 The respond stage continues the tryout through one rival reply and another private decision. For the six-player rehearsal, pass three distinct completed folders to `negotiation.rehearse` with `--handoffs` and a fresh log folder. Players may consult privately before either round of mail or before orders. The `--hide-focal` switch withholds the first pair’s executable while retaining its notes. We tested the adapter with fixtures only. Before a controlled study, match the extra consultation turns with equivalent private thinking turns in the memo condition.

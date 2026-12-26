@@ -109,7 +109,7 @@ def direct(v):
             return m
 
 
-def scenarios(rows):
+def scenarios(rows, count=6):
     """Choose practice views by legal opportunities only. No outcomes or archive mail."""
     pool = []
     used = set()
@@ -123,6 +123,6 @@ def scenarios(rows):
             continue
         used.add(move.split()[-1])
         pool.append({**v, "mail": []})
-        if len(pool) == 6:
+        if len(pool) == count:
             break
     return pool

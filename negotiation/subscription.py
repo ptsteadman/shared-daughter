@@ -12,6 +12,16 @@ from tempfile import TemporaryDirectory
 
 log = logging.getLogger(__name__)
 LIMIT = 60
+MODEL = "gpt-6.3-astra"
+
+
+def identity(model):
+    return (
+        f"All preparation leads, workers, simulated rivals and players in this experiment use the same model ({model}) "
+        "in separate sessions. You have separate private histories and no shared live memory. Historical players may differ.\n"
+    )
+
+
 FLAGS = [
     "--ephemeral",
     "--ignore-user-config",
@@ -88,7 +98,10 @@ def parse(stdout):
 
 
 class Sessions:
-    def __init__(self, folder, live=False):
+    def __init__(self, folder, live=False, *, model=None, limit=LIMIT):
+        self.model = model
+        self.limit = limit
+        self.header = HEADER + (identity(model) if model else "")
         self.folder = Path(folder)
         self.folder.mkdir(parents=True, exist_ok=True, mode=0o700)
         self.live = live
@@ -100,7 +113,7 @@ class Sessions:
     def one(self, item):
         key, prompt = item
         path = self.folder / (key + ".json")
-        prompt = HEADER + prompt
+        prompt = self.header + prompt
         if not path.exists():
             if not self.live:
                 raise RuntimeError("Missing cached turn " + key)
@@ -109,15 +122,18 @@ class Sessions:
             with (self.folder / "calls.txt").open("a+") as handle:
                 fcntl.flock(handle, fcntl.LOCK_EX)
                 handle.seek(0)
-                if len(handle.readlines()) >= LIMIT:
+                if len(handle.readlines()) >= self.limit:
                     raise ValueError("Subscription rehearsal cap")
                 handle.write(f"{key} {digest}\n")
-            result = run(["exec", *FLAGS, "-"], input=prompt)
+            model_args = ["--model", self.model] if self.model else []
+            result = run(["exec", *FLAGS, *model_args, "-"], input=prompt)
             if result.returncode:
                 raise RuntimeError(
                     "Codex failed for " + key + " " + result.stderr[-260:]
                 )
             record = parse(result.stdout)
+            if self.model:
+                record["requested_model"] = self.model
             with path.open("x") as handle:
                 json.dump({"prompt": prompt, **record}, handle)
             log.info("completed %s", key)
@@ -131,7 +147,7 @@ class Sessions:
         used = len(ledger.read_text().splitlines()) if ledger.exists() else 0
         if (
             used + sum(not (self.folder / (k + ".json")).exists() for k in prompts)
-            > LIMIT
+            > self.limit
         ):
             raise ValueError("Subscription rehearsal cap")
         with ThreadPoolExecutor(max_workers=3) as pool:

@@ -1,0 +1,70 @@
+{
+  "original": {
+    "rows": 1824,
+    "with_mail": 964,
+    "eligible": 1253,
+    "positive": 63
+  },
+  "extra": [
+    {
+      "rows": 594,
+      "with_mail": 356,
+      "eligible": 399,
+      "positive": 38
+    },
+    {
+      "rows": 642,
+      "with_mail": 322,
+      "eligible": 461,
+      "positive": 27
+    },
+    {
+      "rows": 636,
+      "with_mail": 312,
+      "eligible": 446,
+      "positive": 28
+    },
+    {
+      "rows": 542,
+      "with_mail": 142,
+      "eligible": 390,
+      "positive": 18
+    },
+    {
+      "rows": 552,
+      "with_mail": 208,
+      "eligible": 403,
+      "positive": 15
+    },
+    {
+      "rows": 730,
+      "with_mail": 278,
+      "eligible": 498,
+      "positive": 40
+    },
+    {
+      "rows": 530,
+      "with_mail": 282,
+      "eligible": 370,
+      "positive": 22
+    },
+    {
+      "rows": 438,
+      "with_mail": 218,
+      "eligible": 312,
+      "positive": 22
+    },
+    {
+      "rows": 496,
+      "with_mail": 248,
+      "eligible": 395,
+      "positive": 31
+    }
+  ],
+  "combined": {
+    "rows": 6984,
+    "with_mail": 3330,
+    "eligible": 4927,
+    "positive": 304
+  }
+}

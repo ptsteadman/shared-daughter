@@ -7,8 +7,8 @@ from pathlib import Path
 from .bench import ask, fit, private_view
 from .helper import mlx_enabled, reviewed
 from .practice import scenarios
+from .ratify import decision_notice
 from .rehearse import compact, json_load
-from .subscription import HEADER
 
 
 def consult(code, state, view, question):
@@ -63,8 +63,7 @@ def tryout(api, train, req):
     code = source.read_text()
     if hashlib.sha256(code.encode()).hexdigest() != bundle["digest"]:
         raise ValueError("Helper differs from reviewed fit")
-    used = {r["card"] for r in req["requests"]}
-    pool = [v for i, v in enumerate(scenarios(train)) if i not in used]
+    pool = scenarios(train, 20)[18:]
     if len(pool) < 2:
         raise ValueError("Select additional unprobed practice boards first")
     ctx = {}
@@ -74,7 +73,8 @@ def tryout(api, train, req):
             for k in (f"idea{j}", "plan", f"comment{j}")
         ]
         ctx[str(j)] = (
-            "You are the country named country in the practice view. Negotiate a self-interested move for your country in a single Fall or Spring of Diplomacy. You can ask the other country for support, propose anything else or stay silent. Your prep history, handoff and private view without old mail "
+            decision_notice(result)
+            + "You are the country named country in the practice view. Negotiate a self-interested move for your country in a single Fall or Spring of Diplomacy. You can ask the other country for support, propose anything else or stay silent. Your prep history, handoff and private view without old mail "
             + compact([own, result["memo"], private_view(v)])
         )
     form = ' You may send your opening letter directly or privately ask the optional helper one question first. Return JSON {"question":"","letter":"..."} with an empty question to skip the helper. Use empty strings for silence.'
@@ -102,8 +102,7 @@ def respond(api, train, req):
     code = (folder / (bundle["version"] + ".py")).read_text()
     if hashlib.sha256(code.encode()).hexdigest() != bundle["digest"]:
         raise ValueError("Changed code")
-    used = {r["card"] for r in req["requests"]}
-    pool = [v for i, v in enumerate(scenarios(train)) if i not in used]
+    pool = scenarios(train, 20)[18:]
     briefs, letters = {}, {}
     for j, v in enumerate(pool[:2], 1):
         key = f"send{j}" if (folder / f"send{j}.json").exists() else f"try{j}"
@@ -139,7 +138,7 @@ def respond(api, train, req):
         contexts[j] = (
             json_load(folder, f"try{j}")["prompt"]
             .split(" You may send your opening letter directly")[0]
-            .removeprefix(HEADER)
+            .removeprefix(api.header)
             + " You sent the first letter and received a reply. No more mail. "
             + compact(view["mail"])
         )

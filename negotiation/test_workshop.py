@@ -69,9 +69,11 @@ class Lab(unittest.TestCase):
     def test_limits(self):
         req = {"card": 0, "letter": "offer", "n": 6}
         self.assertEqual(len(request_cases([fixture()], [req, req])), 12)
+        self.assertEqual(len(request_cases([fixture()], [req] * 6)), 36)
         self.assertFalse(request_cases([fixture()], []))
         for items in [
-            [req] * 3,
+            [req] * 7,
+            [dict(req, n=1)] * 13,
             [dict(req, n=0)],
             [dict(req, card=-1)],
             [dict(req, letter="x" * 601)],

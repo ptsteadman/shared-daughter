@@ -1,6 +1,8 @@
 # Does a shared tool help more when partners win together?
 
-**Hold Bedrock.** In the [ChatGPT rehearsal with a Claude judge check](negotiation/munich/), six players negotiated a consequential deal. The only lead to train a predictor discarded it. In the [expanded preparation trial](negotiation/lab/), the predictor improved but the lead withheld its estimates. Workers skipped the optional helper at all four practice decisions. Proceed only if players can negotiate, use their own tools and submit legal orders. Review one complete board ($34 more) before expanding. The old $158 estimate needs updating for the extra practice sessions and builds. Keep the $200 cumulative stop.
+**Hold Bedrock.** In the [ChatGPT rehearsal with a Claude judge check](negotiation/munich/), six players negotiated a consequential deal. The only lead to train a predictor discarded it. In the [expanded preparation trial](negotiation/lab/), the predictor improved but the lead withheld its estimates. Workers skipped the optional helper at all four practice decisions. Proceed only if players can negotiate, use their own tools and submit legal orders. Reprice before running even one board. The earlier estimates excluded the expanded practice budget. Keep the $200 cumulative stop.
+
+**Can the workers choose the tool?** [All three voters approved a previous bundle](negotiation/lab/VOTE.md). Both workers predicted they would consult it. Neither did. In new preparations, tell participants they use the same model in separate sessions. Give each group 33 training games and up to 36 simulated rival decisions. Require two of three votes to adopt a bundle. First compare binding and advisory worker votes on the same proposals using subscription sessions.
 
 ## Diplomacy first
 

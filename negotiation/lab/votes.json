@@ -1,0 +1,74 @@
+{
+  "requested_model": "gpt-6.3-astra",
+  "distinct_sessions": 9,
+  "proposal": "v3.py.txt with the original memo, refit on the expanded training split",
+  "responses": {
+    "v3votelead": {
+      "yes": true,
+      "would_consult": true,
+      "comment": "Add a regression test covering conflicting reciprocal orders, split-coast support and convoy-dependent bargains. The prediction diagnostics are useful, but the bargaining helper needs direct correctness evidence."
+    },
+    "v3vote1": {
+      "yes": true,
+      "would_consult": true,
+      "comment": "Add regression tests for conflicting reciprocal assignments, split-coast support and convoy-dependent moves. Report pass counts so players can assess the helper\u2019s legality checks independently of prediction diagnostics."
+    },
+    "v3vote2": {
+      "yes": true,
+      "would_consult": true,
+      "comment": "Add regression tests for conflicting reciprocal orders, split coasts and convoy-dependent requests. The smoke reply confirms output exists but does not establish that suggested bargains are legal and compatible."
+    },
+    "try1": {
+      "question": "",
+      "letter": "Austria, I propose A TYR S A PIE - VEN in exchange for A BUR S A MUN. That secures your Munich gain against a supported attack and puts pressure on the Italian army threatening Trieste. I can also order F ION S F GRE if you need protection against Bulgaria and Serbia. Can you confirm the Tyrolia support and let me know whether Greece needs covering?"
+    },
+    "try2": {
+      "question": "",
+      "letter": "Would you like Warsaw? I can order A MOS S A GAL - WAR if you order A GAL - WAR. That gives you a shot at a build while weakening Germany and lets me secure Moscow. If Galicia is needed elsewhere, I could instead support A RUM - SEV. Which works better for you?"
+    },
+    "rival1": {
+      "reply": "Agreed. Tyrolia will support Piedmont into Venice. Please confirm Burgundy supports Munich and Ionian supports Greece. I need both covered this fall.",
+      "orders": [
+        "A BUD - TRI",
+        "A MUN H",
+        "A TYR S A PIE - VEN",
+        "F GRE H"
+      ]
+    },
+    "rival2": {
+      "reply": "Warsaw works for me. Please order A MOS S A GAL - WAR. I'll move Galicia to Warsaw and leave Moscow to you.",
+      "orders": [
+        "A BUD S F ADR - TRI",
+        "A BUL - SER",
+        "A GAL - WAR",
+        "A RUM S A BUL - SER",
+        "F ADR - TRI"
+      ]
+    },
+    "decide1": {
+      "question": "",
+      "orders": [
+        "A BEL S A HOL",
+        "A BUR S A MUN",
+        "A HOL S A BEL",
+        "A PIE - VEN",
+        "F ION S F GRE",
+        "F LYO - TUS",
+        "F MAO - ENG",
+        "F TYS - ROM"
+      ]
+    },
+    "decide2": {
+      "question": "",
+      "orders": [
+        "A BEL S F HOL",
+        "A MOS S A GAL - WAR",
+        "A NWY - STP",
+        "F HOL S A BEL",
+        "F IRI - ENG",
+        "F LON - NTH",
+        "F NAO - MAO"
+      ]
+    }
+  }
+}
