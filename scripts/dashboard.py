@@ -56,6 +56,11 @@ def extras(root):
         totals.append([title, len(calls), sum(calls)])
     probes = [read(p) for p in sorted((root / "runs/planning-probe").glob("*.json"))]
     totals.append(["Planning replays", len(probes), sum(r["usd"] for r in probes)])
+    rv = read("rendezvous/pilot/results.json")
+    totals.append(["Dispatch · K3 preparation", rv["calls"], rv["usd"]])
+    city = read("rescue/city/summary.json")
+    for mode, (count, usd) in city["ledger"].items():
+        totals.append(["Rescue · " + mode.replace("_", " "), count, usd])
     return {
         "latest": replication(root, totals),
         "totals": totals,
@@ -97,6 +102,9 @@ def replication(root, totals):
     return {
         "studies": studies,
         "comparison": json.loads((directory / "comparison.json").read_text()),
+        "dispatch": json.loads((root / "rendezvous/pilot/results.json").read_text()),
+        "city": json.loads((root / "rescue/city/summary.json").read_text()),
+        "handoff": json.loads((root / "rescue/city/handoff_results.json").read_text()),
         "radio": [
             json.loads(s)
             for s in (root / "rescue/deliveries.jsonl").read_text().splitlines()

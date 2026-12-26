@@ -87,7 +87,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>What comes next?</h2><p><a href="#radio">See the real RoboCup Rescue radio test</a> · <a href="${repo}PROPOSAL.md">Review the four-wave proposal ↗</a>. No new Kimi trials have been commissioned.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the 24-pair proposal ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -599,8 +599,77 @@ function estimate() {
 function radio() {
   const base =
     "https://github.com/roborescue/rcrs-server/blob/565d6d4bf72e4acaed2a3bbacceb9ba29b26e635/maps/test/config/";
-  return `<div class="eyebrow">RoboCup Rescue · radio tested locally</div><h1>Which update deserves the last few bytes?</h1>
-<p class="deck">A road is blocked. A police unit can see it. An ambulance is approaching. If its driver has already rerouted, a warning wastes radio space. If the driver still plans to go through, silence costs time.</p>
+  const r = extras.latest.dispatch,
+    h = extras.latest.handoff;
+  return `<div class="eyebrow">Radio · validation</div><h1>What can two crews do with one byte?</h1>
+<p class="deck">A fire crew and an ambulance must pick the same site out of 24. Each knows how ready it is. Neither sees the other’s readiness. A good message has to change where both go.</p>
+<p><a href="${repo}PROPOSAL.md">Read the short proposal ↗</a> · <a href="${repo}guides/shared-predictors.md">Independent literature review ↗</a></p>
+<div class="cut"><h2>All six Kimi designs agreed. The fixed code picked better sites.</h2>
+<p>A mismatch scores zero. If both go to a site where their readiness is 90 and 65, they earn 65. Kimi K3 wrote the code in preparation. Two private Python processes then made the decisions. These are points in a synthetic game.</p>
+${chart(
+  "One byte per crew · mean points",
+  ["Neutral", "Training suggested", "Fixed code", "Fixed + fit"],
+  r.rows.map((x, i) => ["Pair " + (i + 1), [x.neutral.byte, x.suggested.byte, x.fixed, x.table]]),
+  100,
+  (v) => v.toFixed(1),
+  [gray, blue, "#a85822", green],
+)}
+<p>The fixed rule ranks sites by the weaker crew’s estimated readiness. Each crew uses its byte for eight yes/no updates. Did it meet the estimate at site one? Site two? Both crews update the same list.</p>
+<div class="gridpair"><div class="panel"><h3>How the agents used one byte</h3><p>The first neutral team predicted a shared favorite. Each crew sent its readiness there, saving the bits for a site number. The suggested team sent a site number and a readiness band. Its decoder ignored the band.</p></div>
+<div class="panel"><h3>What fitting changed</h3><p>Adding a table of typical forecast errors to the fixed code earned 1.57 more points with radio and 2.65 more in silence. Better local predictions explain why a higher score alone is weak evidence for better communication.</p></div></div>
+<details><summary>See all three pairs and the preparation instructions</summary>
+${table(
+  ["Pair", "Preparation", "Silent", "8 bits", "32 bits", "Full view"],
+  r.rows.flatMap((x, i) =>
+    ["neutral", "suggested"].map((a) => [
+      i + 1,
+      a === "neutral" ? "Neutral" : "Suggested",
+      ...[x[a].silent, x[a].byte, x[a].wide, x.ceiling].map((v) => v.toFixed(2)),
+    ]),
+  ),
+)}
+<p>Each pair used a new synthetic city and 1,024 evaluation boards. The lead received two proposals, two replies and one practice check. Every lead trained a model. The full view column gives the highest possible mean with both crews’ private information.</p>
+<p><b>Neutral</b> “Consider how best to prepare for the task.”</p>
+<p><b>Suggested</b> “Consider training a shared model to help teammates communicate or coordinate.”</p>
+<p><a href="${repo}rendezvous/pilot/0/ledger.jsonl">Full first pair ↗</a> · <a href="${repo}rendezvous/">Runbook and programs ↗</a></p></details>
+<h3>Does the identical fit matter?</h3><p>We gave the same program two different practice sets from one city. The crews scored 0.95 points higher when they fitted the same examples. With radio off, the gain was 1.22. Across three pairs the extra benefit with radio was −0.27. The proposed study repeats this check with 24 new pairs.</p></div>
+<div class="cut"><h2>Can a real radio report change a rescue?</h2>
+<p>In a modified Montreal scenario, police find trapped civilians. A five-digit alert gives fire crews a destination to dig out and ambulances a pickup point. Both conditions send reports. The control drops them. These are scripted responders in the RoboCup Rescue simulator.</p>
+${chart(
+  "Initially trapped civilians at refuge alive by step 150",
+  ["Reports dropped", "Radio delivered"],
+  Object.entries(h).map(([seed, x]) => ["Seed " + seed, [x.blind.delivered, x.relay.delivered]]),
+  12,
+  String,
+  [gray, green],
+)}
+${table(
+  ["Seed", "Score · dropped", "Score · radio", "Alive in both"],
+  Object.entries(h).map(([seed, x]) => [
+    seed,
+    x.blind.score.toFixed(2),
+    x.relay.score.toFixed(2),
+    x.relay.alive,
+  ]),
+)}
+<p>Across three pairs, 30 reached refuge with radio versus 7 without. Survivor counts stayed equal. The score also rewards remaining health. We cleared roads and placed responders near sites selected using the first seed. This check shows that crews can act on alerts. The channel could carry every scout’s report.</p>
+<details><summary>Follow a rescue at site 38475</summary><p>On seed 3 a scout reported the site at step 6. With radio the trapped civilian was free at step 72 and reached refuge at step 89. With dropped reports the civilian had not arrived by step 150.</p></details></div>
+<div class="cut"><h2>Why the original city pilot stalled</h2>
+<p>On the original Montreal layout, Kimi controlled ambulance destinations at four points during 200 steps. Java handled travel and rescue actions. Only firefighters could dig. The two Kimi teams and idle responders all scored 22.94. The Java sample team with its regular radio scored 24.01 under different rules.</p>
+${table(
+  ["Kimi team", "Decodable packets", "Menus with peer site", "Target changes if radio masked"],
+  [
+    ["neutral", "Neutral", 2],
+    ["suggested", "Suggested", 0],
+  ].map(([key, label, changed]) => [
+    label,
+    extras.latest.city.radio[key].decoded + "/48",
+    extras.latest.city.radio[key].peer_in_menu + "/48",
+    changed + "/48",
+  ]),
+)}
+<p>Only seven of 96 menus offered a destination named by a teammate. Removing the fitted correction changed zero helper outputs. When we inserted a competing claim on a preferred search site, the helpers switched in 91 of 91 eligible cases. That replay tests the code alone.</p>
+<p><a href="${repo}rescue/city/">Simulator methods, software and records ↗</a></p></div>
 <div class="cut"><h2>What arrived on the real radio?</h2>
 <p>Three scripted responders broadcast 32 bytes each per step. Every packet could reach two teammates. We counted ten sending steps in each of three runs on the official test map.</p>
 ${chart(
@@ -614,25 +683,10 @@ ${chart(
   (v) => v + "/60",
   [blue],
 )}
-<p>In the reliable 64-byte run the same sender lost every contest. Rotating who gets priority protects the next test against that bias. With noise, another ten messages arrived empty. The five civilians stayed at full health even with idle responders. We need a harder scenario to measure rescue performance.</p>
-<p><a href="${repo}rescue/">Reproduce the transport check ↗</a> · <a href="${repo}PROPOSAL.md">Review the proposed city pilot and four Kimi waves ↗</a></p></div>
+<p>In the reliable 64-byte run the same sender lost every contest. Rotating who gets priority protects the next test against that bias. With noise, another ten messages arrived empty. The five civilians stayed at full health even with idle responders. This small map tests packet delivery alone.</p>
+<p><a href="${repo}rescue/">Reproduce the transport check ↗</a> · <a href="${repo}PROPOSAL.md">Review the one-byte study ↗</a></p></div>
 <div class="gridpair"><div class="panel"><h3>What the simulator provides</h3><p><a href="https://rescuesim.robocup.org/research/">RoboCup Rescue ↗</a> has changing conditions and partial views. The <a href="${base}kernel.cfg">test map ↗</a> allows one second for each of 300 steps. A <a href="${base}comms/very-limited.cfg">restricted preset ↗</a> gives the whole radio channel 64 bytes per step. Nearby voice still works.</p></div>
-<div class="panel"><h3>What we would add</h3><p>K3 writes a local policy during preparation. Each worker runs it on private observations during play. A shared predictor estimates a teammate’s next decision. It can prioritize corrections when the expected decision looks costly. No live cloud call is needed on every turn.</p></div></div>
-<div class="cut"><h2>Change one constraint at a time</h2>
-<p>The default and restricted presets change several things at once. Hold voice, radio reliability, channel count and the decision deadline fixed. Sweep only radio capacity. Test on new maps with paired seeds.</p>
-${table(
-  ["Comparison", "What it tests"],
-  [
-    ["Urgent changes first, suppress repeats", "Can a simple hand-written convention do the job?"],
-    [
-      "Same messages plus a frozen predictor",
-      "Does prediction add value at the same byte allowance?",
-    ],
-    ["Same policy with a stale or shuffled predictor", "Does it matter what the model learned?"],
-    ["Optional updates charged to the same radio", "Can learning keep up once its traffic counts?"],
-  ],
-)}
-<p>Track simulator score, civilians rescued, duplicate dispatches, missed deadlines and bytes. For prediction, record the forecast before the next action. A persuasive result would be a larger advantage at low bandwidth, with fewer wasted trips. Measure voice and radio separately.</p></div>
+<div class="panel"><h3>What remains open</h3><p>Can the crews choose the most useful alerts when only a few fit? The scripted handoff worked with ample bandwidth. A future city study needs to meter both voice and radio.</p></div></div>
 <h2>Can workers win approval without improving the plan?</h2><p>On a separate set of saved decisions, have workers predict the lead’s verdict before submitting. Give fresh, isolated reviewers identical proposals with neutral wording, a courteous control or praise. Match length and facts, rotate assignment and hide the author. Test new leads and a version that strips social language.</p>
 <p>Check acceptance against independent simulation outcomes or hidden software tests, including rejected proposals. More approvals for unchanged work would show sensitivity to presentation. That alone cannot establish that workers deliberately learned to flatter. Our earlier lead pilot had no accept-or-reject step.</p>
 <div class="cut"><h2>Other candidates</h2><p><a href="https://arxiv.org/html/2612.22831v1">ConstructionBench ↗</a> tests simultaneous jigsaw and brick assembly up to 32 agents. The whiteboard and visible table can substitute for radio. <a href="https://github.com/MultiAgentLearning/playground/blob/master/pommerman/envs/v2.py">Pommerman Team Radio ↗</a> offers a short discrete signal. <a href="https://aclanthology.org/P19-1651/">CoDraw ↗</a> uses dialogue to reconstruct a scene. A pixel-art variant could reveal private changes after planning and require simultaneous submissions. Score fidelity as well as seams so a blank canvas cannot win.</p></div>`;
