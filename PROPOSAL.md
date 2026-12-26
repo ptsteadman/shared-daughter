@@ -2,6 +2,8 @@
 
 **Proposed, awaiting review.** Eight matched pairs of Kimi K3 teams. Up to $6 total in new inference.
 
+[Alternative for review: Diplomacy](negotiation/) · [Literature and two offline comparisons](negotiation/REVIEW.md). The negotiation pilot has a separate design and no approved budget.
+
 ## What the crews decide
 
 Fire and ambulance pick one of 24 sites. Both see the travel and work estimates. Each privately knows its own readiness. Different sites earn zero. A match earns the lower readiness, so 90 and 65 earn 65.

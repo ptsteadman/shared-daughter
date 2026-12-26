@@ -1,0 +1,62 @@
+{
+  "games": 40,
+  "eligible": 1027,
+  "orders": 48,
+  "with_cue": [
+    43,
+    235
+  ],
+  "without_cue": [
+    5,
+    792
+  ],
+  "no_cue_but_chat": [
+    2,
+    374
+  ],
+  "adjudication": {
+    "outside_legal": 0,
+    "verified": 48,
+    "missing_orders": 66,
+    "changes_focus_units": 13
+  },
+  "brier": {
+    "four_rates": 0.040518686652272234,
+    "public": 0.044394148197692496,
+    "volume": 0.044211379002828406,
+    "words": 0.04221749561919261,
+    "network": 0.04133476814716861
+  },
+  "public_to_words": {
+    "reduction": 0.0021766525784998854,
+    "central_95": [
+      -0.002452807257679684,
+      0.006851513318036881
+    ],
+    "games_better": 29
+  },
+  "volume_to_words": {
+    "reduction": 0.0019938833836357977,
+    "central_95": [
+      -0.002404798129607365,
+      0.006265863566323166
+    ],
+    "games_better": 23
+  },
+  "rates_to_neural": {
+    "reduction": -0.0008160814948963794,
+    "central_95": [
+      -0.0023283701969054153,
+      0.0005874282724731382
+    ],
+    "games_better": 21
+  },
+  "words_to_neural": {
+    "reduction": 0.0008827274720239943,
+    "central_95": [
+      -0.00038365762957251383,
+      0.0022857258532874673
+    ],
+    "games_better": 24
+  }
+}

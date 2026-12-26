@@ -1409,7 +1409,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the live team proposal ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the live team proposal ↗</a> · <a href="${repo}negotiation/README.md">Explore Diplomacy ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -1944,6 +1944,29 @@ ${table(
 <p>The second lead wrote “Use the tool exactly.” On the second board, the crews sent 8 and 19. Both chose site 8 without consulting the tool. It would have decoded those bytes as site 7. The crews earned 91 points, the maximum, where the tool’s choice would have earned 43 with the same messages.</p>
 <p>The workers may have missed the one-site offset. These two boards show that the players could depart from the program. They tell us little about which strategy wins.</p>
 <p><a href="${repo}rendezvous/LIVE.md">What each worker saw and how to replay it ↗</a> · <a href="${repo}rendezvous/live-pilot/ledger.jsonl">Prompts and answers ↗</a></p></div>
+<div class="cut"><h2>What transfers to another city?</h2>
+<p>In 24 synthetic cities we used the same hand-written protocol and changed just the forecast. The table learned from local practice won with radio in all 24 cities. A table from another city lost in all 24. The local advantage was larger in silence.</p>
+${table(
+  ["Forecast", "Silent", "One byte each"],
+  [
+    ["Hand-written formula", "73.98", "83.07"],
+    ["Local correction", "77.32", "84.99"],
+    ["Imported correction", "71.58", "81.14"],
+  ],
+)}
+<p>Each city has its own random delays. This checks adaptation to local conditions. The comparisons below used different samples.</p>
+<h2>Could a teammate predict a rival’s next move?</h2>
+<p>In <a href="https://github.com/facebookresearch/diplomacy_cicero/tree/main/data/cicero_redacted_games">40 redacted CICERO games ↗</a>, we looked for turns when another player could support CICERO. A mention of “support” could be a request or a refusal. It was still informative.</p>
+${table(
+  ["Conversation", "Support issued", "Rate"],
+  [
+    ["Either side mentioned support", "43 / 235", "18.3%"],
+    ["No mention, including silence", "5 / 792", "0.6%"],
+  ],
+)}
+<p>A four-entry table predicted support about as well as a small neural net. Only 48 cases had a support order. In 13, withdrawing a single order changed the immediate position of CICERO’s units.</p>
+<p>In the proposed game two teammates govern one country and negotiate separately with rivals. Can they tell which offers matter? The engine checks tactical outcomes. A blind judge would rate coordination separately. No Kimi Diplomacy games have run.</p>
+<p><a href="${repo}negotiation/README.md">Worked position and proposal ↗</a> · <a href="${repo}negotiation/REVIEW.md">Literature ↗</a> · <a href="${repo}negotiation/METHODS.md">Offline methods ↗</a></p></div>
 <div class="cut"><h2>Earlier test · Python made every decision</h2>
 <p>A mismatch scores zero. If both go to a site where their readiness is 90 and 65, they earn 65. Kimi K3 wrote the code in preparation. Two private Python processes then made the decisions. These are points in a synthetic game.</p>
 ${chart(

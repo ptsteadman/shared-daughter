@@ -1,0 +1,26 @@
+{
+  "fall_phases": 324,
+  "eligible": 322,
+  "games": 40,
+  "reciprocal": 95,
+  "reciprocal_games": 37,
+  "example_open_centers": [
+    "game_433920_RUSSIA_EI.json",
+    "F1905M",
+    {
+      "powers": [
+        "GERMANY",
+        "ITALY",
+        "FRANCE"
+      ],
+      "orders": [
+        "A BUR - MAR",
+        "A PIE S A BUR - MAR",
+        "A GAS - MAR",
+        "F LYO - SPA/SC",
+        "F MAO S F LYO - SPA",
+        "F POR - SPA/NC"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "cities": 24,
+  "means_silent_radio": {
+    "fixed": [
+      73.98295084635417,
+      83.0684814453125
+    ],
+    "local": [
+      77.32307942708333,
+      84.9873046875
+    ],
+    "transferred": [
+      71.58247884114583,
+      81.13972981770833
+    ]
+  },
+  "cities_local_beats_fixed_radio": 24,
+  "cities_transfer_beats_fixed_radio": 0
+}

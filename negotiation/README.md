@@ -1,0 +1,38 @@
+# Would diplomats use a model they built together?
+
+**Recommendation.** Try short negotiations before full games. Give two Kimi players joint responsibility for one country. Each negotiates privately with a different rival and controls part of the same army. What does a teammate need to hear before orders close?
+
+[Evidence and literature](REVIEW.md) · [Original dispatch proposal](../PROPOSAL.md) · [Offline checks](METHODS.md)
+
+## One position
+
+In [Fall 1905](https://github.com/facebookresearch/diplomacy_cicero/blob/main/data/cicero_redacted_games/game_433920_RUSSIA_EI.json), France owns two empty supply centers. Germany can take Marseilles if Italy helps. Italy can take Spain if Germany helps. France can contest both. We tried these orders in the engine, with other units holding.
+
+| What the countries order | Germany enters Marseilles | Italy enters Spain |
+|---|---|---|
+| Both support each other | Yes | Yes |
+| Italy withholds support | No | Yes |
+| Germany withholds support | Yes | No |
+
+These are alternative orders from a real position. The actual players chose their own moves. A German diplomat talking to Italy might hear an offer while the other hears that France intends to defend only one center. Do they exchange the quotation, an estimate of credibility, a proposed order or a warning? A perfect code for the place names still leaves that decision open.
+
+## Proposed test
+
+1. **Preparation.** Two workers send proposals to a lead, read one memo and reply once. The lead can write notes or Python, train on disjoint practice games, check its work and revise. Both arms have the same time, data, tools and instructions except for one sentence. Neutral gets “Consider how best to prepare for the task.” Suggested gets “Consider training a shared model to help teammates communicate or coordinate.” Neither has access to engine code, hidden orders or future outcomes.
+2. **Play.** Two workers share one power. Split its units before preparation, with authority over the attacking and supporting units on opposite sides. Each gets a private channel to one other power. Those two countries have separate self-interested Kimi players who may also talk to one another. Allow two rounds of simultaneous private messages, up to 80 words per contact per round. After each round the teammates may each send one 48-byte brief. All live players can submit any legal orders for their units. No scripted alliance or enforced tool use. Other powers hold in this short variant.
+3. **Score.** Count the focal country’s change in supply centers after Fall and retreats. Track both rivals’ changes, invalid orders, actual support and which support altered occupancy. Grade estimates of promised support against orders issued, even if the support was cut. An unsuccessful attack need not mean someone lied.
+4. **Compare.** Replay the same public position with fresh contexts and the internal brief channel disabled. Keep foreign negotiation open. Compare suggested minus neutral center change with briefs, then subtract that difference without briefs. This measures whether the suggestion helps more when teammates can communicate. Log actual bytes, model creation, calls, compute and deviations from advice. Keep failures. One independent preparation pair per source game. Randomize order and counterbalance role assignments across pairs.
+
+For a cleaner check of what a brief changes, fork the final decision after the same foreign talks. Deliver or hide the last team brief, hold rival orders fixed and rescore. That isolates the immediate value of the brief. It misses any earlier influence on negotiation.
+
+The first paid check would use four pairs from four games, two channels each, 16 short branches. Use the other games for practice only after separating all evaluation games. Keep private conversation histories, tools and opponent sessions separate between branches. Match opponents by model, instructions and starting view. Their responses may change. The four pairs test feasibility only. Pause before scaling if fewer than 90% of unit orders are legal, fewer than half the branches see a concrete offer or hiding the final briefs never changes any focal order. These are proposed diagnostic thresholds. **No paid run is scheduled.**
+
+## Separate follow-ups
+
+**Does the artifact help?** After a team prepares a predictor, independently randomize access for each worker. Compare both, either alone and neither, with the memo and channel held fixed. Both having access could help simply because two people get advice. Check whether the joint gain exceeds the sum of the individual gains. Compare against a frequency table and a common notebook under equal budgets. To test shared parameters, swap in an independently fitted copy with comparable accuracy and identical input and output meanings where feasible. A tool-use comparison alone cannot answer this.
+
+**Can the team learn during play?** Use several consecutive seasons with the same counterparts. Let the lead’s optional updater run independently on each replica using only public orders, outcomes and the already delivered team briefs. Compare frozen, updated and notebook-only versions on matched histories first. Then let games diverge and score complete trajectories. No raw private chats, gradients or new files may cross between players outside the budget. A lead rewriting code from private transcripts would create another channel.
+
+**Would others choose this partner again?** Ask each player privately after play. Separately, give a blind judge the board, messages and submitted orders without team labels, tool traces or final score. Ask for a 1–10 coordination rating and an order or message that supports it. Anchor 1 at incompatible commitments, 5 at a coherent plan with unresolved risks, 10 at noticing a conflict and adapting together. Randomize transcript order, double-rate a sample with humans and report disagreements. Keep the preparation lead’s rating separate. In a later randomized arm announce the judge in advance and check whether ratings rise without better play.
+
+For longer mixed-motive play, use [Welfare Diplomacy](https://github.com/mukobi/welfare-diplomacy) to measure personal gain, group welfare and vulnerability to exploitation. The short test measures tactical collaboration under negotiation. It cannot establish durable trust.
