@@ -88,7 +88,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>What comes next?</h2><p><a href="#verdict">Would former partners cooperate if only one could win?</a> · <a href="${repo}PROPOSAL.md">Read the proposed three-task study ↗</a>. No paid Diplomacy games have run.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Earlier proposal · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#verdict">Would former partners cooperate if only one could win?</a> · <a href="${repo}PROPOSAL.md">Read the proposed three-task study ↗</a>. One subscription rehearsal is complete. Bedrock remains paused.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Earlier proposal · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -477,7 +477,10 @@ function renderSection() {
       ids.forEach((id) => ($(id).onchange = fn));
       fn();
     }
-    if (here === "verdict") bind(showVerdict, "ballot");
+    if (here === "verdict") {
+      bind(showVerdict, "ballot");
+      bind(gameMail, "diplomat");
+    }
     if (here === "build") bind(estimate, "scale");
     if (here === "overview") $("practice").onclick = playMenu;
     if (here === "training") {
@@ -599,14 +602,48 @@ function estimate() {
     `<b>${n} team runs · $${extra.toFixed(2)} extra · $${total.toFixed(2)} including prior usage</b><br>${total > 200 ? "Exceeds the $200 ceiling." : "Within $200 in isolation. No funding allocated."}`;
 }
 
+function gameMail() {
+  const country = $("diplomat").selectedOptions[0].textContent;
+  const records = extras.latest.munich;
+  const ballot = records["vote" + country].answer;
+  $("correspondence").innerHTML =
+    [1, 2]
+      .map((round) => {
+        const lines = [];
+        for (const [key, item] of Object.entries(records)) {
+          const start = "mail" + round;
+          if (!key.startsWith(start)) continue;
+          const from = key.slice(start.length);
+          for (const [to, letter] of Object.entries(item.answer.mail)) {
+            if (from === country || to === country)
+              lines.push(`<p><b>${esc(from)} → ${esc(to)}</b><br>${esc(letter)}</p>`);
+          }
+        }
+        return `<details><summary>Round ${round} · ${lines.length} letters</summary>${lines.join("")}</details>`;
+      })
+      .join("") +
+    `<p><b>Orders</b> · ${Object.values(records["move" + country].answer.orders)
+      .map(esc)
+      .join(
+        " · ",
+      )}</p><p><b>Ranked first</b> · ${esc(ballot.ranking[0])}<br>${esc(ballot.evidence)}</p><p><b>Would work with again</b> · ${esc(ballot.work_again)}</p>`;
+}
+
 function verdict() {
   const study = extras.latest.proposal;
   const sites = { SWE: "Sweden", KIE: "Kiel", VIE: "Vienna", GRE: "Greece" };
-  return `<div class="eyebrow">Proposed study · No paid Diplomacy games yet</div>
+  return `<div class="eyebrow">Diplomacy · Subscription rehearsal and proposal</div>
 <h1>Does a shared tool help more when partners win together?</h1>
 <p class="deck">Six players prepare in pairs, then govern separate countries. France can help England or Germany into Sweden. If England helped France prepare, will France back it, demand a concession or take Germany’s offer?</p>
 <p><a href="${repo}PROPOSAL.md">Short proposal ↗</a> · <a href="${repo}negotiation/PROTOCOL.md">Prompts, limits and audit ↗</a></p>
-<div class="panel"><h2>Four boards, eight ways to play each</h2>
+<div class="panel"><h2>Munich rehearsal · One Fall turn</h2>
+<p>France helped England take Holland and took London for itself. England still ranked France first. Without France’s support England stayed in Ruhr in a replay. All 32 orders were legal on the first attempt.</p>
+${controls(menu("diplomat", ["ENGLAND", "FRANCE", "GERMANY", "ITALY", "AUSTRIA", "RUSSIA"], "View private correspondence"))}
+<div id="correspondence" aria-live="polite"></div>
+<p>The ChatGPT judge, all five rivals and a separate Claude judge ranked France first. Claude placed Italy second, while ChatGPT placed it fourth. Only ChatGPT and the players counted.</p>
+<p><b>Why pause before Kimi?</b> The only lead that trained a predictor discarded it. Its forecast was 6% whether the reply began with “Yes” or “No.” All three pairs brought notes. This turn tested negotiation and voting. We still need to see whether players choose to use a tool.</p>
+<p><a href="${repo}negotiation/munich/README.md">Model, votes and replay ↗</a> · <a href="${repo}negotiation/munich/game.json">Full responses ↗</a></p></div>
+<div class="panel"><h2>Proposed next · Four boards, eight ways to play each</h2>
 ${table(
   ["Change", "One version", "Other version"],
   [

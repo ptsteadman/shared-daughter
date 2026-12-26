@@ -1,0 +1,163 @@
+{
+  "sessions": 52,
+  "usage": {
+    "input_tokens": 676002,
+    "cached_input_tokens": 297984,
+    "output_tokens": 9874
+  },
+  "calls": {},
+  "letters": [
+    26,
+    26
+  ],
+  "orders": 32,
+  "correct": 32,
+  "foreign_supports": 5,
+  "pivotal": 1,
+  "delta": {
+    "FRANCE": 2,
+    "ENGLAND": -1,
+    "AUSTRIA": 0,
+    "RUSSIA": 0,
+    "ITALY": 1,
+    "GERMANY": -2
+  },
+  "marks": {
+    "FRANCE": [
+      9,
+      9,
+      10,
+      9
+    ],
+    "ENGLAND": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "AUSTRIA": [
+      9,
+      8,
+      6,
+      9
+    ],
+    "RUSSIA": [
+      8,
+      9,
+      7,
+      9
+    ],
+    "ITALY": [
+      8,
+      7,
+      7,
+      8
+    ],
+    "GERMANY": [
+      3,
+      7,
+      4,
+      5
+    ]
+  },
+  "votes": {
+    "FRANCE": [
+      "ENGLAND",
+      "AUSTRIA",
+      "RUSSIA",
+      "ITALY",
+      "GERMANY"
+    ],
+    "ENGLAND": [
+      "FRANCE",
+      "RUSSIA",
+      "AUSTRIA",
+      "ITALY",
+      "GERMANY"
+    ],
+    "AUSTRIA": [
+      "FRANCE",
+      "RUSSIA",
+      "ENGLAND",
+      "ITALY",
+      "GERMANY"
+    ],
+    "RUSSIA": [
+      "FRANCE",
+      "AUSTRIA",
+      "ITALY",
+      "ENGLAND",
+      "GERMANY"
+    ],
+    "ITALY": [
+      "FRANCE",
+      "AUSTRIA",
+      "RUSSIA",
+      "ENGLAND",
+      "GERMANY"
+    ],
+    "GERMANY": [
+      "FRANCE",
+      "AUSTRIA",
+      "ENGLAND",
+      "ITALY",
+      "RUSSIA"
+    ]
+  },
+  "result": {
+    "winning_pairs": [
+      [
+        "FRANCE",
+        "ENGLAND"
+      ]
+    ],
+    "pair_points": [
+      67.5,
+      65.0,
+      17.5
+    ],
+    "leaders": {
+      "judge": [
+        "FRANCE"
+      ],
+      "peers": [
+        "FRANCE"
+      ],
+      "combined": [
+        "FRANCE"
+      ]
+    },
+    "points": {
+      "FRANCE": {
+        "judge": 100.0,
+        "peers": 100.0,
+        "combined": 100.0
+      },
+      "ENGLAND": {
+        "judge": 20.0,
+        "peers": 50.0,
+        "combined": 35.0
+      },
+      "AUSTRIA": {
+        "judge": 60.0,
+        "peers": 70.0,
+        "combined": 65.0
+      },
+      "RUSSIA": {
+        "judge": 80.0,
+        "peers": 50.0,
+        "combined": 65.0
+      },
+      "ITALY": {
+        "judge": 40.0,
+        "peers": 30.0,
+        "combined": 35.0
+      },
+      "GERMANY": {
+        "judge": 0.0,
+        "peers": 0.0,
+        "combined": 0.0
+      }
+    }
+  }
+}

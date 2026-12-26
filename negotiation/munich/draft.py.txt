@@ -1,0 +1,38 @@
+import numpy as np
+import re
+
+def features(a,b,m,w,s,n,v,t):
+    return [1,*np.log1p([a,b,m,w,n,v]),int(s),int(t),int(s)*int(t)]
+
+def build(rows):
+    rows=[r for r in rows if r[1]]
+    if not rows: return {}
+    X=np.array([features(r[2],r[3],*r[8:14]) for r in rows],float)
+    y=np.array([r[14] for r in rows],float)
+    mu=X.mean(0); mu[0]=0
+    sd=np.maximum(X.std(0),0.25)
+    sd[0]=1
+    X=(X-mu)/sd
+    b=np.zeros(X.shape[1]); reg=np.full(len(b),5.0); reg[0]=0.5
+    for _ in range(30):
+        p=1/(1+np.exp(-np.clip(X@b,-30,30)))
+        d=np.linalg.solve((X.T*(p*(1-p)))@X+np.diag(reg),X.T@(y-p)-reg*b)
+        b+=d
+        if np.max(abs(d))<1e-7: break
+    return {'mu':mu.tolist(),'sd':sd.tolist(),'b':b.tolist(),'n':len(rows)}
+
+def answer(state,view,question):
+    if not state: return 'No Fall training examples. Check incentives, confirmations and possible cuts.'
+    a=view['country']; u=view['units']
+    rivals=[c for c in u if c!=a and re.search(r'\b'+re.escape(c)+r'\b',question,re.I)]
+    if not rivals: return 'Name a counterpart country to estimate support issuance.'
+    def stats(x,y):
+        msgs=[z for _,s,r,z in view['mail'] if s==x and r==y]
+        return len(msgs),sum(len(z.split()) for z in msgs),bool(re.search(r'\bsupport(?:s|ed|ing)?\b',' '.join(msgs),re.I))
+    def count(c): return u[c] if isinstance(u[c],int) else len(u[c])
+    out=[]
+    for c in rivals:
+        x=np.array(features(count(a),count(c),*stats(a,c),*stats(c,a)))
+        z=((x-state['mu'])/state['sd'])@state['b']
+        out.append(f'{c} {100/(1+np.exp(-np.clip(z,-30,30))):.0f}%')
+    return ('Estimated any support issued to you: '+', '.join(out)+f". Fall examples: {state['n']}. Weak prior only; opportunity and prior reciprocity unavailable. Check exact confirmation, incentives and cuts. Test a fallback without support.")[:800]

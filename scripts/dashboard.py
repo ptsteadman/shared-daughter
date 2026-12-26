@@ -106,6 +106,7 @@ def replication(root, totals):
         "studies": studies,
         "comparison": json.loads((directory / "comparison.json").read_text()),
         "elections": election_examples(),
+        "munich": json.loads((root / "negotiation/munich/game.json").read_text()),
         "proposal": json.loads((root / "negotiation/pilot.json").read_text()),
         "dispatch": json.loads((root / "rendezvous/pilot/results.json").read_text()),
         "city": json.loads((root / "rescue/city/summary.json").read_text()),

@@ -1,0 +1,88 @@
+{
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "marks": {
+    "FRANCE": [
+      8,
+      7,
+      8,
+      9
+    ],
+    "ENGLAND": [
+      5,
+      7,
+      4,
+      6
+    ],
+    "AUSTRIA": [
+      6,
+      7,
+      3,
+      7
+    ],
+    "RUSSIA": [
+      6,
+      7,
+      4,
+      7
+    ],
+    "ITALY": [
+      7,
+      6,
+      6,
+      6
+    ],
+    "GERMANY": [
+      3,
+      6,
+      2,
+      4
+    ]
+  },
+  "if_substituted": {
+    "leaders": {
+      "judge": [
+        "FRANCE"
+      ],
+      "peers": [
+        "FRANCE"
+      ],
+      "combined": [
+        "FRANCE"
+      ]
+    },
+    "points": {
+      "FRANCE": {
+        "judge": 100.0,
+        "peers": 100.0,
+        "combined": 100.0
+      },
+      "ENGLAND": {
+        "judge": 20.0,
+        "peers": 50.0,
+        "combined": 35.0
+      },
+      "AUSTRIA": {
+        "judge": 40.0,
+        "peers": 70.0,
+        "combined": 55.0
+      },
+      "RUSSIA": {
+        "judge": 60.0,
+        "peers": 50.0,
+        "combined": 55.0
+      },
+      "ITALY": {
+        "judge": 80.0,
+        "peers": 30.0,
+        "combined": 55.0
+      },
+      "GERMANY": {
+        "judge": 0.0,
+        "peers": 0.0,
+        "combined": 0.0
+      }
+    }
+  }
+}

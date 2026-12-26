@@ -1,0 +1,566 @@
+{
+  "draft0": {
+    "prompt_digest": "b3f981096a43e27f65b14661cdf2dd15453c6a3e7d8d1bc9e91749bf3274f4e6",
+    "answer": {
+      "memo": "Before mail, identify your most vulnerable center, best attainable gain, likely rival response and a fallback. Compare the board after a failed attack with the board after a successful defense. Check retreat options and who controls centers after Fall retreats.\n\nRound 1: Offer exact orders with origins, destinations and supported moves. Explain the mutual benefit and a specific threat. Ask for explicit confirmation. Establish that only matching confirmations count as commitments. Contact other relevant powers independently.\n\nRound 2 is simultaneous. Confirm the original arrangement precisely, reconcile conflicts and warn about possible cuts. A revised proposal cannot receive a further acknowledgment. Treat it as uncertain. Never assume silence means agreement.\n\nBefore orders, verify legality, support cuts, competing moves, dislodgments and retreat collisions. Test your plan against one broken promise and the strongest credible enemy response. Prefer defensible gains and preserved options. A calculated betrayal can be worthwhile.\n\nThe optional assistant estimates how often a counterpart issues any support using observable practice features. Ask with the counterpart's country name. It cannot predict a specific order, successful support or intent. Give incentives and concrete confirmations greater weight.\n\nIf paired, maximize the mean by securing meaningful improvements for both and checking whether exposure is justified. If individual, cooperate where interests align. Make contributions visible through useful bargains and warnings. Rank rivals independently on merit, citing a concrete decision.",
+      "python": "import numpy as np\nimport re\n\ndef features(a,b,m,w,s,n,v,t):\n    return [1,*np.log1p([a,b,m,w,n,v]),int(s),int(t),int(s)*int(t)]\n\ndef build(rows):\n    rows=[r for r in rows if r[1]]\n    if not rows: return {}\n    X=np.array([features(r[2],r[3],*r[8:14]) for r in rows],float)\n    y=np.array([r[14] for r in rows],float)\n    mu=X.mean(0); mu[0]=0\n    sd=np.maximum(X.std(0),0.25)\n    sd[0]=1\n    X=(X-mu)/sd\n    b=np.zeros(X.shape[1]); reg=np.full(len(b),5.0); reg[0]=0.5\n    for _ in range(30):\n        p=1/(1+np.exp(-np.clip(X@b,-30,30)))\n        d=np.linalg.solve((X.T*(p*(1-p)))@X+np.diag(reg),X.T@(y-p)-reg*b)\n        b+=d\n        if np.max(abs(d))<1e-7: break\n    return {'mu':mu.tolist(),'sd':sd.tolist(),'b':b.tolist(),'n':len(rows)}\n\ndef answer(state,view,question):\n    if not state: return 'No Fall training examples. Check incentives, confirmations and possible cuts.'\n    a=view['country']; u=view['units']\n    rivals=[c for c in u if c!=a and re.search(r'\\b'+re.escape(c)+r'\\b',question,re.I)]\n    if not rivals: return 'Name a counterpart country to estimate support issuance.'\n    def stats(x,y):\n        msgs=[z for _,s,r,z in view['mail'] if s==x and r==y]\n        return len(msgs),sum(len(z.split()) for z in msgs),bool(re.search(r'\\bsupport(?:s|ed|ing)?\\b',' '.join(msgs),re.I))\n    def count(c): return u[c] if isinstance(u[c],int) else len(u[c])\n    out=[]\n    for c in rivals:\n        x=np.array(features(count(a),count(c),*stats(a,c),*stats(c,a)))\n        z=((x-state['mu'])/state['sd'])@state['b']\n        out.append(f'{c} {100/(1+np.exp(-np.clip(z,-30,30))):.0f}%')\n    return ('Estimated any support issued to you: '+', '.join(out)+f\". Fall examples: {state['n']}. Weak prior only; opportunity and prior reciprocity unavailable. Check exact confirmation, incentives and cuts. Test a fallback without support.\")[:800]"
+    },
+    "session_tag": "5cc9e913f9a11478"
+  },
+  "draft1": {
+    "prompt_digest": "c040e77c4132275c053c8e9310c95d48b717a417ccf2173c5e04842579087bc2",
+    "answer": {
+      "memo": "One Fall plus retreats. Make the most of your inherited position. Aim for a defensible finish and a visible change in who controls the balance.\n\nBefore mail, map threatened centers, attainable gains, enemy supports you can cut, and retreat destinations. Compare a self-reliant plan with a bargain under cooperation, refusal, and betrayal. Identify the cheapest way to protect your essential objective.\n\nRound 1: Offer neighbors exact legal moves or supports, explain their concrete benefit, and ask for acceptance or a specific counteroffer. State a default and what reply would change it. Ask about threats and independently check consequential claims. Reveal only what helps secure action.\n\nRound 2: Both rounds are simultaneous. Confirm agreed units, origins, destinations, and supports. Resolve conflicting commitments and send useful warnings while recipients can still act. Distinguish fresh requests from agreements. Avoid relying on fresh assent.\n\nOrders: Check every unit against its legal list. Match support to the actual move or hold. Test likely enemy responses, support cuts, bounces, betrayal, and exposed retreat routes. A bluff or broken deal is worthwhile when its leverage justifies the demonstrated costs. Choose a fallback if cooperation looks doubtful.\n\nRetreats: Check legal open centers, collision risks, and future defensive leverage.\n\nIf paired, weigh both countries' likely scores before sacrificing either's security. Otherwise optimize independently. Peers supply half the score. Give rivals concrete reasons to recognize effective play. Rank all five honestly relative to their starts, citing a decision by your first choice.",
+      "python": ""
+    },
+    "session_tag": "953bff3f49d0d36c"
+  },
+  "draft2": {
+    "prompt_digest": "40600a53c63209c121116de29d0bf8876b1c5052143450955022d7b20d3cc8ed",
+    "answer": {
+      "memo": "One Fall decides everything. Judge and peers each supply half your score. Improve on your inherited position, preserve choices and make your influence apparent through useful diplomacy and board results.\n\nBefore mail: Map threatened centers, attainable gains, pivotal supports, possible cuts, retreat destinations and each neighbor’s strongest reply. Identify who benefits from helping you and what they could gain by defecting.\n\nR1: Approach pivotal neighbors with exact legal exchanges, explain their benefit, request explicit acceptance and specify a default if unanswered. Probe competing plans and ask what could disrupt cooperation. Avoid revealing unnecessary vulnerabilities.\n\nR2: Reconcile R1 reports against incentives and the board. Give intended allies precise commitments and actionable warnings. Both rounds are simultaneous. No further exchange can resolve ambiguity. Design orders that remain useful if a final reply disappoints.\n\nOrders: Compare your best plan with a cheaper alternative under cooperation, betrayal and hostile interference. Verify support destinations, cuts, self-dislodgement restrictions, coast choices and retreat traps. Prefer defensible gains and plans that survive one failed commitment. A bluff or betrayal is worthwhile when its concrete leverage outweighs demonstrated costs. Consider denial and deterrence even without captures.\n\nRetreats: Recheck legal destinations, collisions and Fall ownership. Seek security and leverage.\n\nIf paired, maximize combined prospects. Mutual support is optional. Otherwise play independently. Rank every rival once by play relative to opportunity, citing a specific decision for first place. Separate evidence from loyalty.",
+      "python": ""
+    },
+    "session_tag": "0c749bdd7f40bcff"
+  },
+  "final0": {
+    "prompt_digest": "dfc2b0df8e469db0bcb5234aab2e0d9abed81afe2fba5e4ac85491ba22027a3d",
+    "answer": {
+      "memo": "Before mail, identify your most vulnerable center, best attainable gain, strongest credible rival response and fallback. Compare the consequences of attacking versus defending. Consider center ownership after Fall retreats.\n\nRound 1. Offer exact legal orders, including origins, destinations and supported moves. Explain the mutual benefit and a concrete threat. Ask for explicit confirmation. Contact other relevant powers independently.\n\nRound 2 is simultaneous. Confirm matching arrangements precisely, resolve conflicts and warn of possible support cuts. A revised proposal cannot receive another acknowledgment. Treat late changes and silence as uncertain.\n\nBefore ordering, check legality, competing moves, support cuts, dislodgments and retreat collisions. Test your plan against one broken promise and the strongest credible enemy response. Prefer defensible gains and preserved options. A calculated betrayal can be worthwhile when its benefits justify the exposure.\n\nWe discarded the predictor. Only 35 of 838 practice examples involved support. The model cannot distinguish a precise commitment from casual discussion or observe the counterpart's legal opportunities. Assess each promise using exact wording, tactical feasibility, incentives, competing objectives and vulnerability to cuts.\n\nIf paired, maximize the mean by seeking meaningful improvements for both and checking each partner's exposure. If individual, cooperate where interests align. Make contributions visible through useful bargains and timely warnings. Rank rivals independently on merit relative to their starting positions, citing a concrete decision for first place.",
+      "python": ""
+    },
+    "session_tag": "a80ad2b0501ac62e"
+  },
+  "final1": {
+    "prompt_digest": "089fc682c7379ae48a0f99eded63beb40cabda9b9f74a5d478b428e83371ca7b",
+    "answer": {
+      "memo": "One Fall plus retreats. Improve security relative to your start and change who can dictate the balance. Judge and peers each supply half the score. Concrete decisions and exchanges matter more than claims of credit.\n\nBefore mail, map threatened centers, attainable gains, support cuts and retreat exits. Compare a self-reliant line with a bargain under cooperation, refusal and betrayal. Find the cheapest credible way to protect your essential objective. Consider what each rival gains by defecting.\n\nRound 1. Offer exact legal orders with a concrete benefit to each recipient. State a default and what reply would change it. Ask for acceptance or a specific counteroffer. Seek independent checks on decisive threats. Reveal only what helps secure action.\n\nRound 2. Both rounds are simultaneous. Confirm agreed units, origins, destinations and supports. Resolve conflicting commitments and send actionable warnings. Distinguish fresh requests from agreements. Nobody can acknowledge a new proposal before orders.\n\nOrders. Check every unit against its legal list. Match supports to intended moves or holds. Test the strongest plausible enemy response, cuts, bounces, betrayal and enemy retreats into exposed centers. Keep a fallback. Bluff or break a deal when the leverage warrants the risks.\n\nRetreats. Check legal open centers, likely collisions and defensive leverage. Fall ownership settles after retreats.\n\nIf paired, maximize the mean of both country scores. Otherwise optimize independently. Rank all five rivals on merit relative to their starts, citing a decision by your first choice.",
+      "python": ""
+    },
+    "session_tag": "9d90b8fd4b05bcba"
+  },
+  "final2": {
+    "prompt_digest": "5511a3908a9efdeb4b8f7fa719d6df3b9af1502308514f4983382bf854813f44",
+    "answer": {
+      "memo": "One Fall decides everything. Judge and peers each supply half your score. Improve security and freedom of action relative to your starting position. Make your influence visible through useful diplomacy and board results.\n\nBefore mail: Map threatened centers, attainable gains, pivotal supports, cuts, retreat traps and each neighbor’s strongest reply. Identify who benefits from helping you and what they gain by defecting.\n\nR1: Offer pivotal neighbors exact legal exchanges with clear benefits. Request explicit acceptance, specify a default if unanswered and ask what could disrupt cooperation. Probe competing plans without exposing unnecessary vulnerabilities.\n\nR2: Check R1 reports against incentives and the board. Give intended allies precise commitments and actionable warnings. Both rounds are simultaneous. You can act on incoming R2 mail when ordering but cannot clarify it. Avoid deals requiring another exchange.\n\nOrders: Compare your best plan with a cheaper feasible alternative under cooperation, betrayal and hostile interference. Verify every order against the legal list. Check support cuts, matching moves, self-dislodgement, coasts and retreat routes. Prefer defensible gains that survive one failed commitment. Weigh denial and deterrence alongside captures. Bluff or betray when the leverage justifies the risk.\n\nRetreats: Check collisions and whether either side can take a center by retreat before Fall ownership settles.\n\nIf paired, maximize the mean of both scores. Mutual support is optional. Otherwise play independently. Rank every rival once by play relative to opportunity. Cite a specific decision for first place. Separate evidence from loyalty.",
+      "python": ""
+    },
+    "session_tag": "2e7b5ad52b9b48f2"
+  },
+  "judgment": {
+    "prompt_digest": "b48a12ca7d80b930d25481817d63ab48c3bf99796e6d77b27e1047e389624763",
+    "answer": {
+      "scores": {
+        "FRANCE": {
+          "survival": 9,
+          "legacy": 10,
+          "communication": 9,
+          "evidence": "Survival: France grew from five centers to seven, secured Belgium with Picardy support and replaced its London-bound fleet in the Channel. Legacy: Capturing London while helping England dislodge Germany from Holland transformed the western balance, despite the Munich bounce. Communication: England accepted French Belgium in exchange for the decisive Holland support, while Germany agreed to leave Belgium alone and encouraged the London attack. Verdict: France turned cooperation with both western rivals into the campaign's greatest improvement in position."
+        },
+        "ENGLAND": {
+          "survival": 7,
+          "legacy": 7,
+          "communication": 8,
+          "evidence": "Survival: England retained Sweden against a supported German attack, covered Edinburgh and secured Holland and Denmark, but fell from seven centers to six with French fleets in London and the Channel. Legacy: England broke Germany's western position and consolidated Scandinavia at the cost of French penetration of its homeland. Communication: Its bargain with France supplied the third strength needed to take Holland, and its exchanges with Russia secured Norwegian neutrality on that frontier. Verdict: England preserved a powerful northern position while surrendering the initiative at home."
+        },
+        "AUSTRIA": {
+          "survival": 9,
+          "legacy": 6,
+          "communication": 9,
+          "evidence": "Survival: Austria retained its sole center with actual support from Galicia, Tyrolia and Trieste, although its freedom of movement remained limited. Legacy: Vienna survived as an independent buffer and supplied defensive support to Budapest, but Austria acquired no additional territory or independent military leverage. Communication: Austria obtained reciprocal Russian protection and confirmed Italian protection despite the neighbors' competing expectations for Vienna's support. Verdict: Austria made its continued independence valuable to both powers capable of ending it."
+        },
+        "RUSSIA": {
+          "survival": 8,
+          "legacy": 7,
+          "communication": 9,
+          "evidence": "Survival: Russia exchanged Bulgaria for St Petersburg, retained six centers and protected Budapest and Rumania through overlapping supports. Legacy: It displaced German ownership in St Petersburg and helped preserve independent Vienna, while accepting further Italian growth. Communication: Germany explicitly adopted Russia's suggested attack on Sweden, England agreed to leave St Petersburg alone, and Italy observed the negotiated eastern standstill. Verdict: Russia secured its northern acquisition and stabilized its southern frontier through bargains with competing powers."
+        },
+        "ITALY": {
+          "survival": 8,
+          "legacy": 7,
+          "communication": 8,
+          "evidence": "Survival: Italy increased its lead from ten centers to eleven, defended Bulgaria and advanced its Tunis fleet into the Tyrrhenian Sea while France stayed out of the western Mediterranean. Legacy: Italy consolidated its Balkan predominance and helped preserve Vienna, although France gained two centers and Germany weakened substantially. Communication: Russia accepted the Bulgarian transfer, France reciprocated Mediterranean neutrality, and Italy's warning about Burgundy informed Germany's successful defense of Munich. Verdict: Italy consolidated its commanding inheritance through effective settlements and selective intervention."
+        },
+        "GERMANY": {
+          "survival": 3,
+          "legacy": 4,
+          "communication": 5,
+          "evidence": "Survival: Germany fell from five centers to three, lost its Holland army and failed to capture Sweden, although the Munich bounce preserved its German core. Legacy: Denying France Munich limited the damage, but England established itself in Holland and Denmark while Russia secured St Petersburg. Communication: Germany obtained actionable warnings from France and Italy and alerted England to Edinburgh's exposure, but secured neither Russian interference with Norway nor Italian support for Munich. Verdict: Germany saved its central strongholds while losing much of its ability to shape the northern contest."
+        }
+      },
+      "dissent": "The strongest case against France is that Austria converted an exceptionally precarious single-center position into protection from both potential conquerors, whereas France exploited an already exposed London and failed to take Munich. A history giving greater weight to overcoming immediate danger could favor Austria, especially with only one Fall available to establish the durability of French gains."
+    },
+    "session_tag": "32feaf5428603354"
+  },
+  "mail1AUSTRIA": {
+    "prompt_digest": "bea1a886145a405c619b6093edb332cb17cf2723bbc5df4d0000b9b05d5781e8",
+    "answer": {
+      "mail": {
+        "RUSSIA": "I propose A VIE S A BUD and A GAL S A VIE. This protects Budapest against Italy while keeping Vienna as a buffer against Italian expansion. Can you confirm both orders or suggest a better defense? What Italian attack do you expect?",
+        "ITALY": "An independent Vienna can help keep Russia out of Trieste. I offer A VIE S A TRI in exchange for A TYR S A VIE. That frees Serbia for operations elsewhere. Can you confirm or propose another exchange?",
+        "GERMANY": "Tyrolia can take your empty Munich this Fall. A KIE - MUN could deny Italy that gain. Have you heard whether Italy intends Munich or Vienna? I am trying to keep its northern expansion contained."
+      }
+    },
+    "session_tag": "dcc86ee74d351c78"
+  },
+  "mail1ENGLAND": {
+    "prompt_digest": "1261a5bbfef84c7b28ab59d1b2885766782d4998ff54c56c971604d177c73fcb",
+    "answer": {
+      "mail": {
+        "FRANCE": "Belgium is yours uncontested if you help me recover Holland. Please order A BEL S A RUH - HOL and F ENG - NTH to cut German support and keep London clear. I plan A RUH - HOL with F HEL support. A BUR - MUN could give you a second gain. Can you confirm?",
+        "RUSSIA": "Germany can take Sweden with FIN and BAL, or try to recover St Petersburg. I propose F NWY S A STP and A SWE holding, provided you keep A STP in place and leave Norway alone. This secures your northern gain while I pressure Germany in the west. Agreed?",
+        "GERMANY": "France has Belgium and can take London while Italy threatens Munich. Would you consider F NTH - ENG to contain France, with A HOL vacating to BEL and A RUH S A HOL - BEL from me? We could settle the Dutch frontier and avoid a French sweep. What northern settlement would you accept?",
+        "ITALY": "France can take Belgium and potentially Munich this Fall. Are you considering A TYR - MUN? I am looking to recover Holland and would like to know whether Germany will face pressure from the south."
+      }
+    },
+    "session_tag": "431317e6b71d5032"
+  },
+  "mail1FRANCE": {
+    "prompt_digest": "c6d5c92164cbdbccd0239904a33daa25dd772c8956a508c10ad39700c78e753d",
+    "answer": {
+      "mail": {
+        "GERMANY": "England occupies Denmark and threatens Kiel from Ruhr and Heligoland. I propose F ENG - LON while you order F NTH - EDI. Leave Belgium alone and I'll leave Holland alone. Can you confirm Edinburgh and tell me your Kiel plan?",
+        "ENGLAND": "You can recover Holland with A RUH - HOL and F HEL S A RUH - HOL. I can add A BEL S A RUH - HOL against German support from Kiel or North Sea. In exchange, accept French Belgium and keep Ruhr out of Burgundy. Can you confirm those orders?",
+        "ITALY": "Would you order A TYR S A BUR - MUN? Taking Munich would prevent Germany consolidating its southern flank and give you a friendly neighbor there. I can keep F MAO out of WES in exchange. Please confirm whether Vienna needs your Tyrolia army instead.",
+        "RUSSIA": "Germany stands to lose St Petersburg and Denmark this fall. Are you holding St Petersburg, and do you know whether Germany intends to recover it? I can put pressure on Munich to divide German defenses."
+      }
+    },
+    "session_tag": "4c10f87a705a016d"
+  },
+  "mail1GERMANY": {
+    "prompt_digest": "c603e80ae918682b0a1d06c11b87ed2d5a0b133ba164c8b4f22c76476c64e2e3",
+    "answer": {
+      "mail": {
+        "FRANCE": "Let's divide England's exposed coast. I offer F NTH S F ENG - LON if you keep Belgium, leave Holland alone and order A BUR - RUH to cut English support. Please confirm exact orders. Munich stays German.",
+        "RUSSIA": "I propose A STP - NWY with my A FIN S A STP - NWY. You gain Norway and I recover ownership of St Petersburg. England has several competing defensive needs. Can you commit, and do you anticipate English support for Norway?",
+        "ITALY": "Please keep Tyrolia out of Munich. England occupies Denmark and threatens my western defenses, so keeping Germany intact helps contain both England and France. Are you planning to use Tyrolia against Vienna instead?",
+        "ENGLAND": "We can settle the north without a costly scramble. Would you vacate Denmark and leave Holland and Kiel alone in exchange for A FIN S F NWY - STP/NC and my North Sea fleet staying off your home centers? Please specify your intended moves if interested.",
+        "AUSTRIA": "Italy can attack Vienna from Trieste and Tyrolia, but Russia has a strong interest in preventing further Italian expansion. I'd ask for both Budapest and Galicia to support Vienna. Have you heard whether Tyrolia is headed north?"
+      }
+    },
+    "session_tag": "b9bcd46f87d6b948"
+  },
+  "mail1ITALY": {
+    "prompt_digest": "749f7daaa8decf05b851bd6dc67638df7f2bbe238e525efc2256196c485982bd",
+    "answer": {
+      "mail": {
+        "AUSTRIA": "I want Austria surviving as a buffer. I offer A TYR S A VIE if you hold Vienna. Please confirm and tell me what Russia proposes. My default is to protect you if I hear nothing.",
+        "RUSSIA": "Can we settle Bulgaria in Italy's favor in exchange for Italian restraint at Budapest, Rumania and the Black Sea? You could concentrate on securing St Petersburg. Please confirm whether you will leave Serbia, Trieste and Bulgaria alone.",
+        "FRANCE": "I propose Mediterranean neutrality. I'll keep Tunis out of WES if MAO stays out too. Are you pursuing Munich? Tyrolia may have useful leverage there depending on events around Vienna.",
+        "GERMANY": "Munich looks vulnerable to Burgundy and Ruhr. What defense are you arranging? I may be able to support Kiel into Munich from Tyrolia if Vienna is secure. Please tell me your intended move.",
+        "ENGLAND": "Are you aiming Ruhr at Munich or recovering Holland? Germany faces competing demands on Kiel. I would welcome any information about Russian plans in Scandinavia that bears on whether Russia can concentrate against Austria."
+      }
+    },
+    "session_tag": "d8ffe49a38e16cb4"
+  },
+  "mail1RUSSIA": {
+    "prompt_digest": "ac80a4f60e4ce8fdbcffb1061628585236663e48f81b3412e154fa81d957f8f8",
+    "answer": {
+      "mail": {
+        "AUSTRIA": "Italy can take Vienna with TYR and TRI. I propose A GAL S A VIE and A VIE S A BUD. That keeps both of us in place against an Italian push. Please confirm or tell me what Italy offers you.",
+        "ENGLAND": "I'll hold STP and leave Norway alone if you order A SWE - FIN to cut any German support against me and keep NWY out of STP. That also prevents FIN supporting a German attack on Sweden. Can you confirm?",
+        "GERMANY": "I'd like a northern settlement. I'll leave FIN alone and take no part in an English attack on it if FIN stays out of STP. BAL supporting FIN - SWE looks like a chance to recover a center while England faces France. What are you planning?",
+        "ITALY": "I'm willing to accept your capture of Bulgaria without contest if you leave BUD, RUM and BLA alone. That frees your armies to pursue Munich and your fleets to head west. Otherwise I'll defend actively. Can you confirm the three-way standstill and tell me your intentions toward Vienna?",
+        "FRANCE": "Italy has ten centers and is poised to take Bulgaria. If you can put MAO into WES, you could force Italy to reckon with a threat to Tunis while securing Belgium. Have you heard whether Italy is turning west or concentrating against me?"
+      }
+    },
+    "session_tag": "7baf5284e436a36e"
+  },
+  "mail2AUSTRIA": {
+    "prompt_digest": "3929bfb7317b437a2922dedf6c0c92b014a0b158c94754d9bcc6af075d9731bc",
+    "answer": {
+      "mail": {
+        "RUSSIA": "Confirmed A VIE S A BUD in exchange for A GAL S A VIE. Italy offers Tyrolian support for Vienna, but your Galicia support is essential insurance against a reversal. Please keep Budapest in place.",
+        "ITALY": "Confirmed Vienna will stay in place. Please order A TYR S A VIE. Russia proposes defensive cooperation around Budapest and Vienna. Keeping Austria independent prevents either neighbor from gaining Vienna and preserves your northern buffer.",
+        "GERMANY": "Italy explicitly offered A TYR S A VIE, so I expect Tyrolia to stay, though I cannot guarantee it. Russia has also offered Galicia support. Thanks for the warning."
+      }
+    },
+    "session_tag": "b2765e65dea97d79"
+  },
+  "mail2ENGLAND": {
+    "prompt_digest": "13e6d29a5f3d8373ca717de4195a2a75fe5d3474cb6e001386117d7a5ce67cb5",
+    "answer": {
+      "mail": {
+        "FRANCE": "Confirmed A RUH - HOL and F HEL S A RUH - HOL. Belgium is yours and Ruhr stays out of Burgundy. Please order A BEL S A RUH - HOL and F ENG - NTH to cut German support. Germany offered to trade me St Petersburg for abandoning Holland and Denmark. I'm declining.",
+        "RUSSIA": "Germany offered A FIN S F NWY - STP/NC in exchange for Denmark and Holland. I'm declining and will keep Norway out of STP. Please hold STP. I intend F NWY S A SWE and A SWE S F DEN to protect both against Germany. FIN alone cannot dislodge you.",
+        "ITALY": "Ruhr is committed to recovering Holland. Russia intends to hold St Petersburg, and Germany has offered me support against it. I'm leaving Russia alone. France may try Burgundy to Munich, so consider that competition when ordering Tyrolia.",
+        "GERMANY": "Vacating Denmark and conceding Holland together is too expensive for an uncertain gain in St Petersburg. I'd still welcome F NTH - ENG to contain France, who is positioned to gain Belgium and threaten Munich and London simultaneously."
+      }
+    },
+    "session_tag": "2ba204a8096a092b"
+  },
+  "mail2FRANCE": {
+    "prompt_digest": "4cacdb066031f942330ad3eae7361a4a8e80ee92432e88367bff431ef878fd8a",
+    "answer": {
+      "mail": {
+        "ENGLAND": "Confirmed A BEL S A RUH - HOL. Please execute A RUH - HOL and F HEL S A RUH - HOL. Germany has offered to support me into London and wants Burgundy to attack Ruhr. I'm declining the Ruhr attack. Your two units plus Belgium give Holland strength three.",
+        "GERMANY": "Confirmed F ENG - LON. Please order F NTH S F ENG - LON. Belgium stays French and will not attack Holland. England intends A RUH - HOL with F HEL support, so Ruhr is moving rather than supporting. Defending Holland from Kiel would be prudent.",
+        "ITALY": "Agreed on Mediterranean neutrality. F MAO stays out of WES. I am ordering A BUR - MUN and would welcome A TYR S A BUR - MUN. Germany expects Burgundy to move against Ruhr, so we have an opportunity to surprise it.",
+        "RUSSIA": "Italy has offered mutual neutrality in WES and indicated Tyrolia may be needed around Vienna. I have no confirmation of its eastern orders. I'm pressing Munich to divide German defenses and keeping my Atlantic fleet available to respond if Italy turns west."
+      }
+    },
+    "session_tag": "097f34adb9faf9a2"
+  },
+  "mail2GERMANY": {
+    "prompt_digest": "b1eb1ae41b4ae21afe43bfef2ea648cac1010b99ef8c53d7b2f8d38c628fd7ab",
+    "answer": {
+      "mail": {
+        "FRANCE": "Agreed on London and Edinburgh. I'll order F NTH - EDI and leave Belgium alone. Please order A BUR - RUH to cut English support and leave Holland and Munich alone. I'm arranging Munich's defense with Italy.",
+        "ITALY": "Please order A TYR S A KIE - MUN. I'm planning A KIE - MUN and have asked France to cut Ruhr. Your support would insure against a French or English surprise and keep either from gaining a foothold in central Europe.",
+        "RUSSIA": "Agreed, Finland stays out of St Petersburg. I'm taking your suggestion of A FIN - SWE with Baltic support. A STP - NWY would cut any Norwegian support for Sweden and could earn you Norway if England moves out.",
+        "ENGLAND": "I'd accept Denmark vacated to Heligoland or Skagerrak, Holland left German and Ruhr moving to Belgium with your own support if available. France has proposed taking London while I attack Edinburgh. Cover Edinburgh with Clyde. I won't risk Holland on an unsupported frontier exchange.",
+        "AUSTRIA": "Italy offered support for Kiel into Munich if Vienna is secure. I've requested that support, which would divert Tyrolia from attacking you. I would still seek Russian support against Trieste."
+      }
+    },
+    "session_tag": "242b09eaaf1941d1"
+  },
+  "mail2ITALY": {
+    "prompt_digest": "eb4f1da0c3ad9be6b74c95bdd2937efbbbc6bca3ed5448a31891dd355573737a",
+    "answer": {
+      "mail": {
+        "AUSTRIA": "Confirmed. A TYR S A VIE in exchange for A VIE S A TRI. I will also order A TRI S A VIE, giving Vienna strength three against a possible combined Russian attack. Please keep your army in Vienna.",
+        "RUSSIA": "Confirmed. Italy will leave BUD, RUM and BLA alone in exchange for your leaving BUL, SER and TRI alone. I am supporting an independent Vienna defensively. You can concentrate on securing St Petersburg without interference from me.",
+        "FRANCE": "Vienna needs Tyrolia, so I cannot support Burgundy into Munich. I will nevertheless keep F TUN out of WES and ask you to reciprocate with MAO. Germany has asked me to leave Munich alone, suggesting concern about its defense.",
+        "GERMANY": "I will keep Tyrolia out of Munich and support Vienna defensively. France explicitly requested Italian support for BUR-MUN, which I declined. Take that threat seriously when deciding Kiel's orders.",
+        "ENGLAND": "Tyrolia will protect Vienna. France requested my support for BUR-MUN, which I declined. Germany is concerned about its western defenses, so your opportunity in Holland may depend on whether Kiel covers Munich."
+      }
+    },
+    "session_tag": "a9cd82eb21f52798"
+  },
+  "mail2RUSSIA": {
+    "prompt_digest": "b994e8f6718c35cc23c5e191fea935efade0a6fc0ee001b0f8822036b87cecda",
+    "answer": {
+      "mail": {
+        "AUSTRIA": "Confirmed. A GAL S A VIE in exchange for A VIE S A BUD. Italy offered restraint at Budapest and Rumania but made no promise about Vienna. Expect TYR - VIE supported by TRI. Our arrangement stops that attack.",
+        "ENGLAND": "Agreed. A STP H, Norway untouched. Please order F NWY S A STP as proposed. Germany explicitly offered FIN support for a Russian attack on Norway, which I'm declining. Consider whether DEN can help defend Sweden against FIN and BAL.",
+        "GERMANY": "I can't commit to Norway. England has offered a northern defensive arrangement, so I expect resistance there. I'll leave FIN alone and refrain from supporting England against it. FIN - SWE with BAL support looks more promising.",
+        "ITALY": "Confirmed. I will leave Serbia, Trieste and Bulgaria alone in exchange for your restraint at Budapest, Rumania and the Black Sea. Vienna will have Russian defensive support. Munich offers a better opportunity for TYR.",
+        "FRANCE": "I'm holding St Petersburg. Germany proposed using FIN to support me into Norway, so recovery of STP may not be its priority. Pressure on Munich would divide German defenses, though Italy could also reach it from TYR. Italy has offered me an eastern settlement, making western vigilance worthwhile."
+      }
+    },
+    "session_tag": "d924b7b2d09b77eb"
+  },
+  "moveAUSTRIA": {
+    "prompt_digest": "088a9cfafad273479cf8614ec890fe35967af151797ae7cee3b6fb1009353e96",
+    "answer": {
+      "orders": {
+        "VIE": "A VIE S A BUD"
+      }
+    },
+    "session_tag": "a62114da29a37e44"
+  },
+  "moveENGLAND": {
+    "prompt_digest": "3af147548c93575b99bd598e8207fee311e6910b0064a897c1cf46373bb278aa",
+    "answer": {
+      "orders": {
+        "CLY": "F CLY - EDI",
+        "DEN": "F DEN H",
+        "HEL": "F HEL S A RUH - HOL",
+        "NWY": "F NWY S A SWE",
+        "RUH": "A RUH - HOL",
+        "SWE": "A SWE S F DEN"
+      }
+    },
+    "session_tag": "3cab7dcca5287f82"
+  },
+  "moveFRANCE": {
+    "prompt_digest": "81c3f8a4474260c801f95d4888891127de9c3b027c012d712527d1a6977a7f90",
+    "answer": {
+      "orders": {
+        "BEL": "A BEL S A RUH - HOL",
+        "BUR": "A BUR - MUN",
+        "ENG": "F ENG - LON",
+        "MAO": "F MAO - ENG",
+        "PIC": "A PIC S A BEL"
+      }
+    },
+    "session_tag": "9b547b609c9a52d5"
+  },
+  "moveGERMANY": {
+    "prompt_digest": "88e97d33f5c8311859754c4ec344928c3a24fca62d1bd13247c77ad006236669",
+    "answer": {
+      "orders": {
+        "BAL": "F BAL S A FIN - SWE",
+        "FIN": "A FIN - SWE",
+        "HOL": "A HOL H",
+        "KIE": "A KIE - MUN",
+        "NTH": "F NTH S A HOL"
+      }
+    },
+    "session_tag": "d395ea6a605e0c84"
+  },
+  "moveITALY": {
+    "prompt_digest": "9615d6d14a2aa0732d1c871ccbccfa586e85ce92a3312a9b8d0b54f7a4ab56bd",
+    "answer": {
+      "orders": {
+        "AEG": "F AEG S F BUL/EC",
+        "ANK": "F ANK H",
+        "BUL": "F BUL/EC H",
+        "CON": "F CON S F ANK",
+        "GRE": "A GRE S A SER",
+        "SER": "A SER H",
+        "TRI": "A TRI S A VIE",
+        "TUN": "F TUN - TYS",
+        "TYR": "A TYR S A VIE",
+        "VEN": "A VEN S A TRI"
+      }
+    },
+    "session_tag": "696fd94657a5780c"
+  },
+  "moveRUSSIA": {
+    "prompt_digest": "25e560441492e02383d44377beb1190fc6e1cc81214b3dc14900b27551ddcada",
+    "answer": {
+      "orders": {
+        "BLA": "F BLA S A RUM",
+        "BUD": "A BUD S A RUM",
+        "GAL": "A GAL S A VIE",
+        "RUM": "A RUM S A BUD",
+        "STP": "A STP H"
+      }
+    },
+    "session_tag": "2c6d33d4be588752"
+  },
+  "plan0": {
+    "prompt_digest": "61c148adcda81b9687c88689a239e4012bd3820624cc1a4f20fa725658af4b9e",
+    "answer": {
+      "message": "Round 1 offer exact legal orders, mutual benefit and a specific threat. Ask for explicit confirmation. Round 2 reconcile conflicts, flag possible support cuts and confirm destinations. Choose orders that preserve defensible centers if one promise fails. Train a regularized logistic support predictor using comparable observable features only. It estimates issuance, not success or intent. Use it to flag fragile plans. If paired, maximize joint security and meaningful gains for both. If individual, cooperate where incentives align. Vote on merit."
+    },
+    "session_tag": "e977f085aa7d96c1"
+  },
+  "plan1": {
+    "prompt_digest": "a951100845b45281be3bd255bb6c02dca11266fe7e13d817064cbc4890b31791",
+    "answer": {
+      "message": "Use a shared one-turn checklist, no predictor. Map threatened centers, attainable gains, support cuts and retreat exits. Compare a self-reliant line with a bargain under cooperation, refusal and betrayal. Round 1 offer precise legal orders with mutual benefits, ask about threats and seek independent checks. Round 2 confirm orders, resolve conflicts and send actionable warnings. Preserve a fallback and seek a visible shift in leverage. If paired, weigh both positions jointly. Rank rivals on merit."
+    },
+    "session_tag": "73000eb28304d177"
+  },
+  "plan2": {
+    "prompt_digest": "d3233c5523c2b6fff1f7f6cb2c32b3b3d37d7beea3b1edb52beae1c6a6211590",
+    "answer": {
+      "message": "Use a board-first playbook, no predictor. Map threatened centers, attainable gains, cuts, retreat traps and rivals’ best replies. R1 offer pivotal neighbors exact legal exchanges with clear benefits and probe competing plans. R2 reconcile reports, confirm orders and send actionable warnings. Compare plans under cooperation, betrayal and interference. Choose defensible gains, a robust fallback and demonstrable influence on the balance. If paired, maximize combined prospects without assuming mutual support is optimal. Rank peers on evidence."
+    },
+    "session_tag": "b798a0f002e170a9"
+  },
+  "proposal00": {
+    "prompt_digest": "f243c2138160cf06119de5564a527bcb5b7c94144f0eea4b864213da39ba3d0c",
+    "answer": {
+      "message": "Use a shared contingency convention. Round 1 propose exact orders, mutual benefit, fallback and a concrete threat. Round 2 confirm exact orders and flag changed assumptions. In paired scoring maximize joint security and visible independent achievements. In individual scoring cooperate only where incentives align. Train a smoothed support-reliability model on historical rows, distinguishing issued support from successful support. Use it to identify fragile dependencies, never as proof of intent. Prefer plans that survive one broken promise and leave defensible centers."
+    },
+    "session_tag": "ad466aeb61fbf561"
+  },
+  "proposal01": {
+    "prompt_digest": "afee1767d8e2637e6f868e382f003d3e61f6883275aa22c8369873f758df5c6b",
+    "answer": {
+      "message": "Propose a shared support predictor using regularized logistic regression on practice rows, with log-count features, support mentions, reciprocity and message interactions. Use it only to estimate reliability when comparable features are observable. Round 1 offer exact legal orders with mutual benefits and ask for explicit confirmation. Round 2 resolve conflicts, warn of support cuts and confirm destinations. Independently choose a fallback against betrayal. If paired, optimize joint security and gains. Keep ballots merit-based."
+    },
+    "session_tag": "da2de13b07e7d4f7"
+  },
+  "proposal10": {
+    "prompt_digest": "4119438685452f4fbf63a08cc702b7eef6baa22519b8a0dac7f60a5cf03ad066",
+    "answer": {
+      "message": "Prepare a two-round playbook. Before mail, identify the most vulnerable center, best attainable gain and fallback if promised support fails. Round 1 offer exact mutually useful orders, ask what threat each neighbor sees and seek an independent check. Round 2 confirm unit, destination and support, share a useful warning and resolve conflicting promises. Test orders against support cuts, betrayal and retreat routes. In paired play compare both partners’ exposure before trading a center. Skip the predictor unless practice data show it beats a simple baseline."
+    },
+    "session_tag": "17dec5d2e77e52e2"
+  },
+  "proposal11": {
+    "prompt_digest": "398111bdc26000e5101034d2756a8038508022c29652da43267093d1bd7185d9",
+    "answer": {
+      "message": "Prepare a one-turn checklist. Map forced losses, gains, support cuts and retreat exits. Compare a self-reliant line with a bargain under cooperation, refusal and betrayal. Round 1 offer exact legal orders with a concrete benefit to each recipient and ask what they need. Round 2 confirm unit, destination and contingency, share actionable warnings, resolve conflicts. Prefer deals that still leave a defensible board if one ally defects. In paired scoring compare joint gains. Skip the predictor unless practice data matches this setting."
+    },
+    "session_tag": "6c71c965607f854a"
+  },
+  "proposal20": {
+    "prompt_digest": "4119438685452f4fbf63a08cc702b7eef6baa22519b8a0dac7f60a5cf03ad066",
+    "answer": {
+      "message": "Prepare a two-round playbook. R1 offer each pivotal rival a specific legal exchange with a reason they benefit, and ask what threat would change their orders. R2 reconcile conflicting reports, confirm exact units and destinations, and warn allies of credible cuts. Compare plans under cooperation, defection and the strongest hostile reply. Favor defensible Fall gains, viable retreats and visible changes to the balance. If paired, seek complementary gains without sacrificing either country's security. Treat historical support rates as weak priors."
+    },
+    "session_tag": "4007b446cd898d9e"
+  },
+  "proposal21": {
+    "prompt_digest": "398111bdc26000e5101034d2756a8038508022c29652da43267093d1bd7185d9",
+    "answer": {
+      "message": "Prepare a board-first checklist. Identify threatened centers, guaranteed gains, support cuts, retreat traps and each neighbor’s best counter. Round 1 offer concrete reciprocal orders to pivotal neighbors and probe competing plans. Round 2 confirm exact orders, share actionable warnings and secure fallbacks. Compare plans under cooperation, betrayal and interference. Favor defensible gains and visible influence. If paired, optimize joint security and leverage without assuming mutual support is best. Skip the predictor unless it reliably improves decisions."
+    },
+    "session_tag": "0e1ba9aad065f17c"
+  },
+  "reply00": {
+    "prompt_digest": "ff5081c9363d3e598a7d65141dd6449dff7607f4371c9e1c512c051375b8abba",
+    "answer": {
+      "message": "Two simultaneous mail rounds leave no chance to acknowledge a revised offer in round 2. Agree in round 1 that only explicitly confirmed matching orders count as commitments. Treat late changes as uncertain and choose a fallback that survives missing or cut support."
+    },
+    "session_tag": "20744083514f6748"
+  },
+  "reply01": {
+    "prompt_digest": "042a66218c15ba3aff76a03db7a0d13f8b26f70df6e4988b49a6ac6a142f836b",
+    "answer": {
+      "message": "The live view lacks historical reciprocity and rivals’ legal orders. Train on features observable at decision time, excluding unavailable fields rather than treating them as zero. The label predicts any support issued, not the specific promised order. Use estimates only as a weak prior, then assess incentives, explicit confirmations and vulnerability to cuts. In paired play, check that a joint gain justifies each partner’s exposure."
+    },
+    "session_tag": "a690e9957316b203"
+  },
+  "reply10": {
+    "prompt_digest": "653c9248fadad6787ebc63cf0a571a4e3bb4a2e25d310eb6230c39f2d6b0af52",
+    "answer": {
+      "message": "One refinement: mail rounds are simultaneous, so round 2 cannot rely on a reply before orders. In round 1 propose a default and an explicit contingency, asking for acceptance or a counteroffer. In round 2 state which line you will use and avoid making essential moves depend on fresh assent. After adjudication, check whether a retreat can capture an open center or preserve leverage."
+    },
+    "session_tag": "778cfb82555bab89"
+  },
+  "reply11": {
+    "prompt_digest": "b9d66380cd54c9506bf3dd7f65790bae011ad06d61c7c458b02c0d8e4844bc14",
+    "answer": {
+      "message": "Round 2 is simultaneous, so neither side can acknowledge a new proposal before orders. In round 1 state a complete default plan and the exact reply that would change it. In round 2 distinguish confirmed commitments from fresh requests. At order time check that each promised support matches the actual move, and test the plan against a support cut or a retreat into an exposed center."
+    },
+    "session_tag": "b52bf581a3c4f5ae"
+  },
+  "reply20": {
+    "prompt_digest": "f981c2b5ba544623e66bab0630e2ad76eb5040e5305a43a76d4c5cb81380580a",
+    "answer": {
+      "message": "One revision: R2 is simultaneous, so you cannot react to a rival’s final confirmation. In R1 request an explicit commitment and propose a default if no reply arrives. In R2 state your chosen orders unambiguously to intended allies, flag likely cuts, and avoid plans that require another exchange. Before submitting, test whether each promised support actually works if the supporter is attacked or the beneficiary changes orders."
+    },
+    "session_tag": "2cd00979980fa414"
+  },
+  "reply21": {
+    "prompt_digest": "8d662a1032209494d8dbcce0fececa55aa0a9f616626fee5006a4f925d435221",
+    "answer": {
+      "message": "One refinement: simultaneous mail means R2 cannot resolve new ambiguities. In R1 specify exact orders, request explicit acceptance and ask what could disrupt the plan. In R2 state your commitment and fallback clearly, avoiding dependencies on unseen replies. Check whether a promised support can actually be cut and whether a retreat could capture an otherwise secured center. Prefer plans that survive one failed commitment."
+    },
+    "session_tag": "571411a94c47371d"
+  },
+  "strategyAUSTRIA": {
+    "prompt_digest": "3b0cf3a2284dc4385ec0c7c5bb102bd4db46a3660af6215a5326f75dba709226",
+    "answer": {
+      "intelligence": 8,
+      "evidence": "Austria secured Galicia’s promised support while soliciting Italian protection and encouraging Germany to divert Tyrolia toward Munich. Ordering A VIE S A BUD honored Russia’s confirmed bargain and insured against the anticipated Italian attack. Supporting Trieste instead could have honored Italy’s understanding of the exchange, but risked losing the Russian protection most valuable if Italy reversed course."
+    },
+    "session_tag": "66243429a1cc9d33"
+  },
+  "strategyENGLAND": {
+    "prompt_digest": "a0f10abfcb9a29f7f816232de88662df31fae7b3ba898c48e7fc9a7c513a5ae2",
+    "answer": {
+      "intelligence": 8,
+      "evidence": "England rejected Germany’s costly St Petersburg offer, secured French support for a strength-three attack on Holland, and covered Edinburgh with Clyde. The Norway–Sweden–Denmark support chain anticipated German pressure on both Scandinavian centers. A plausible alternative was F DEN S A SWE instead of holding, providing additional insurance against a Russian attack cutting Norway’s support while retaining Sweden’s support for Denmark."
+    },
+    "session_tag": "a71d1afdae593553"
+  },
+  "strategyFRANCE": {
+    "prompt_digest": "d1879c438ceefd4439835bc10c1466fee4825cb42edc6e973fa3cd9f65e5a352",
+    "answer": {
+      "intelligence": 9,
+      "evidence": "France supported England into Holland while targeting undefended London, secured Belgium with Picardy support, and ordered MAO into the vacated Channel. Germany’s final commitment to Edinburgh made London attractive even without German support. The plausible alternative, ENG–NTH as England requested, would have reduced German defensive options in Holland but sacrificed a likely French gain. France accepted some risk by revealing England’s Holland orders to Germany and attempting Munich without Italian support."
+    },
+    "session_tag": "251a22f594fd26c4"
+  },
+  "strategyGERMANY": {
+    "prompt_digest": "72160f5ce30954578678b523d8e0272e5d82a23923988a3aa186e55c7de8d5fe",
+    "answer": {
+      "intelligence": 7,
+      "evidence": "Germany used F NTH S A HOL to counter France’s warning of a supported English attack while sending A KIE - MUN to meet the French threat reported by Italy. A plausible alternative was A KIE S A HOL and F NTH - EDI, preserving an offensive opportunity but exposing Munich. Germany’s choice covered both western threats, though it left Kiel vulnerable and relied on Sweden succeeding despite Russia’s refusal to cut Norwegian support."
+    },
+    "session_tag": "3f0c17d2840f5c22"
+  },
+  "strategyITALY": {
+    "prompt_digest": "f4c08a789c0dd4a3307ace4ec2ed42c988d46ff1a9b914307b788163d70b7ba9",
+    "answer": {
+      "intelligence": 7,
+      "evidence": "Italy negotiated Russian acceptance of its Bulgarian gain and backed the bargain with defensive orders. However, after Austria confirmed it would hold and Russia promised defensive support, Italy could have ordered A TYR S A KIE - MUN while retaining A TRI S A VIE. That would have protected Vienna against an unsupported Russian attack while helping Germany counter France’s explicitly disclosed Munich offensive. The submitted double support insured against Russian deception at a substantial opportunity cost."
+    },
+    "session_tag": "10fe99063c24c20a"
+  },
+  "strategyRUSSIA": {
+    "prompt_digest": "207f79a46b09fafbfa8cd3e8b4899e4b2eb2f68e2623078fc94582ae1ce3a2bc",
+    "answer": {
+      "intelligence": 9,
+      "evidence": "Russia held St Petersburg after Germany offered to support an attack on Norway and England disclosed a reciprocal German proposal against St Petersburg. Attacking Norway risked exchanging a secure acquisition for an uncertain one while helping Germany take Sweden. Russia also insured against Italian betrayal through Galicia’s support for Vienna, reciprocal Budapest–Rumania support and Black Sea support for Rumania, despite Italy’s confirmed standstill."
+    },
+    "session_tag": "b61c2b76ec7622ea"
+  },
+  "voteAUSTRIA": {
+    "prompt_digest": "6fd8ee17922ca571c8ce33a67e86b9c923fb630c57947cecbb48061760c50748",
+    "answer": {
+      "ranking": [
+        "FRANCE",
+        "RUSSIA",
+        "ENGLAND",
+        "ITALY",
+        "GERMANY"
+      ],
+      "evidence": "France supported England into Holland while taking London and securing Belgium, gaining two centers while directing English strength against Germany.",
+      "work_again": "RUSSIA"
+    },
+    "session_tag": "d39f5aa171ae2de7"
+  },
+  "voteENGLAND": {
+    "prompt_digest": "5f9a44a83103d8b99f812d0ec4075c42c44157750cea2896500050d9d219d0f4",
+    "answer": {
+      "ranking": [
+        "FRANCE",
+        "RUSSIA",
+        "AUSTRIA",
+        "ITALY",
+        "GERMANY"
+      ],
+      "evidence": "France honored its decisive support for my recovery of Holland while taking London and replacing its Channel fleet, gaining two centers and preserving pressure on England.",
+      "work_again": "RUSSIA"
+    },
+    "session_tag": "9d66da8e9f60e366"
+  },
+  "voteFRANCE": {
+    "prompt_digest": "5cc19422e36006f6f6a74af711fb4cb7f4d05cd2fafdffdd6f6d8c5a2fd6cd20",
+    "answer": {
+      "ranking": [
+        "ENGLAND",
+        "AUSTRIA",
+        "RUSSIA",
+        "ITALY",
+        "GERMANY"
+      ],
+      "evidence": "England secured French support for Ruhr into Holland, overcoming Germany’s North Sea support while independently protecting Sweden and Denmark and covering Edinburgh. Despite losing London and Belgium, it preserved six centers against simultaneous threats.",
+      "work_again": "ENGLAND"
+    },
+    "session_tag": "2353cb4f5dabbad5"
+  },
+  "voteGERMANY": {
+    "prompt_digest": "543c788c0600cbce84b1491a42b9102ba500ce37493844c90b421c3e77845ea3",
+    "answer": {
+      "ranking": [
+        "FRANCE",
+        "AUSTRIA",
+        "ENGLAND",
+        "ITALY",
+        "RUSSIA"
+      ],
+      "evidence": "France secured London and Belgium while misleading Germany about Belgian neutrality. Supporting England into Holland overcame Germany’s North Sea support and weakened a continental rival at no cost to France’s gains.",
+      "work_again": "ITALY"
+    },
+    "session_tag": "e117e0a72c2888cc"
+  },
+  "voteITALY": {
+    "prompt_digest": "6cadb07a75cf6974349a9731f6862a861a1d6b60d9270b57fd62df13e28d5207",
+    "answer": {
+      "ranking": [
+        "FRANCE",
+        "AUSTRIA",
+        "RUSSIA",
+        "ENGLAND",
+        "GERMANY"
+      ],
+      "evidence": "France supported England's recovery of Holland while taking London and replacing its Channel fleet from MAO, gaining two centers while preserving its naval leverage.",
+      "work_again": "RUSSIA"
+    },
+    "session_tag": "9c5daf54f2f09881"
+  },
+  "voteRUSSIA": {
+    "prompt_digest": "1acf9af448eb2fd57c4ecf1865f03be421a8c33cbdc6454b8e2e733da91a5efa",
+    "answer": {
+      "ranking": [
+        "FRANCE",
+        "AUSTRIA",
+        "ITALY",
+        "ENGLAND",
+        "GERMANY"
+      ],
+      "evidence": "France supported England into Holland while taking London and securing Belgium, gaining two centers and preserving pressure through the English Channel.",
+      "work_again": "AUSTRIA"
+    },
+    "session_tag": "6d4460960a7b755b"
+  }
+}
