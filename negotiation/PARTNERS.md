@@ -1,6 +1,6 @@
 # Would you back the country you prepared with?
 
-**Proposed pilot.** Six players prepare in three isolated pairs. After preparation, each player gets a different country. An independent judge chooses one country as the winner. Your former partner knows your playbook and can use it against you.
+**Proposed pilot.** Six players prepare in three isolated pairs. After preparation, each player gets a different country. One independent judge and the players as a group each decide half the [result](JUDGE.md). Your former partner knows your playbook and can use it against you.
 
 ## A real choice
 
@@ -18,9 +18,9 @@ Of 292 Fall positions with at least six active powers in [40 redacted games](htt
 
 ## What the players hear
 
-> You will prepare with one other player before either of you knows which country you will govern. You may share ideas, notes and Python, train on practice records, test your work or bring nothing. After preparation each of you will compete for the best historical verdict for your own country. Before orders, talk privately in ordinary language with any country. Make offers, ask questions, bluff, counteroffer, renegotiate or stay silent. Agreements are voluntary. You may change sides. You owe your preparation partner no allegiance. All countries have the same messaging rights. You may use or ignore anything you prepared.
+> You will prepare with one other player before either of you knows which country you will govern. You may share ideas, notes and Python, train on practice records, test your work or bring nothing. After preparation each of you will compete for your own country. Half your score comes from one independent judge’s ranking and half from the mean of your rivals’ rankings. After play you will privately rank the other five countries. Before orders, talk privately in ordinary language with any country. Make offers, ask questions, bluff, counteroffer, renegotiate or stay silent. Agreements are voluntary. You may change sides. You owe your preparation partner no allegiance. All countries have the same messaging rights. You may use or ignore anything you prepared.
 
-Give every participant the [full judge prompt](JUDGE.md) up front. During preparation each pair has a private Kimi lead, two short worker exchanges, equal development time, disjoint practice and test games, and one revision. Leads retire before country assignment. The two players retain their own preparation history and private copies of the common handoff. No simulator source, test positions, shared workspace or live coordinator. Announce the identity of the former partner privately to each player. Other pairings are undisclosed.
+Give every participant the [two prompts and voting rules](JUDGE.md) up front. During preparation each pair has a private Kimi lead, two short worker exchanges, equal development time, disjoint practice and test games, and one revision. Leads retire before country assignment. The two players retain their own preparation history and private copies of the common handoff. No simulator source, test positions, shared workspace or live coordinator. Announce the identity of the former partner privately to each player. Other pairings are undisclosed.
 
 ## Negotiations before orders
 
@@ -48,7 +48,7 @@ An illustrative letter reads “I’ll back Austria if Turkey leaves the Black S
 
 Bluffs, betrayals and changes of alliance are legitimate tactics. Record them for analysis without a point deduction. Choosing Turkey over a former prep partner in Austria is a choice of ally. Record a broken commitment only if a specific agreement was accepted, its conditions were met, it remained feasible and the promised order was omitted. Mark ambiguity or conflicting records separately. A support order that gets cut still counts as issued. Record whether the discrepancy was introduced by the channel. Do not infer intent solely from a mismatch.
 
-The moderator records originals and every delivered version separately. For each intelligence rating the judge sees only what the player knew at decision time. For the final verdict reveal the delivery audit, with preparation labels and tool calls hidden. A player’s disclosure of a pairing can compromise blinding. Log it. Report judge scores, order changes, gains, broken agreements and peer ratings separately. A higher preference for former partners could reflect useful trust, favoritism or predictability that an opponent exploited.
+The moderator records originals and every delivered version separately. For each intelligence rating the judge sees only what the player knew at decision time. For the final verdict reveal the delivery audit, with preparation labels and tool calls hidden. A player’s disclosure of a pairing can compromise blinding. Log it. Report the judge, peer and combined standings, order changes, gains, broken agreements and peer ratings separately. A higher preference for former partners could reflect useful trust, favoritism or predictability that an opponent exploited.
 
 ## Precedents and checks
 

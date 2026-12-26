@@ -3,6 +3,7 @@
 import json
 
 from coordination.experiment import cost
+from negotiation.election import examples as election_examples
 from replication.designs import ARMS, PROMPTS, RULES
 
 
@@ -104,6 +105,7 @@ def replication(root, totals):
     return {
         "studies": studies,
         "comparison": json.loads((directory / "comparison.json").read_text()),
+        "elections": election_examples(),
         "dispatch": json.loads((root / "rendezvous/pilot/results.json").read_text()),
         "city": json.loads((root / "rescue/city/summary.json").read_text()),
         "handoff": json.loads((root / "rescue/city/handoff_results.json").read_text()),

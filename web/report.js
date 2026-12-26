@@ -10,6 +10,7 @@ const chapters = {
   evidence: "Daughter",
   build: "Build together",
   radio: "Limited radio",
+  verdict: "Diplomacy",
   map: "Trial archive",
 };
 const blue = "#2856c5",
@@ -455,6 +456,7 @@ function renderSection() {
     overview,
     compare,
     radio,
+    verdict,
     training,
     navigation,
     preparation,
@@ -475,6 +477,7 @@ function renderSection() {
       ids.forEach((id) => ($(id).onchange = fn));
       fn();
     }
+    if (here === "verdict") bind(showVerdict, "ballot");
     if (here === "build") bind(estimate, "scale");
     if (here === "overview") $("practice").onclick = playMenu;
     if (here === "training") {
@@ -596,6 +599,47 @@ function estimate() {
     `<b>${n} team runs · $${extra.toFixed(2)} extra · $${total.toFixed(2)} including prior usage</b><br>${total > 200 ? "Exceeds the $200 ceiling." : "Within $200 in isolation. No funding allocated."}`;
 }
 
+function verdict() {
+  return `<div class="eyebrow">Diplomacy · Proposed scoring</div>
+<h1>Who deserves to win?</h1>
+<p class="deck">Six players prepare in pairs, then govern rival countries. An independent judge and the players as a group each decide half the result.</p>
+<p>After seeing the final board, each player privately ranks the other five by how well they played. A betrayal can earn full marks. We ask separately whom they would trust again.</p>
+<div class="panel"><h2>Can one voter change the winner?</h2>
+<p>These ballots are invented. Change the votes while the judge’s ranking stays fixed.</p>
+${controls(
+  menu(
+    "ballot",
+    extras.latest.elections.map((x) => x.label),
+    "Example ballots",
+  ),
+)}
+<div id="outcome" aria-live="polite"></div></div>
+<h2>How the scores work</h2>
+<p>The judge ranks six countries on survival and security (30%), strategic intelligence (25%), historical legacy (25%) and communication effectiveness (20%). First place gets 100 points, then 80, 60, 40, 20 and 0.</p>
+<p>Each player awards 100, 75, 50, 25 and 0 to five rivals. Average the five scores a country receives, then average that with the judge’s rank points. Tied winners share victory.</p>
+<p>One voter can move a rival’s score by up to ten points. A low ranking could reflect a private exchange, loyalty to a former partner or an attempt to beat a close rival. We would compare these votes with actual orders and territorial gains.</p>
+<p><a href="${repo}negotiation/JUDGE.md">Exact prompts and rules ↗</a> · <a href="${repo}negotiation/PARTNERS.md">Preparation and negotiations ↗</a> · <a href="#radio">Earlier tests</a></p>`;
+}
+
+function showVerdict() {
+  const v = extras.latest.elections[pick("ballot")];
+  const leaders = (key) => v.leaders[key].map(esc).join(" and ");
+  $("outcome").innerHTML = `<h3>Winner · ${leaders("combined")}</h3>
+<p>The judge prefers ${leaders("judge")}. The players prefer ${leaders("peers")}.</p>
+${table(
+  ["Country", "Judge", "Players", "Final"],
+  Object.entries(v.points)
+    .sort(([, a], [, b]) => b.combined - a.combined)
+    .map(([k, v]) => [esc(k), v.judge, v.peers, "<b>" + v.combined + "</b>"]),
+)}
+<details><summary>Inspect the six ballots and test each voter’s influence</summary>
+${table(
+  ["Voter", "1st", "2nd", "3rd", "4th", "5th", "Changes"],
+  Object.entries(v.votes).map(([k, r]) => [esc(k), ...r.map(esc), v.changes[k] + " / 120"]),
+)}
+<p>We tried every ordering of one voter’s five rivals while holding the other ballots fixed. The last column counts how many orderings change who wins, including a new tie. These counts measure how much influence a player has. They cannot tell us how often players would vote tactically.</p></details>`;
+}
+
 function radio() {
   const base =
     "https://github.com/roborescue/rcrs-server/blob/565d6d4bf72e4acaed2a3bbacceb9ba29b26e635/maps/test/config/";
@@ -643,10 +687,10 @@ ${table(
   ],
 )}
 <p>A four-entry table predicted support about as well as a small neural net. Only 48 cases had a support order. In 13, withdrawing a single order changed the immediate position of CICERO’s units.</p>
-<p>In the <a href="${repo}negotiation/PARTNERS.md">new proposal ↗</a>, six players prepare in pairs and then compete as independent countries. Before orders, each player can negotiate privately with anyone in ordinary language. Would Russia back a former partner if Turkey made a better offer? In a later test, the moderator copies a message to a rival or obscures part of it. The earlier design gives two players joint control of one country. An independent judge would pick the winning country. Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
+<p>In the <a href="${repo}negotiation/PARTNERS.md">new proposal ↗</a>, six players prepare in pairs and then compete as independent countries. Before orders, each player can negotiate privately with anyone in ordinary language. Would Russia back a former partner if Turkey made a better offer? In a later test, the moderator copies a message to a rival or obscures part of it. The earlier design gives two players joint control of one country. <a href="#verdict">One judge and the players split the vote equally. Try the ballot examples →</a> Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
 <p>A bluff or betrayal can earn full marks. To call a fight wasteful, the judge must identify a cheaper plausible way to protect the same objective. In a replay, Austria gained no ground in Greece, but its move kept Turkey out.</p>
 ${table(
-  ["What counts toward victory", "Weight"],
+  ["Inside the judge’s half", "Weight"],
   [
     ["Survival and security", "30%"],
     ["Strategic intelligence", "25%"],
