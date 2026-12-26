@@ -48,7 +48,9 @@ class Selection(unittest.TestCase):
 
     @patch("nextstudy.source_check.check")
     def test_revise_or_exhaust(self, _):
-        args = SimpleNamespace(selection="majority", games=self.folder, stage="finish")
+        args = SimpleNamespace(
+            selection="majority", games=self.folder, stage="finish", press_games=0
+        )
         for passes in (False, True):
             self.api.one.side_effect = lambda pair: dict(self.item, memo=pair[0])
 
