@@ -24,6 +24,38 @@ def fixture():
 
 
 class Lab(unittest.TestCase):
+    @patch("negotiation.workshop.scenarios", return_value=[])
+    def test_same_optional_library_for_both_arms(self, _):
+        from unittest.mock import Mock
+
+        from .workshop import CUES, kickoff
+
+        api = Mock()
+        api.batch.return_value = {"idea1": {"message": ""}, "idea2": {"message": ""}}
+        api.one.return_value = {"message": ""}
+        for enabled in ("0", "1"):
+            with patch.dict("os.environ", {"DIPLOMACY_MLX": enabled}):
+                prompts = []
+                for arm, cue in CUES.items():
+                    lead, _, _ = kickoff(api, arm, [])
+                    self.assertEqual("MLX" in lead, enabled == "1")
+                    prompts.append(lead.replace(cue, ""))
+                self.assertEqual(*prompts)
+
+    def test_frozen_environment(self):
+        from .consult import read_bundle
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp, "frozen.txt")
+            path.write_text('{"mlx":true}')
+            with (
+                patch.dict("os.environ", {"DIPLOMACY_MLX": "0"}),
+                self.assertRaises(ValueError),
+            ):
+                read_bundle(path.parent)
+            with patch.dict("os.environ", {"DIPLOMACY_MLX": "1"}):
+                self.assertTrue(read_bundle(path.parent)["mlx"])
+
     def test_split(self):
         with tempfile.TemporaryDirectory() as tmp:
             for i in [*EXCLUDE, *range(34)]:
@@ -76,6 +108,7 @@ class Lab(unittest.TestCase):
 
 
 class TestCarry(unittest.TestCase):
+    @patch.dict("os.environ", {"DIPLOMACY_MLX": "0"})
     def test_note_only_and_focal_access(self):
         import hashlib
 

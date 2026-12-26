@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from .bench import ask, fit, private_view
-from .helper import reviewed
+from .helper import mlx_enabled, reviewed
 from .practice import scenarios
 from .rehearse import compact, json_load
 from .subscription import HEADER
@@ -34,6 +34,7 @@ def freeze(folder, key, submission, train, probes):
     serialized = compact(
         {
             "version": key,
+            **({"mlx": True} if mlx_enabled() else {}),
             "state": state,
             "digest": hashlib.sha256(code.encode()).hexdigest(),
         }
@@ -43,12 +44,19 @@ def freeze(folder, key, submission, train, probes):
     path.write_text(serialized)
 
 
+def read_bundle(folder):
+    bundle = json.loads((folder / "frozen.txt").read_text())
+    if bundle.get("mlx", False) != mlx_enabled():
+        raise ValueError("Match DIPLOMACY_MLX to the preparation environment")
+    return bundle
+
+
 def tryout(api, train, req):
     folder = Path(api.folder)
     result = json.loads((folder / "handoff.txt").read_text())
     if result["version"] == "notes":
         return
-    bundle = json.loads((folder / "frozen.txt").read_text())
+    bundle = read_bundle(folder)
     if bundle["version"] != result["version"]:
         raise ValueError("Changed handoff")
     source = folder / (result["version"] + ".py")
@@ -90,7 +98,7 @@ def respond(api, train, req):
     folder = api.folder
     if json.loads((folder / "handoff.txt").read_text())["version"] == "notes":
         return
-    bundle = json.loads((folder / "frozen.txt").read_text())
+    bundle = read_bundle(folder)
     code = (folder / (bundle["version"] + ".py")).read_text()
     if hashlib.sha256(code.encode()).hexdigest() != bundle["digest"]:
         raise ValueError("Changed code")

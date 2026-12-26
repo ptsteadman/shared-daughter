@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from .bench import private_view
-from .consult import consult
+from .consult import consult, read_bundle
 from .practice import dataset, scenarios, stats
 from .subscription import Sessions
 from .workshop import probe
@@ -31,7 +31,7 @@ def report(folder, data):
     }
     if summary["version"] == "notes":
         return result
-    bundle = json.loads((folder / "frozen.txt").read_text())
+    bundle = read_bundle(folder)
     code = (folder / (summary["version"] + ".py")).read_text()
 
     if hashlib.sha256(code.encode()).hexdigest() != bundle["digest"]:

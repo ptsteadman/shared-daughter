@@ -1,6 +1,7 @@
 """Run pre-reviewed, byte-matched private tools inside the existing macOS sandbox."""
 
 import json
+import os
 import subprocess
 import tempfile
 from collections import Counter
@@ -57,14 +58,26 @@ def reviewed(folder, name, submission):
     return code
 
 
+MLX_SETUP = """import mlx.core as mx
+mx.set_memory_limit(2 * 1024**3)
+mx.set_cache_limit(256 * 1024**2)
+mx.random.seed(2)
+"""
+
+
+def mlx_enabled():
+    return os.environ.get("DIPLOMACY_MLX") == "1"
+
+
 def execute(code, *, worker=WORKER, **payload):
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
         (root / "team.py").write_text(code)
-        (root / "invoke.py").write_text(worker)
+        mlx = mlx_enabled()
+        (root / "invoke.py").write_text((MLX_SETUP if mlx else "") + worker)
         (root / "input.json").write_text(json.dumps(payload))
         p = subprocess.run(
-            command(root, "invoke.py"),
+            command(root, "invoke.py", mlx=mlx),
             input=b"",
             check=False,
             cwd=root,

@@ -9,7 +9,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def command(work, script, *args):
+def command(work, script, *args, mlx=False):
     if sys.platform != "darwin":
         raise RuntimeError("Use the reviewed macOS execution environment")
     work = work.resolve()
@@ -24,6 +24,15 @@ def command(work, script, *args):
         Path("/usr/lib"),
         Path("/usr/share/zoneinfo"),
     ]
+    if mlx:
+        package = numpy.parent / "mlx"
+        if (
+            not package.is_dir()
+            or package.is_symlink()
+            or package.resolve().parent != numpy.parent
+        ):
+            raise RuntimeError("Install MLX alongside NumPy in an external environment")
+        allowed.append(package)
     if any(ROOT.is_relative_to(p) or p.is_relative_to(ROOT) for p in allowed):
         raise RuntimeError(
             "Keep the checkout separate from runtime and scratch folders"

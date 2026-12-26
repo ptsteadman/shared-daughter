@@ -9,7 +9,7 @@ Both preparation conditions get the same resources. Two workers each send one pr
 | Resource | Available now |
 |---|---|
 | Practice data | Public positions, available bilateral letters in order, legal orders, actual orders and support labels. Includes both perspectives. Missing correspondence can reflect redaction. |
-| Local compute | Python, standard library and NumPy. Up to four builds with 30 CPU minutes per build and up to 32 MiB of JSON output. No architecture menu. No GPU or external packages. |
+| Local compute | Python, standard library and NumPy. Up to four builds with 30 CPU minutes per build and up to 32 MiB of JSON output. No architecture menu. The rehearsal used CPU only. New runs can opt into MLX on Apple Silicon. |
 | Scenario agents | Up to 12 fresh subscription sessions per lead. Choose among six practice situations, compose the offer, repeat or vary it. Each rival replies and chooses one unit’s order, which the controller checks against its legal menu. |
 | Feedback | Return development error against two baselines for optional support forecasts, plus the lead’s own numeric diagnostics and a private tool check. Earlier versions remain available. |
 | Handoff | Up to 2,400 characters with an editing turn if needed. Notes alone are valid. A private helper can suggest actions. Players choose whether to consult it and what to do. |
@@ -50,6 +50,29 @@ Two workers had two more practice positions to negotiate. Both skipped the helpe
 The rehearsal used 51 ChatGPT subscription sessions and no Bedrock calls. Each lead chose its own synthetic letters and saw rival orders. Neither fitted simulated orders as if they were complete game data. The scenario data shaped planning. In this small trial, evidence for learning ends at forecast accuracy. Reprice before paid inference. Preserve voluntary use and include harder decisions with several credible conflicting offers.
 
 [All public role responses and feedback](turns.json) · [Selected weights](fit.json) · [Practice results and checks](results.json) · [Initial source](v1.py.txt)
+
+## Local GPU training
+
+The agent’s [selected predictor](v3.py.txt) already fits in **0.28 seconds** on the CPU. Three local runs took 279, 275 and 278 ms, including the isolated Python launch, input transfer, feature extraction, fitting and returning the result. They used the 1,824 training rows and an empty scenario list because the fit ignores scenarios.
+
+For a hardware check we wrote two separate classifiers. Both predicted support from word presence in the available letters. These measure compute cost only. Neither was chosen by a player or tested for forecast quality.
+
+| MLX model | CPU | Metal GPU | Faster device |
+|---|---:|---:|---|
+| 25 weights, logistic | 5.65 ms | 27.25 ms | CPU 4.8× |
+| 655,616 weights, two hidden layers | 64.82 ms | 39.78 ms | GPU 1.6× |
+
+[Timings](metal.json) are medians of four alternating runs on an M2 Max with 30 GPU cores and 32 GB unified memory. Each run used the same initial weights and 1,253 eligible training observations, five warmup steps and 80 measured steps with batches of 128. We synchronized each step and set VECLIB_MAXIMUM_THREADS to 1. Times exclude startup, feature extraction and saving. CPU and GPU training losses agreed within 0.0001 for each architecture. With only 63 positive outcomes across 24 games, more capacity could easily overfit.
+
+To enable [MLX](https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html), use an external Python 3.13 environment with NumPy and diplomacy installed. Run the [offline check](../metal.py) from the repository root.
+
+```sh
+python -m pip install --only-binary=:all: mlx==0.33.0
+export DIPLOMACY_MLX=1
+python -m negotiation.metal "$GAMES"
+```
+
+Use a new workshop log root and keep the flag set for both arms through play. Leave it unset to reproduce the original rehearsal. The flag makes MLX available. Leads choose whether to use it. The training worker sets a 2 GiB MLX allocator limit and a 256 MiB cache limit. These settings cover MLX allocations only. The 32 MiB JSON handoff limit remains in force. Before collecting any workshop turns the GPU check passes a matrix result to a separate advice worker and verifies denied reads of simulator code, two controller files, a reserved game and a private file in a sibling directory.
 
 ## Reproduction
 

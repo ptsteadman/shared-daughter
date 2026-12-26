@@ -3,7 +3,7 @@
 import hashlib
 import json
 
-from .consult import consult
+from .consult import consult, read_bundle
 from .records import province, supports
 from .rehearse import PAIRS, PLAYERS, RULES, compact, json_load
 
@@ -30,7 +30,7 @@ def load(folders, hide_focal=False):
             )
         if result["version"] == "notes" or (hide_focal and not i):
             continue
-        bundle = json.loads((folder / "frozen.txt").read_text())
+        bundle = read_bundle(folder)
         code = (folder / (result["version"] + ".py")).read_text()
         if (
             bundle["version"] != result["version"]

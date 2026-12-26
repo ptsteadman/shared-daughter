@@ -5,6 +5,7 @@ import json
 import logging
 from pathlib import Path
 
+from .helper import mlx_enabled
 from .practice import dataset, direct, scenarios, stats
 from .rehearse import RULES, compact
 from .subscription import Sessions
@@ -96,6 +97,12 @@ def probe(api, pool, requests):
 
 def kickoff(api, arm, train):
     intro = RULES + "\n" + BRIEF + "\n" + CUES[arm]
+    if mlx_enabled():
+        intro += (
+            "\nOptional local library for the lead and private tools: Apple MLX on Metal GPU "
+            "(import mlx.core as mx, mlx.nn, mlx.optimizers). Use mx.eval for lazy "
+            "operations and .tolist() for JSON. MLX allocator limit 2 GiB."
+        )
     people = {str(j): intro + f"\nYou are worker {j}. " for j in (1, 2)}
     ideas = api.batch(
         {
@@ -271,6 +278,10 @@ def main():
         + [f"v{i}{suffix}" for i in range(1, 5) for suffix in ("", "check")],
     )
     args = p.parse_args()
+    if mlx_enabled():
+        from .metal import preflight
+
+        preflight(args.games)
     api = Sessions(args.root / args.arm, args.chatgpt)
     data = dataset(args.games)
     lead, pool, req = kickoff(api, args.arm, data["train"])
