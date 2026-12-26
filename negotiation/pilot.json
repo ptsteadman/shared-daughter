@@ -1,0 +1,85 @@
+{
+  "rehearsal": {
+    "source": "447784",
+    "start": "F1908M",
+    "site": "MUN",
+    "moves": 1,
+    "supports": 4,
+    "pivotal": 1,
+    "automatic_disbands": 1
+  },
+  "games": [
+    {
+      "source": "434119",
+      "start": "F1906M",
+      "site": "SWE",
+      "moves": 3,
+      "supports": 12,
+      "pivotal": 4,
+      "automatic_disbands": 1
+    },
+    {
+      "source": "441488",
+      "start": "F1906M",
+      "site": "KIE",
+      "moves": 3,
+      "supports": 17,
+      "pivotal": 1,
+      "automatic_disbands": 1
+    },
+    {
+      "source": "444400",
+      "start": "F1905M",
+      "site": "VIE",
+      "moves": 3,
+      "supports": 3,
+      "pivotal": 0,
+      "automatic_disbands": 2
+    },
+    {
+      "source": "445034",
+      "start": "F1906M",
+      "site": "GRE",
+      "moves": 3,
+      "supports": 2,
+      "pivotal": 1,
+      "automatic_disbands": 1
+    }
+  ],
+  "paths_n_own_plus_partner": {
+    "collision": [
+      248,
+      203,
+      217
+    ],
+    "clear": [
+      752,
+      752,
+      721
+    ]
+  },
+  "dispatch_silent_radio": {
+    "fixed": [
+      73.5,
+      82.79
+    ],
+    "local": [
+      76.95,
+      84.54
+    ],
+    "other_city": [
+      70.42,
+      80.21
+    ]
+  },
+  "budget": {
+    "caps": {
+      "rehearsal": 10.0,
+      "diplomacy": 136.0,
+      "dispatch": 6,
+      "paths": 6
+    },
+    "new": 158.0,
+    "including_archived": 189.6
+  }
+}

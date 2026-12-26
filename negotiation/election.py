@@ -7,7 +7,7 @@ from statistics import mean
 from .verdict import tally
 
 
-def election(marks, ballots):
+def election(marks, ballots, *, pairs=None):
     """One ballot per country. Never infer a missing vote from the remaining ones."""
     scores, _ = tally(marks)
     n = len(scores)
@@ -39,8 +39,24 @@ def election(marks, ballots):
     for key in ("judge", "peers", "combined"):
         best = max(row[key] for row in result.values())
         leaders[key] = sorted(c for c, row in result.items() if row[key] == best)
+    team_result = {}
+    if pairs is not None:
+        if any(len(pair) != 2 for pair in pairs) or sorted(
+            c for pair in pairs for c in pair
+        ) != sorted(scores):
+            raise ValueError("Every country must belong to exactly one pair")
+        totals = [mean(result[c]["combined"] for c in pair) for pair in pairs]
+        team_result = {
+            "winning_pairs": [
+                list(pair)
+                for pair, total in zip(pairs, totals, strict=True)
+                if total == max(totals)
+            ],
+            "pair_points": [float(t) for t in totals],
+        }
     # Round only for display, once every ranking is final.
     return {
+        **team_result,
         "leaders": leaders,
         "points": {
             c: {k: float(v) for k, v in row.items()} for c, row in result.items()

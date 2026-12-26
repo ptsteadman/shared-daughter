@@ -2,6 +2,8 @@
 
 **Proposed rule.** One independent judge supplies half the result. The countries collectively supply the other half. Show both prompts and the scoring rule to players and leads before preparation. The engine settles orders.
 
+In the [paired variant](PROTOCOL.md), each country still submits a ballot and receives a country score. Partners share the mean of their two final scores. The highest pair wins. Tied pairs share victory.
+
 ## Sealed peer ballot
 
 > Rank every other player-controlled country from strongest to weakest play given its starting position. Use public events and your own correspondence. Cite one decision behind your first choice. A bluff or broken promise can be excellent play. Rank each rival once, with no ties. Leave yourself out.

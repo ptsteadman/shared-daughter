@@ -1,10 +1,12 @@
 # Would diplomats use a model they built together?
 
-**New proposal.** [Prepare in pairs, compete as six independent countries](PARTNERS.md). This tests whether shared preparation changes who players trust or betray.
+**[Current proposal](../PROPOSAL.md).** Compare individual and paired victory on four boards, with dispatch and robot paths as smaller tests. [Instructions and budget](PROTOCOL.md).
+
+**Earlier proposal.** [Prepare in pairs, compete as six independent countries](PARTNERS.md). This tests whether shared preparation changes who players trust or betray.
 
 **Separate control.** Try short negotiations before full games. Give two Kimi players joint responsibility for one country. Each negotiates privately with a different rival and controls part of the same army. What does a teammate need to hear before orders close?
 
-[Public judge prompt and worked ballots](JUDGE.md) · [Evidence and literature](REVIEW.md) · [Original dispatch proposal](../PROPOSAL.md) · [Offline checks](METHODS.md)
+[Public judge prompt and worked ballots](JUDGE.md) · [Evidence and literature](REVIEW.md) · [Original dispatch proposal](../DISPATCH.md) · [Offline checks](METHODS.md)
 
 ## One position
 

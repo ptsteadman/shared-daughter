@@ -1,6 +1,8 @@
 # Would you back the country you prepared with?
 
-**Proposed pilot.** Six players prepare in three isolated pairs. After preparation, each player gets a different country. One independent judge and the players as a group each decide half the [result](JUDGE.md). Your former partner knows your playbook and can use it against you.
+[Current three-task proposal](../PROPOSAL.md) · [Current instructions](PROTOCOL.md)
+
+**Earlier individual-play design.** Six players prepare in three isolated pairs. After preparation, each player gets a different country. One independent judge and the players as a group each decide half the [result](JUDGE.md). Your former partner knows your playbook and can use it against you.
 
 ## A real choice
 

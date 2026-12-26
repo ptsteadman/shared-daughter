@@ -6,7 +6,7 @@ Can agents use a small shared predictor to coordinate? We examined the public Da
 
 ## Proposed experiment
 
-[Diplomacy proposal and literature](negotiation/) · [Live dispatch proposal](PROPOSAL.md) · [How workers used optional tools](rendezvous/LIVE.md) · [Earlier program benchmark](rendezvous/) · [Literature review](guides/shared-predictors.md)
+[Diplomacy and two comparison tasks](PROPOSAL.md) · [Protocol and budget](negotiation/PROTOCOL.md) · [Prior evidence](negotiation/REVIEW.md) · [How workers used optional tools](rendezvous/LIVE.md) · [Earlier program benchmark](rendezvous/) · [Literature review](guides/shared-predictors.md)
 
 ## Can teammates act on what they hear?
 

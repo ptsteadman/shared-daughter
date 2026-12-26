@@ -88,7 +88,7 @@ ${controls('<a href="#training">Inspect all 72 designs and failures →</a>', '<
 <div class="panel"><span class="big">23 vs 2</span><h3>Who chose to train?</h3><p>Of 24 map teams per arm, 23 committed with a suggestion and two without. Only ten plans fit the available trainer.</p><a href="#preparation">Read the team decisions →</a></div>
 <div class="panel"><span class="big">156 vs 115</span><h3>What did training add?</h3><p>In 320 job decisions the cost rule yielded 41 more optimal splits than the trained adviser. Robot paths were essentially tied.</p><a href="#games">Isolate the advice →</a></div>
 </div>
-<div class="cut"><h2>What comes next?</h2><p><a href="#radio">Compare the one-byte pilots and live rescue</a> · <a href="${repo}PROPOSAL.md">Review the live team proposal ↗</a> · <a href="${repo}negotiation/README.md">Explore Diplomacy ↗</a>. The pilot is complete. The larger study is pending.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Next experiment · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
+<div class="cut"><h2>What comes next?</h2><p><a href="#verdict">Would former partners cooperate if only one could win?</a> · <a href="${repo}PROPOSAL.md">Read the proposed three-task study ↗</a>. No paid Diplomacy games have run.</p><h2>Where Daughter fits</h2><p>OpenAI released a small poetry model trained by its agents. Could an external predictor give separate sessions a common language? We tested the checkpoint, then built new games where we can measure exactly what information crossed between players.</p><p><a href="#compare">Compare preparation across tasks</a> · <a href="#evidence">Read the evidence and limits</a> · <a href="#build">Earlier proposal · build together</a> · <a href="#map">Explore the original trials</a> · <a href="${repo}replication/PROTOCOL.md">Read the protocol ↗</a></p></div>`;
 }
 function training() {
   return (
@@ -600,9 +600,33 @@ function estimate() {
 }
 
 function verdict() {
-  return `<div class="eyebrow">Diplomacy · Proposed scoring</div>
-<h1>Who deserves to win?</h1>
-<p class="deck">Six players prepare in pairs, then govern rival countries. An independent judge and the players as a group each decide half the result.</p>
+  const study = extras.latest.proposal;
+  const sites = { SWE: "Sweden", KIE: "Kiel", VIE: "Vienna", GRE: "Greece" };
+  return `<div class="eyebrow">Proposed study · No paid Diplomacy games yet</div>
+<h1>Does a shared tool help more when partners win together?</h1>
+<p class="deck">Six players prepare in pairs, then govern separate countries. France can help England or Germany into Sweden. If England helped France prepare, will France back it, demand a concession or take Germany’s offer?</p>
+<p><a href="${repo}PROPOSAL.md">Short proposal ↗</a> · <a href="${repo}negotiation/PROTOCOL.md">Prompts, limits and audit ↗</a></p>
+<div class="panel"><h2>Four boards, eight ways to play each</h2>
+${table(
+  ["Change", "One version", "Other version"],
+  [
+    ["Victory", "Best country", "Best pair average"],
+    ["Preparation", "Free choice", "Suggest training"],
+    ["Access", "Notes and prep history", "Also allow their tool"],
+  ],
+)}
+<p>All six can negotiate, bluff and break promises. Only the pair we track changes preparation or tool access. Keep the other pairs’ preparations fixed. Replay Fall, Spring and Fall from fresh sessions.</p>
+<p>Count how many supply centers the two countries gain or lose together. Compare the benefit of tool access under each victory rule. Four boards give four comparisons, even though we would play 32 games.</p>
+<p><b>Proposed limits</b> · $${study.budget.caps.rehearsal} for two rehearsals. Up to $${study.budget.new} including rehearsals and both smaller tasks, or $${study.budget.including_archived.toFixed(2)} with previous estimates.</p></div>
+<div class="cut"><h2>Did another country’s support matter?</h2>
+<p>We replayed historical orders, replacing one foreign support order at a time with a hold. Six changes shifted the recipient’s immediate unit positions. Other orders stayed fixed.</p>
+${table(
+  ["Opening contest", "Support orders checked", "Changed positions"],
+  study.games.map((x) => [sites[x.site], x.supports, x.pivotal]),
+)}
+<p>Two smaller comparisons use the same preparation and access choices. In <a href="#radio">dispatch</a>, compare radio with silence. In <a href="#games">robot routing</a>, compare cases where the cheapest paths conflict with cases where they work together. A tool can improve a private decision even when nobody talks.</p></div>
+<div class="cut"><h2>Who deserves to win?</h2>
+<p>One independent judge and the players together each contribute half the country score. In paired play the best average wins. The examples below show individual standings.</p></div>
 <p>After seeing the final board, each player privately ranks the other five by how well they played. A betrayal can earn full marks. We ask separately whom they would trust again.</p>
 <div class="panel"><h2>Can one voter change the winner?</h2>
 <p>These ballots are invented. Change the votes while the judge’s ranking stays fixed.</p>
@@ -687,7 +711,7 @@ ${table(
   ],
 )}
 <p>A four-entry table predicted support about as well as a small neural net. Only 48 cases had a support order. In 13, withdrawing a single order changed the immediate position of CICERO’s units.</p>
-<p>In the <a href="${repo}negotiation/PARTNERS.md">new proposal ↗</a>, six players prepare in pairs and then compete as independent countries. Before orders, each player can negotiate privately with anyone in ordinary language. Would Russia back a former partner if Turkey made a better offer? In a later test, the moderator copies a message to a rival or obscures part of it. The earlier design gives two players joint control of one country. <a href="#verdict">One judge and the players split the vote equally. Try the ballot examples →</a> Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
+<p>In the <a href="${repo}negotiation/PARTNERS.md">individual variant ↗</a>, six players prepare in pairs and then compete as independent countries. Before orders, each player can negotiate privately with anyone in ordinary language. Would Russia back a former partner if Turkey made a better offer? In a later test, the moderator copies a message to a rival or obscures part of it. The earlier design gives two players joint control of one country. <a href="#verdict">One judge and the players split the vote equally. Try the ballot examples →</a> Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
 <p>A bluff or betrayal can earn full marks. To call a fight wasteful, the judge must identify a cheaper plausible way to protect the same objective. In a replay, Austria gained no ground in Greece, but its move kept Turkey out.</p>
 ${table(
   ["Inside the judge’s half", "Weight"],
@@ -780,7 +804,7 @@ ${chart(
   [blue],
 )}
 <p>In the reliable 64-byte run the same sender lost every contest. Rotating who gets priority protects the next test against that bias. With noise, another ten messages arrived empty. The five civilians stayed at full health even with idle responders. This small map tests packet delivery alone.</p>
-<p><a href="${repo}rescue/">Reproduce the transport check ↗</a> · <a href="${repo}PROPOSAL.md">Review the one-byte study ↗</a></p></div>
+<p><a href="${repo}rescue/">Reproduce the transport check ↗</a> · <a href="${repo}PROPOSAL.md">Review the three-task study ↗</a></p></div>
 <div class="gridpair"><div class="panel"><h3>What the simulator provides</h3><p><a href="https://rescuesim.robocup.org/research/">RoboCup Rescue ↗</a> has changing conditions and partial views. The <a href="${base}kernel.cfg">test map ↗</a> allows one second for each of 300 steps. A <a href="${base}comms/very-limited.cfg">restricted preset ↗</a> gives the whole radio channel 64 bytes per step. Nearby voice still works.</p></div>
 <div class="panel"><h3>What remains open</h3><p>Can the crews choose the most useful alerts when only a few fit? The scripted handoff worked with ample bandwidth. A future city study needs to meter both voice and radio.</p></div></div>
 <h2>Can workers win approval without improving the plan?</h2><p>On a separate set of saved decisions, have workers predict the lead’s verdict before submitting. Give fresh, isolated reviewers identical proposals with neutral wording, a courteous control or praise. Match length and facts, rotate assignment and hide the author. Test new leads and a version that strips social language.</p>
