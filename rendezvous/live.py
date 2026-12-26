@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import secrets
 import subprocess
 from pathlib import Path
 
@@ -10,17 +11,19 @@ import numpy as np
 
 from nextstudy.collect import client, collect
 from nextstudy.evaluate import private
+from nextstudy.source_check import check
 from replication.calls import request
 
 from .game import sample
 from .prepare import HINTS, plan
 
 ROOT = Path("runs/pending/live")
-TASK = """Fire and ambulance each pick one of 24 sites numbered 0..23. Different choices earn zero. Matching earns the lower actual readiness there. Maximize points. Both see one public row per site [fire travel, ambulance travel, fire work, ambulance work, road condition 0..2]. Each sees only its own actual readiness (0..100) per site. Readiness is roughly 130 minus travel, work and delays, clipped. In radio rounds, first each crew independently sends one byte (0..255), then both see both bytes and choose privately. Zero is also the silence symbol. In silent rounds there is no transmission. No other contact during play."""
-PREP = (
-    TASK
-    + """ You can prepare however you like. Workers will make live decisions and choose which resources to use. The lead can give both crews a note, tables, an optional Python tool, any combination, or nothing. Local NumPy and 4096 practice boards with both crews' outcomes are available."""
+TASK = """Fire and ambulance each pick one of 24 sites numbered 0..23. Different choices earn zero. Matching earns the lower actual readiness there. Maximize points. Both see one public row per site [fire travel, ambulance travel, fire work, ambulance work, road condition 0..2]. Each sees only its own actual readiness (0..100) per site. In radio rounds, first each crew independently sends one byte (0..255), then both see both bytes and choose privately. Zero is also the silence symbol. In silent rounds there is no transmission. No other contact during play."""
+PILOT_TASK = TASK.replace(
+    " In radio rounds,",
+    " Readiness is roughly 130 minus travel, work and delays, clipped. In radio rounds,",
 )
+PREP = """ You can prepare however you like. Workers will make live decisions and choose which resources to use. The lead can give both crews a note, tables, an optional Python tool, any combination, or nothing. Local NumPy and 4096 practice boards with both crews' outcomes are available."""
 LEAD = """As lead, leave whatever will help the two live players. They can act without consulting you or any tool. Write any note in at most 1600 characters, or NONE. If you want, append one fenced python block. Only for a tool: define use(state,q), optionally build(X,Y) to create JSON state once before play. Example practice shapes X=(4096,24,5), Y=(4096,24,2), integer NumPy arrays. q is a dict with role (0 fire or 1 ambulance), public (24x5 list), own (24 ints), phase (send or choose), radio (bool), packets (null or [fire byte, ambulance byte]), and question (worker text). Return text or JSON. With no build state is null. NumPy as np, deterministic local computation, no files, network or shared state. Up to 30 CPU minutes. Document any tool for your workers. No test cases during preparation."""
 ARMS = tuple(HINTS)
 STAGES = ("draft", "revise", "play")
@@ -31,12 +34,31 @@ def compact(val):
     return json.dumps(val, separators=(",", ":"), allow_nan=False)
 
 
-def city(block):
-    seed = 710000 + block * 10
+def task(block):
+    return PILOT_TASK if block == 0 else TASK
+
+
+def seed_file(folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / "private-seeds.json"
+    if not path.exists():
+        if any(folder.iterdir()):
+            raise RuntimeError("Missing seeds for existing block")
+        with path.open("x") as f:
+            path.chmod(0o600)
+            json.dump([secrets.randbits(128) for _ in range(4)], f)
+    return path
+
+
+def city(block, folder=None):
+    if block == 0:  # Archived replay only.
+        train, practice, bias, test = range(710000, 710004)
+    else:
+        train, practice, bias, test = json.loads(seed_file(folder).read_text())
     return (
-        sample(seed, 4096, seed + 2),
-        sample(seed + 1, 1, seed + 2),
-        sample(seed + 3, 8, seed + 2),
+        sample(train, 4096, bias),
+        sample(practice, 1, bias),
+        sample(test, 8, bias),
     )
 
 
@@ -48,7 +70,7 @@ def prepare(block, ask):
         previous[job["key"].rsplit("/", 2)[-2], job["key"].rsplit("/", 1)[-1]] = result
         return result
 
-    plan(block, save, brief=PREP, api=LEAD, namespace="live")
+    plan(block, save, brief=task(block) + PREP, api=LEAD, namespace="live")
     return previous
 
 
@@ -165,7 +187,7 @@ def feedback(artifact, practice):
     return info + " Practice outputs on one fresh board: " + compact(checks)
 
 
-def play(board, radio, players, ask, key):
+def play(board, radio, players, ask, key, brief=TASK):
     history = [[], []]
     actions = []
 
@@ -174,7 +196,7 @@ def play(board, radio, players, ask, key):
         q = view(board, role, phase, radio, packets)
         limit = 256 if phase == "send" else 24
         prompt = (
-            TASK
+            brief
             + "\nYour role: "
             + ("fire" if role == 0 else "ambulance")
             + f" ({role}). Your own preparation: "
@@ -230,7 +252,7 @@ def play(board, radio, players, ask, key):
 
 
 def run(block, stage, folder, ask, n):
-    training, practice, test = city(block)
+    training, practice, test = city(block, folder)
     drafts = prepare(block, ask)
     if stage == "draft":
         return
@@ -241,7 +263,8 @@ def run(block, stage, folder, ask, n):
         initial = resource(folder, arm, "draft", draft, training)
         info = feedback(initial, (practice[0][0], practice[1][0]))
         prompt = (
-            PREP
+            task(block)
+            + PREP
             + " "
             + HINTS[arm]
             + " "
@@ -277,7 +300,7 @@ def run(block, stage, folder, ask, n):
         for radio in [True, False] if (i + block) % 2 == 0 else [False, True]:
             for arm in arms if i % 2 == 0 else arms[::-1]:
                 key = f"live/{block}/{arm}/board/{i}/{int(radio)}"
-                result = play(board, radio, teams[arm], ask, key)
+                result = play(board, radio, teams[arm], ask, key, task(block))
                 results.append({"arm": arm, "board": i, **result})
         (folder / "results.json").write_text(json.dumps(results, indent=2) + "\n")
     return results
@@ -286,18 +309,19 @@ def run(block, stage, folder, ask, n):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("stage", choices=STAGES)
-    parser.add_argument("--block", type=int, default=0, choices=range(25))
+    parser.add_argument("--block", type=int, default=1, choices=range(1, 9))
     parser.add_argument("--boards", type=int, choices=range(1, 9), default=1)
     parser.add_argument("--run", action="store_true")
     parser.add_argument("--prior-usd", type=float)
     a = parser.parse_args()
     if not a.run:
-        print(PREP, LEAD, HINTS)
+        print(TASK + PREP, LEAD, HINTS)
         return
     if a.prior_usd is None or not 0 <= a.prior_usd <= 200 - MAX_USD:
         parser.error("Require budget for the full block")
-    send = client()
     folder = ROOT / str(a.block)
+    check(seed_file(folder))
+    send = client()
 
     def ask(job):
         cost = collect([job], send, folder, limit=MAX_USD)

@@ -31,13 +31,22 @@ Each action uses a separate K3 request with the worker’s private context. A wo
 
 One byte each means 256 possible values including zero for silence. No other new information crosses between workers. Silent trials omit the send phase. No role keeps test history across trials. An invalid send delivers zero and invalidates the round. Any invalid action earns zero.
 
+## What stays hidden
+
+The archived feasibility pair got a rough hint about readiness (“130 minus travel, work and delays”). New blocks omit it. Agents get the scoring rule, field definitions and practice access. They can infer relationships from examples. Bedrock receives text only, with no browser, repository access or simulator API.
+
+The controller generates separate random seeds for practice, feedback, city effects and test boards. Both teams share the same draws. Seeds stay in the ignored block folder while the study runs. Preserve them for offline reproduction. Do not copy them into team handoffs or publish them during collection.
+
+Before any paid stage a [check](../nextstudy/source_check.py) tries to open seven protected files and the block’s seed file from a disposable worker. Every read must fail with a permission error. The [sandbox](../nextstudy/isolation.py) allows the Python runtime, NumPy, required system files and the worker’s scratch directory. It denies other file reads, network access and child processes. The simulator runs outside that directory. Review generated code before staging it.
+
 ## Offline verification
 
-Use Python 3.11+ with NumPy. Review the archived sources before replaying them on macOS with sandbox-exec. The replay regenerates the prompts, fits and choices from recorded answers. It checks the scores, costs and the two offline comparisons above.
+Use Python 3.11+ with NumPy. Review the archived sources before replaying them on macOS with the system sandbox. The replay regenerates the prompts, fits and choices from recorded answers. It checks the scores, costs and the two offline comparisons above.
 
 ```sh
 python -m unittest rendezvous.test_live rendezvous.test_game nextstudy.test_study
 python -m rendezvous.live draft
+python -m nextstudy.source_check
 python -m rendezvous.live_check
 ```
 

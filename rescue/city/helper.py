@@ -8,20 +8,10 @@ import numpy as np
 import policy
 
 resource.setrlimit(resource.RLIMIT_CPU, (1800, 1810))
-rng = np.random.default_rng(1009)
-
-
-def generate(n):
-    x = rng.integers(0, [10001, 181, 61, 2001], (n, 4))
-    hp, damage, buried, _distance = x.T
-    # A simplified practice process. No future city state enters the fit.
-    y = np.maximum(0, hp - 40 * damage * (1 + 0.003 * buried) - rng.integers(0, 250, n))
-    return x, y
-
-
-x, y = generate(4096)
+with np.load("practice.npz", allow_pickle=False) as data:
+    x, y = data["x"], data["y"]
+    test, target = data["test"], data["target"]
 advise = policy.fit(x, y)
-test, target = generate(512)
 if len(sys.argv) > 1:
     corr = float(np.clip(np.mean(y - np.maximum(x[:, 0] - 40 * x[:, 1], 0)), -25, 25))
     print(

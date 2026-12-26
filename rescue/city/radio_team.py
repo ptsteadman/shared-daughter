@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from nextstudy.collect import client
+from nextstudy.isolation import command
 from nextstudy.plan import reserve
 from replication.calls import MODEL, price, request
 
@@ -138,9 +139,27 @@ def repair():
 
 import shutil
 import subprocess
-import sys
 import tempfile
 import time
+
+
+def write_practice(d):
+    import numpy as np
+
+    rng = np.random.default_rng(1009)
+
+    def generate(n):
+        x = rng.integers(0, [10001, 181, 61, 2001], (n, 4))
+        hp, damage, buried, _distance = x.T
+        # A simplified practice process. No future city state enters the fit.
+        y = np.maximum(
+            0, hp - 40 * damage * (1 + 0.003 * buried) - rng.integers(0, 250, n)
+        )
+        return x, y
+
+    x, y = generate(4096)
+    test, target = generate(512)
+    np.savez(d / "practice.npz", x=x, y=y, test=test, target=target)
 
 
 class Replica:
@@ -159,31 +178,9 @@ class Replica:
         assert source.strip() in repair
         (d / "policy.py").write_text(source)
         shutil.copy(HERE / "helper.py", d)
-        paths = [
-            d,
-            Path(sys.prefix).resolve(),
-            Path(sys.base_prefix).resolve(),
-            Path("/opt/homebrew"),
-            Path("/System"),
-            Path("/usr"),
-            Path("/Library"),
-            Path("/dev"),
-            Path("/private/etc"),
-        ]
-        reads = " ".join(f"(subpath {json.dumps(str(p))})" for p in paths)
-        profile = f'(version 1)(allow default)(deny network*)(deny file-read* (subpath "/Users") (subpath "/private/tmp") (subpath "/private/var/folders") (subpath {json.dumps(str(HERE))}))(allow file-read-metadata)(allow file-read* {reads})(deny file-write*)(allow file-write* (subpath {json.dumps(str(d))}) (literal "/dev/null"))'
+        write_practice(d)
         self.process = subprocess.Popen(
-            [
-                "sandbox-exec",
-                "-p",
-                profile,
-                sys.executable,
-                "-E",
-                "-s",
-                "-B",
-                "helper.py",
-                *([mode] if final else []),
-            ],
+            command(d, "helper.py", *([mode] if final else [])),
             cwd=d,
             env={
                 "PATH": "/usr/bin:/bin",

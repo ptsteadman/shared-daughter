@@ -4,10 +4,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 
-from .live import play, prepare, resource, run
+from .live import city, main, play, prepare, resource, run, seed_file
 from .live_analysis import analyze, paired
 
 
@@ -97,6 +98,49 @@ class Live(unittest.TestCase):
             r = run(0, "play", Path(f), answer, 1)
         self.assertEqual(len(r), 4)
         self.assertTrue(all(x["valid"] and x["agreement"] for x in r))
+
+    def test_isolation_failure_prevents_inference(self):
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            patch("rendezvous.live.ROOT", Path(tmp)),
+            patch("sys.argv", ["live", "draft", "--run", "--prior-usd", "0"]),
+            patch(
+                "rendezvous.live.check", side_effect=RuntimeError("Read allowed")
+            ) as check,
+            patch("rendezvous.live.client") as client,
+        ):
+            with self.assertRaisesRegex(RuntimeError, "Read allowed"):
+                main()
+            check.assert_called_once_with(Path(tmp) / "1" / "private-seeds.json")
+            client.assert_not_called()
+
+    def test_no_source_or_seed_in_requests(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            seeds = json.loads(seed_file(root).read_text())
+            self.assertEqual(len(set(seeds)), 4)
+            requests = []
+
+            def answer(job):
+                requests.append(job["prompt"])
+                return "0" if "/board/" in job["key"] else "NONE"
+
+            run(1, "play", root, answer, 2)
+            self.assertEqual(len(requests), 38)
+            for prompt in requests:
+                for marker in (
+                    "130 minus",
+                    "def sample(",
+                    "rng.",
+                    "game.py",
+                    "710000",
+                    *map(str, seeds),
+                ):
+                    self.assertNotIn(marker, prompt)
+            np.testing.assert_array_equal(city(1, root)[2][1], city(1, root)[2][1])
+            seed_file(root).unlink()
+            with self.assertRaises(RuntimeError):
+                city(1, root)
 
     def test_review(self):
         with tempfile.TemporaryDirectory() as f:

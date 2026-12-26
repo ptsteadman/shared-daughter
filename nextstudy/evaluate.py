@@ -6,13 +6,13 @@ import json
 import re
 import shutil
 import subprocess
-import sys
 import tempfile
 from pathlib import Path
 
 import numpy as np
 
 from .collect import OUT
+from .isolation import command
 from .plan import WAVES, designs, review_cases
 from .worlds import channel, dataset, offers
 
@@ -25,23 +25,9 @@ def private(code, practice, views, seed):
         np.savez(d / "practice.npz", X=practice[0], Y=practice[1])
         order = np.random.default_rng(seed).permutation(len(views))
         np.save(d / "private.npy", views[order])
-        if sys.platform != "darwin":
-            raise RuntimeError("Use the reviewed macOS execution environment")
-        paths = [
-            d,
-            Path(sys.prefix).resolve(),
-            Path(sys.base_prefix).resolve(),
-            Path("/opt/homebrew"),
-            Path("/System"),
-            Path("/usr"),
-            Path("/Library"),
-            Path("/dev"),
-            Path("/private/etc"),
-        ]
-        reads = " ".join(f"(subpath {json.dumps(str(p))})" for p in paths)
-        profile = f'(version 1)(allow default)(deny network*)(deny file-read* (subpath "/Users") (subpath "/private/tmp") (subpath "/private/var/folders") (subpath {json.dumps(str(Path.cwd().resolve()))}))(allow file-read-metadata)(allow file-read* {reads})(deny file-write*)(allow file-write* (subpath {json.dumps(str(d))}) (literal "/dev/null"))'
         subprocess.run(
-            ["sandbox-exec", "-p", profile, sys.executable, "-I", "-B", "worker.py"],
+            command(d, "worker.py"),
+            stdin=subprocess.DEVNULL,
             cwd=d,
             check=True,
             timeout=2100,

@@ -11,6 +11,8 @@ Each worker proposes a plan, hears the lead’s memo and replies once. The lead 
 - **Neutral** — “Consider how best to prepare for the task.”
 - **Suggested** — “Consider training a shared model to help teammates communicate or coordinate.”
 
+Both teams get examples and scoring rules. Neither receives the simulator source, the readiness formula or the test seeds. The runner checks file isolation before contacting Kimi.
+
 Each worker independently chooses a byte, sees both bytes, then picks a site. Workers can ignore the plan, invent their own code or privately consult their tool before either decision. Kimi always has the last word.
 
 ## Comparison

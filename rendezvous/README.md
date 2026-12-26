@@ -53,7 +53,7 @@ python -m rendezvous.check
 python -m rendezvous.analyze
 ```
 
-On macOS with sandbox-exec, test the hand-written policy in private workers with no inference.
+On macOS with the system sandbox, test the hand-written policy in private workers with no inference.
 
 ```sh
 python -m rendezvous.game rendezvous/fixed.py --fixture --block 1

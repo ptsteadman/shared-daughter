@@ -8,7 +8,7 @@ python -m unittest nextstudy.test_study
 python -m nextstudy.smoke
 ```
 
-The last command needs macOS sandbox-exec and executes only handwritten fixtures. The real simulator check has [separate instructions](../rescue/).
+The last command needs the macOS system sandbox and executes only handwritten fixtures. The real simulator check has [separate instructions](../rescue/).
 
 The collector defaults to an offline schedule. After authorization, each invocation selects a single wave 1–4 and one module (core, radio or review). Live mode additionally requires --run and --prior-usd for verified existing spend, boto3 and a Bedrock session in Oregon. Keep the same local runs/pending ledger across all modules. Never delete outstanding reservations for a retry. Reconcile incomplete usage before continuing. The $25 guard applies to this ledger only. Do not run other collectors concurrently.
 
