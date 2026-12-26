@@ -1,0 +1,204 @@
+{
+  "requested_model": "gpt-6.3-astra",
+  "sessions": 108,
+  "calls_reserved": 109,
+  "boards": [
+    {
+      "episode": "fall000",
+      "split": "train",
+      "screened": false,
+      "letters": 58,
+      "orders": 33,
+      "repaired_seats": 0,
+      "eligible": 25,
+      "positive": 3,
+      "cross_country_orders": [
+        {
+          "sender": "AUSTRIA",
+          "recipient": "TURKEY",
+          "support": "A SIL S A GAL - WAR",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "GERMANY",
+          "recipient": "AUSTRIA",
+          "support": "A WAR S A SIL - GAL",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "TURKEY",
+          "recipient": "ITALY",
+          "support": "F ION S F TUN",
+          "recipient_units_changed": false
+        }
+      ]
+    },
+    {
+      "episode": "fall001",
+      "split": "train",
+      "screened": true,
+      "letters": 53,
+      "orders": 34,
+      "repaired_seats": 0,
+      "eligible": 24,
+      "positive": 4,
+      "cross_country_orders": [
+        {
+          "sender": "ENGLAND",
+          "recipient": "GERMANY",
+          "support": "F DEN S A KIE",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "FRANCE",
+          "recipient": "GERMANY",
+          "support": "F BEL S A RUH - HOL",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "GERMANY",
+          "recipient": "FRANCE",
+          "support": "A KIE S A MUN",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "TURKEY",
+          "recipient": "RUSSIA",
+          "support": "A MOS S A FIN - STP",
+          "recipient_units_changed": false
+        }
+      ]
+    },
+    {
+      "episode": "fall002",
+      "split": "train",
+      "screened": false,
+      "letters": 50,
+      "orders": 33,
+      "repaired_seats": 0,
+      "eligible": 22,
+      "positive": 3,
+      "cross_country_orders": [
+        {
+          "sender": "FRANCE",
+          "recipient": "ITALY",
+          "support": "F BRE S F MAO - ENG",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "ITALY",
+          "recipient": "GERMANY",
+          "support": "A TYR S A BUR - MUN",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "RUSSIA",
+          "recipient": "ITALY",
+          "support": "A BUD S A TRI - SER",
+          "recipient_units_changed": false
+        }
+      ]
+    },
+    {
+      "episode": "fall003",
+      "split": "train",
+      "screened": true,
+      "letters": 50,
+      "orders": 34,
+      "repaired_seats": 0,
+      "eligible": 22,
+      "positive": 3,
+      "cross_country_orders": [
+        {
+          "sender": "ENGLAND",
+          "recipient": "GERMANY",
+          "support": "F ENG S A HOL - BEL",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "ENGLAND",
+          "recipient": "GERMANY",
+          "support": "F NTH S A HOL - BEL",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "ITALY",
+          "recipient": "TURKEY",
+          "support": "A BUD S A RUM",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "TURKEY",
+          "recipient": "RUSSIA",
+          "support": "A RUM S A GAL - BUD",
+          "recipient_units_changed": false
+        }
+      ]
+    },
+    {
+      "episode": "fall004",
+      "split": "dev",
+      "screened": false,
+      "letters": 42,
+      "orders": 32,
+      "repaired_seats": 0,
+      "eligible": 22,
+      "positive": 2,
+      "cross_country_orders": [
+        {
+          "sender": "AUSTRIA",
+          "recipient": "RUSSIA",
+          "support": "A RUM S A MOS - SEV",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "RUSSIA",
+          "recipient": "ENGLAND",
+          "support": "F DEN S F HEL - KIE",
+          "recipient_units_changed": false
+        }
+      ]
+    },
+    {
+      "episode": "fall005",
+      "split": "dev",
+      "screened": true,
+      "letters": 50,
+      "orders": 33,
+      "repaired_seats": 0,
+      "eligible": 24,
+      "positive": 4,
+      "cross_country_orders": [
+        {
+          "sender": "AUSTRIA",
+          "recipient": "ITALY",
+          "support": "A TYR S A RUH - MUN",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "ENGLAND",
+          "recipient": "ITALY",
+          "support": "F MAO S F WES - SPA/SC",
+          "recipient_units_changed": false
+        },
+        {
+          "sender": "ITALY",
+          "recipient": "AUSTRIA",
+          "support": "F ION S F AEG - GRE",
+          "recipient_units_changed": true
+        },
+        {
+          "sender": "RUSSIA",
+          "recipient": "ITALY",
+          "support": "A BER S A RUH - MUN",
+          "recipient_units_changed": false
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "episodes.jsonl": "07d0596d76d53c0f6e2734d434a2c1e07421e3e46c09b4fdd876aead35bfe455",
+    "train.jsonl": "75e9a374238b11852140380ec41e89a7dc068b2e226bc0005349e3d1f7a38106",
+    "dev.jsonl": "63231ed42a559bcc0ee3c9ea68a91eb315791527b387f1a9a7fe0f62491f86cc"
+  }
+}

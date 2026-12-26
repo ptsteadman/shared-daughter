@@ -4,6 +4,10 @@
 
 Can agents use a small shared predictor to coordinate? We examined the public Daughter sampler and built separate experiments in which we know what the agents saw. The sampler cannot establish how the original agents coordinated. Our deployed predictors were trained before evaluation and then held fixed.
 
+## Same-model self-play
+
+[Explore the letters and orders](https://ptsteadman.github.io/shared-daughter/selfplay/) · [Download dataset (ZIP)](https://ptsteadman.github.io/shared-daughter/selfplay/selfplay-v1.zip) · [Protocol and results](docs/selfplay/)
+
 ## Proposed experiment
 
 [Diplomacy and two comparison tasks](PROPOSAL.md) · [Protocol and budget](negotiation/PROTOCOL.md) · [Prior evidence](negotiation/REVIEW.md) · [How workers used optional tools](rendezvous/LIVE.md) · [Earlier program benchmark](rendezvous/) · [Literature review](guides/shared-predictors.md)

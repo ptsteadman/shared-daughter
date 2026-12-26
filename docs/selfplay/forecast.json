@@ -1,0 +1,57 @@
+{
+  "train": {
+    "opportunities": 93,
+    "positive": 13,
+    "mention": 71,
+    "positive_with_mention": 13
+  },
+  "dev": {
+    "opportunities": 46,
+    "positive": 6,
+    "mention": 36,
+    "positive_with_mention": 6
+  },
+  "brier": {
+    "training_rate": 0.13978494623655913,
+    "constant": 0.113509,
+    "always_no": 0.130435,
+    "four_rates": 0.101213,
+    "v3_by_round": {
+      "0": {
+        "pooled": 0.114834,
+        "boards": {
+          "fall004": 0.083728,
+          "fall005": 0.143348
+        }
+      },
+      "1": {
+        "pooled": 0.089581,
+        "boards": {
+          "fall004": 0.064324,
+          "fall005": 0.112733
+        }
+      },
+      "2": {
+        "pooled": 0.091984,
+        "boards": {
+          "fall004": 0.069284,
+          "fall005": 0.112792
+        }
+      },
+      "1_length_only": {
+        "pooled": 0.114762,
+        "boards": {
+          "fall004": 0.083632,
+          "fall005": 0.143297
+        }
+      },
+      "2_length_only": {
+        "pooled": 0.114856,
+        "boards": {
+          "fall004": 0.083756,
+          "fall005": 0.143365
+        }
+      }
+    }
+  }
+}

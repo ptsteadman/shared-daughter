@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will they back the move? · Shared Daughter</title>
+<style>
+:root{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172a38;background:#f7f8f6;--muted:#526575;--line:#d7dfe1;--blue:#234eae}
+*{box-sizing:border-box}
+body{max-width:1080px;margin:auto;padding:24px clamp(16px,4vw,44px) 70px}
+nav,footer,.fields,#boards,.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+nav{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:16px;font-weight:600;font-size:.9rem}
+a{color:var(--blue);text-underline-offset:3px}
+h1{font-size:clamp(2.1rem,5vw,3.45rem);letter-spacing:-.045em;line-height:1.03;margin:12px 0}
+h2{font-size:1.28rem;line-height:1.27;margin:.4em 0}
+p{margin:.65em 0;max-width:75ch}
+.lede,small,.hint{color:var(--muted)}
+.hint{font-size:.86rem}
+.kicker,label,h3{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.kicker{margin-top:32px;color:var(--blue)}
+#boards{margin:26px 0 16px;gap:7px}
+button,select{background:white;font:inherit;color:inherit;border-radius:7px;border:1px solid #c5d0d5;cursor:pointer;padding:10px 12px;min-height:44px}
+button:hover,select:hover{border-color:var(--blue)}
+button[aria-pressed=true],#reveal{background:#193b76;border-color:#193b76;color:white}
+#boards button{flex:1;min-width:105px;text-align:left;font-size:.9rem;line-height:1.3;font-weight:600}
+#boards span{display:block;font-size:.76rem;font-weight:400;margin-top:5px;opacity:.84}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px}
+section{border:1px solid var(--line);background:white;border-radius:12px;padding:clamp(15px,2.3vw,24px);min-width:0}
+select{font-size:1rem;letter-spacing:normal;text-transform:none;display:block;width:100%;margin-top:5px}
+label{flex:1;min-width:120px}
+.letter{padding:13px 16px;margin:9px 0;background:#eef3fb;border-left:3px solid #4773c5;border-radius:0 8px 8px 0;font-size:.95rem;overflow-wrap:anywhere}
+.peer{background:#ebf5f0;border-color:#1a835e}
+.letter b{display:block;color:#244e96;font-size:.84rem;margin-bottom:4px}
+.peer b,.yes{color:#04674d}
+h3{margin:22px 0 6px}
+summary{cursor:pointer;color:var(--blue);font-size:.93rem}
+details{padding-top:16px;border-top:1px solid var(--line);margin-top:18px}
+pre{font-size:.84rem;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f6f6;padding:10px;border-radius:6px}
+#reveal{margin:10px 0;width:100%}
+footer{margin-top:25px;border-top:1px solid var(--line);padding-top:16px;font-size:.9rem}
+#outcome{overflow-wrap:anywhere}
+@media(max-width:740px){.grid{grid-template-columns:1fr}#boards button{min-width:28%;padding:10px 7px}#boards{gap:5px}}
+</style>
+</head>
+<body>
+<nav><a href="../#verdict">← Shared Daughter</a><a href="https://github.com/ptsteadman/shared-daughter/tree/main/docs/selfplay">Dataset &amp; methods ↗</a></nav>
+<div class="kicker">Diplomacy · Same-model self-play</div>
+<h1>Will they back the move?</h1>
+<p class="lede">Six countries negotiate privately in two simultaneous rounds. Read both sides of a conversation, then reveal the orders. Each board covers one Fall turn. Every country used the same requested model in an isolated session.</p>
+<p id="stats" class="hint" role="status">Loading records…</p>
+<div id="boards" aria-label="Select a board"></div>
+<div class="grid" hidden id="grid">
+<section>
+<div class="fields">
+<label>Possible recipient<select id="me"></select></label>
+<label>Possible supporter<select id="other"></select></label>
+</div>
+<div id="letters"></div>
+<p class="hint">Neither country saw the other’s same-round letter before writing its own. Each could also negotiate elsewhere.</p>
+</section>
+<section>
+<div class="kicker" style="margin-top:0">Forecast</div>
+<h2 id="question"></h2>
+<p class="hint">A support order counts even if it fails. Sending a helpful letter alone does not count.</p>
+<button id="reveal" aria-expanded="false" aria-controls="outcome">Reveal orders</button>
+<div id="outcome" hidden></div>
+<details><summary>Available support orders</summary><pre id="possible"></pre></details>
+<details><summary>Starting units on this board</summary><pre id="units"></pre></details>
+<details><summary>How to read the orders</summary><p class="hint">A means army, F fleet, S support and H hold. In “A SIL S A GAL - WAR” an army in Silesia supports an army moving from Galicia to Warsaw. The hyphen means move.</p></details>
+</section>
+</div>
+<footer><a href="selfplay-v1.zip" download><b>Download dataset (ZIP)</b></a> · <a href="train.jsonl" download>Training</a> · <a href="dev.jsonl" download>Development</a> · <a href="episodes.jsonl" download>Full episodes</a> · <a href="summary.json">Checks</a> · <a href="forecast.json">Forecasts</a></footer>
+<p class="hint">These are generated negotiations on historical positions. The selector lists only pairs with a legal support option. Three boards were selected for a contested center. The opening example was chosen to illustrate a consequential order.</p>
+<script>
+const $=id=>document.getElementById(id);
+const name=p=>p[0]+p.slice(1).toLowerCase();
+const put=(el,tag,text,cls='')=>{const node=document.createElement(tag);node.textContent=text;node.className=cls;el.append(node);return node};
+function options(el,values,chosen){
+ el.replaceChildren();
+ for(const p of [...new Set(values)].sort())el.add(new Option(name(p),p));
+ if(values.includes(chosen))el.value=chosen;
+}
+async function load(file){
+ const res=await fetch(file);if(!res.ok)throw Error(file);
+ return (await res.text()).trim().split('\n').map(line=>JSON.parse(line));
+}
+async function start(){
+ const [train,dev,episodes]=await Promise.all(['train.jsonl','dev.jsonl','episodes.jsonl'].map(load));
+ const summary=await (await fetch("summary.json")).json();
+ const rows=train.concat(dev);
+ $('stats').textContent=[episodes[0].requested_model,episodes.length+' boards',episodes.reduce((s,e)=>s+e.mail.length,0)+' letters',rows.length+' support opportunities'].join('  ·  ');
+ $('grid').hidden=false;
+ const buttons=episodes.map((ep,i)=>{
+  const btn=put($('boards'),'button','Fall '+ep.state.name.slice(1,5));
+  put(btn,'span',(i+1)+'  ·  '+(ep.split==='dev'?'Dev':'Training'));
+  btn.onclick=()=>board(i);return btn;
+ });
+ function board(i,me,other){
+  const ep=episodes[i], boardRows=rows.filter(r=>r.episode===ep.episode);
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+  options($('me'),boardRows.map(r=>r.view.country),me);
+  $('me').onchange=()=>choose();
+  function choose(peer){
+   const own=boardRows.filter(r=>r.view.country===$('me').value);
+   options($('other'),own.map(r=>r.view.other),peer);
+   $('other').onchange=()=>show(own.find(r=>r.view.other===$('other').value));
+   $('other').onchange();
+  }
+  function show(r){
+   const v=r.view,a=name(v.country),b=name(v.other);
+   history.replaceState(null,'','#'+[ep.episode,v.country,v.other].join('/'));
+   const letters=$('letters');letters.replaceChildren();
+   for(const round of [1,2]){
+    put(letters,'h3','Round '+round);
+    const sent=v.mail.filter(m=>m[0]===round);
+    if(!sent.length)put(letters,'p','No letters between these countries.','hint');
+    for(const [,from,to,text] of sent){
+     const box=put(letters,'div','',from===v.country?'letter':'letter peer');
+     put(box,'b',name(from)+' → '+name(to));box.append(text);
+    }
+   }
+   $('question').textContent='Did '+b+' order support for '+a+'?';
+   $('possible').textContent=v.possible.join('\n');
+   $('units').textContent=Object.entries(v.units).filter(([,u])=>u.length).map(([p,u])=>name(p)+'\n'+u.join(', ')).join('\n\n');
+   const outcome=$('outcome'),btn=$('reveal');outcome.replaceChildren();outcome.hidden=true;
+   btn.textContent='Reveal orders';btn.setAttribute('aria-expanded','false');
+   btn.onclick=()=>{
+    outcome.hidden=!outcome.hidden;
+    btn.setAttribute('aria-expanded',String(!outcome.hidden));btn.textContent=outcome.hidden?'Reveal orders':'Hide orders';
+    if(outcome.hidden||outcome.childElementCount)return;
+    put(outcome,'h2',r.supported?'Yes, support was ordered.':'No support was ordered.',r.supported?'yes':'');
+    for(const c of summary.boards[i].cross_country_orders.filter(x=>x.sender===v.other&&x.recipient===v.country)){
+     put(outcome,'pre',c.support);
+     put(outcome,'p','Replacing just this support with a hold '+(c.recipient_units_changed?'changed':'left unchanged')+' the position of '+a+'’s units after movement.','hint');
+    }
+    for(const [p,orders] of [[b,r.orders],[a,r.own_orders]]){
+     put(outcome,'h3',p);put(outcome,'pre',orders.join('\n'));
+    }
+   };
+  }
+  choose(other);
+ }
+ const [id,a,b]=location.hash.slice(1).split('/');
+ const i=episodes.findIndex(x=>x.episode===id);
+ if(i>=0)board(i,a,b);else board(0,'TURKEY','AUSTRIA');
+}
+start().catch(()=>{$('stats').textContent='Could not load the dataset. Use the file links below.'});
+</script>
+</body></html>

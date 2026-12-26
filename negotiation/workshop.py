@@ -97,9 +97,17 @@ def probe(api, pool, requests):
     return rows
 
 
-def kickoff(api, arm, train, policy="majority", press_games=0):
+def kickoff(api, arm, train, policy="majority", press_games=0, self_play=False):
     intro = RULES + "\n" + BRIEF + "\n" + CUES[arm]
     intro += "\n" + instructions(policy)
+    if self_play:
+        intro += (
+            " The local sandbox includes four additional practice boards played by separate sessions "
+            "of this same requested model. Rows marked source=selfplay include only legal opportunities "
+            "for support, grouped by episode. Their two rounds of bilateral mail are synthetic. "
+            "These are independent Fall snapshots, with no earlier history or preparation. You may omit them. "
+            "The counts and scenario cards below describe the original 33 games."
+        )
     if press_games:
         intro += (
             f" The local sandbox also has {press_games} additional historical DipNet games. "
@@ -171,6 +179,11 @@ def develop(args, api, lead, pool, req, data, rows):
             "negotiation/bench.py",
             next(args.games.glob("game_447784_*.json")),
             api.folder / "plan.json",
+            *(
+                ["docs/selfplay/episodes.jsonl", "docs/selfplay/dev.jsonl"]
+                if args.self_play
+                else []
+            ),
         )
 
     convo = (
@@ -194,7 +207,7 @@ def develop(args, api, lead, pool, req, data, rows):
             INTERFACE.replace(
                 "Other rows are from", "Rows without a source field are from"
             )
-            if args.press_games
+            if args.press_games or args.self_play
             else INTERFACE
         )
     )
@@ -296,6 +309,11 @@ def main():
         type=Path,
         help="DipNet SQLite archive beside the CICERO directory",
     )
+    p.add_argument(
+        "--self-play",
+        action="store_true",
+        help="Include the four frozen same-model training episodes",
+    )
     p.add_argument("--selection", choices=list(POLICIES), default="majority")
     p.add_argument(
         "--stage",
@@ -316,11 +334,16 @@ def main():
         raise ValueError("Need 18 practice cards and two additional trials")
     db = args.press_db or args.games.parent / "press.sqlite"
     extra = sample(db, args.press_games) if args.press_games else []
+    self_rows = []
+    if args.self_play:
+        from .selfplay_data import training
+
+        self_rows = training()
     api = Sessions(
         args.root / args.selection / args.arm, args.chatgpt, model=MODEL, limit=72
     )
     lead, pool, req = kickoff(
-        api, args.arm, data["train"], args.selection, args.press_games
+        api, args.arm, data["train"], args.selection, args.press_games, args.self_play
     )
     if args.stage == "request":
         return
@@ -338,6 +361,7 @@ def main():
     if args.stage == "scenarios":
         return
     data["train"].extend(flatten(extra))
+    data["train"].extend(self_rows)
     develop(args, api, lead, pool, req, data, rows)
 
 
