@@ -1,10 +1,7 @@
-"""Offline message interventions on sealed, simultaneous, one-to-one dispatches."""
+"""Deliver private dialogue in batches, optionally altering one opening letter."""
 
 import random
 from dataclasses import dataclass, replace
-from itertools import permutations
-
-BUDGET = 160
 
 
 @dataclass(frozen=True)
@@ -31,32 +28,38 @@ def plan(players, seed):
     return Plan(*rng.sample(seats, 3), rng.random())
 
 
-def deliver(players, letters, selected, mode):
+def deliver(players, letters, selected=None, mode="clean"):
     """Return private inboxes only. Keep originals and selection on the controller."""
     if mode not in ("clean", "copy", "gap"):
         raise ValueError("Unknown intervention")
     seats = tuple(players)
-    slots = set(permutations(seats, 2))
-    triple = {selected.sender, selected.recipient, selected.observer}
-    if (
-        len(set(seats)) != len(seats)
-        or len(triple) != 3
-        or not triple.issubset(seats)
-        or not 0 <= selected.offset < 1
-    ):
-        raise ValueError("Invalid selection")
+    if len(set(seats)) != len(seats):
+        raise ValueError("Duplicate countries")
+    target = None
+    if mode != "clean":
+        if selected is None:
+            raise ValueError("Missing intervention plan")
+        triple = {selected.sender, selected.recipient, selected.observer}
+        if (
+            len(triple) != 3
+            or not triple.issubset(seats)
+            or not 0 <= selected.offset < 1
+        ):
+            raise ValueError("Invalid selection")
+        target = (selected.sender, selected.recipient)
     inbox = {p: [] for p in seats}
     for m in letters:
         pair = m.sender, m.recipient
         if (
-            pair not in slots
+            m.sender not in inbox
+            or m.recipient not in inbox
+            or m.sender == m.recipient
             or not m.text.strip()
-            or len(m.text.encode("utf-8")) > BUDGET
         ):
-            raise ValueError("Invalid or duplicate letter")
-        slots.remove(pair)
+            raise ValueError("Invalid letter")
         out = m
-        if pair == (selected.sender, selected.recipient):
+        if pair == target:
+            target = None  # Only the first letter on this route is eligible.
             if mode == "copy":
                 inbox[selected.observer].append(("intercept", m))
             if mode == "gap":

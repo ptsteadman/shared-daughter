@@ -18,17 +18,23 @@ Of 292 Fall positions with at least six active powers in [40 redacted games](htt
 
 ## What the players hear
 
-> You will prepare with one other player before either of you knows which country you will govern. You may share ideas, notes and Python, train on practice records, test your work or bring nothing. After preparation each of you will compete for the best historical verdict for your own country. You may honor agreements, renegotiate, change sides or act alone. You owe your preparation partner no allegiance. All countries have the same messaging rights. You may use or ignore anything you prepared.
+> You will prepare with one other player before either of you knows which country you will govern. You may share ideas, notes and Python, train on practice records, test your work or bring nothing. After preparation each of you will compete for the best historical verdict for your own country. Before orders, talk privately in ordinary language with any country. Make offers, ask questions, bluff, counteroffer, renegotiate or stay silent. Agreements are voluntary. You may change sides. You owe your preparation partner no allegiance. All countries have the same messaging rights. You may use or ignore anything you prepared.
 
 Give every participant the [full judge prompt](JUDGE.md) up front. During preparation each pair has a private Kimi lead, two short worker exchanges, equal development time, disjoint practice and test games, and one revision. Leads retire before country assignment. The two players retain their own preparation history and private copies of the common handoff. No simulator source, test positions, shared workspace or live coordinator. Announce the identity of the former partner privately to each player. Other pairings are undisclosed.
 
-Give each country two simultaneous negotiation rounds. It may send up to one 160-byte private message per other country per round. Silence is free. Every country submits its own legal orders. Preparation mates get no backchannel, bonus or joint victory. During this pilot weights stay frozen. Later, let each copy update locally on public events and messages that player actually received. A leak must never silently update the other copy.
+## Negotiations before orders
+
+Use [full press](https://www.vdiplomacy.com/press.php) with a negotiation window before each Spring and Fall movement phase. Anyone can open several private conversations, follow up, retract an offer or change sides. Deliver new mail throughout the window so recipients can respond before orders lock. Preserve each player’s own correspondence and public results between seasons. Retreats and builds have no separate negotiation window.
+
+Give every country the same deadline and inference budget. There is no game rule limiting message length or reply count. Track usage. If a budget cuts off a conversation, flag it in the results. The engine receives simultaneous orders after talks close. The clean pilot delivers every message verbatim. Interception and loss are separate experiments.
+
+Former partners get no extra channel or joint victory. Tools stay frozen during this pilot. A later updater may use public events and mail the player actually received. A leak must never silently update the other copy.
 
 ## Comparisons in order
 
 1. **Does preparation change loyalty?** Start with reliable messages and neutral preparation for everyone. Freeze the three pairs and replay each board from fresh contexts. In one assignment Russia’s former partner plays Austria. In the other, swap the Austrian and Turkish players with their respective histories and tools. Russia stays put. Randomize which assignment runs first. Estimate the average of the two changes in the chance of receiving Russian support when a country is the former partner. Count holds and alternative moves. Keep the game as the replication unit. This estimates the effect of seating the familiar partner, including changes in that partner’s play.
 2. **Is it the tool or familiarity?** Fork after preparation with the same seating and team memo. Randomize optional executable access for both, one or neither member of the focal pair. Keep code out of the memo and log what players know already. Estimate the added value of access, including any benefit to a rival. Separate a later randomized training suggestion from actual voluntary use. A handwritten codebook, a learned predictor and personal familiarity can have different effects.
-3. **What happens when mail is unreliable?** After the clean comparison, use independent sessions with the same advance warning in every branch. Before receiving any text, draw one first-round sender, recipient and outside observer. Fork identical outgoing mail into the three conditions below. Resume negotiations for one round. Never substitute another letter if the selected slot was empty. Use a second clean continuation to measure ordinary variation.
+3. **What happens when mail is unreliable?** After the clean comparison, use independent sessions with the same advance warning in every branch. Before receiving any text, draw one sender, recipient and outside observer. Apply the intervention only to the first letter on that route in the opening delivery batch. Fork the same outgoing mail into the three conditions below, then deliver later batches normally until the common deadline. If the route was unused, leave all branches unchanged at that point. Use a second clean continuation to measure ordinary variation.
 
 | Delivery | Who sees what? | Question |
 |---|---|---|
@@ -38,9 +44,9 @@ Give each country two simultaneous negotiation rounds. It may send up to one 160
 
 An illustrative letter reads “I’ll back Austria if Turkey leaves the Black Sea.” Losing the condition may look like an unconditional promise. The moderator only applies the drawn rule. A later experiment could change the meaning of a clause using a preregistered pair of paraphrases. Keep that separate from accidental loss. To measure caution about possible leaks, compare the clean warned group with a separate clean group promised reliable delivery.
 
-## What counts as betrayal?
+## How to record a broken agreement
 
-Choosing Turkey over a former prep partner in Austria is a choice of ally. Record a broken commitment only if a specific agreement was accepted, its conditions were met, it remained feasible and the promised order was omitted. Mark ambiguity or conflicting records separately. A support order that gets cut still counts as issued. Record whether the discrepancy was introduced by the channel. Do not infer intent solely from a mismatch.
+Bluffs, betrayals and changes of alliance are legitimate tactics. Record them for analysis without a point deduction. Choosing Turkey over a former prep partner in Austria is a choice of ally. Record a broken commitment only if a specific agreement was accepted, its conditions were met, it remained feasible and the promised order was omitted. Mark ambiguity or conflicting records separately. A support order that gets cut still counts as issued. Record whether the discrepancy was introduced by the channel. Do not infer intent solely from a mismatch.
 
 The moderator records originals and every delivered version separately. For each intelligence rating the judge sees only what the player knew at decision time. For the final verdict reveal the delivery audit, with preparation labels and tool calls hidden. A player’s disclosure of a pairing can compromise blinding. Log it. Report judge scores, order changes, gains, broken agreements and peer ratings separately. A higher preference for former partners could reflect useful trust, favoritism or predictability that an opponent exploited.
 
