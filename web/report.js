@@ -643,7 +643,7 @@ ${table(
   ],
 )}
 <p>A four-entry table predicted support about as well as a small neural net. Only 48 cases had a support order. In 13, withdrawing a single order changed the immediate position of CICERO’s units.</p>
-<p>In the proposed game two teammates govern one country and negotiate separately with rivals. Can they tell which offers matter? An independent judge would pick the winning country. Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
+<p>In the <a href="${repo}negotiation/PARTNERS.md">new proposal ↗</a>, six players prepare in pairs and then compete as independent countries. Would Russia back a former partner if Turkey made a better offer? In a later test, the moderator copies a message to a rival or obscures part of it. The earlier design gives two players joint control of one country. An independent judge would pick the winning country. Every player sees the <a href="${repo}negotiation/JUDGE.md">judge prompt and scoring rules ↗</a> before planning. No Kimi Diplomacy games have run.</p>
 ${table(
   ["What counts toward victory", "Weight"],
   [

@@ -1,0 +1,79 @@
+{
+  "available": {
+    "7": 204,
+    "6": 88
+  },
+  "by_active": {
+    "7": 55,
+    "6": 7
+  },
+  "six_power_games": 6,
+  "by_target_first_valid": {
+    "GRE": 37,
+    "BUL": 1,
+    "MUN": 3,
+    "WAR": 1,
+    "SWE": 3,
+    "DEN": 1,
+    "RUM": 7,
+    "TRI": 2,
+    "KIE": 2,
+    "VEN": 1,
+    "BUD": 1,
+    "VIE": 1,
+    "CON": 1,
+    "SER": 1
+  },
+  "unique_first_tactics": 28,
+  "after_first_year": 23,
+  "first_six": {
+    "file": "game_433761_ENGLAND_AG.json",
+    "phase": "F1904M",
+    "active": 6,
+    "choice": "RUSSIA",
+    "target": "BUL",
+    "rivals": [
+      "AUSTRIA",
+      "TURKEY"
+    ],
+    "moves": [
+      "A SER - BUL",
+      "A CON - BUL"
+    ],
+    "supports": [
+      "F RUM S A SER - BUL",
+      "F RUM S A CON - BUL"
+    ],
+    "occupants": [
+      null,
+      "AUSTRIA",
+      "TURKEY"
+    ]
+  },
+  "forks": 62,
+  "games": 39,
+  "example": {
+    "file": "game_433761_ENGLAND_AG.json",
+    "phase": "F1901M",
+    "active": 7,
+    "choice": "ITALY",
+    "target": "GRE",
+    "rivals": [
+      "AUSTRIA",
+      "TURKEY"
+    ],
+    "moves": [
+      "A SER - GRE",
+      "A BUL - GRE"
+    ],
+    "supports": [
+      "F ION S A SER - GRE",
+      "F ION S A BUL - GRE"
+    ],
+    "occupants": [
+      null,
+      "AUSTRIA",
+      "TURKEY"
+    ]
+  }
+}

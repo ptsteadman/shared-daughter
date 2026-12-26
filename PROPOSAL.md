@@ -2,7 +2,7 @@
 
 **Proposed, awaiting review.** Eight matched pairs of Kimi K3 teams. Up to $6 total in new inference.
 
-[Alternative for review: Diplomacy](negotiation/) · [Public judge prompt](negotiation/JUDGE.md) · [Literature and two offline comparisons](negotiation/REVIEW.md). The negotiation pilot has a separate design and no approved budget.
+[Independent prep pairs in Diplomacy](negotiation/PARTNERS.md) · [Shared-country control](negotiation/) · [Public judge prompt](negotiation/JUDGE.md) · [Literature and two offline comparisons](negotiation/REVIEW.md). The negotiation pilot has a separate design and no approved budget.
 
 ## What the crews decide
 

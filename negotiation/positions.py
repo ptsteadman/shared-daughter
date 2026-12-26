@@ -10,7 +10,7 @@ from diplomacy import Game
 from .records import adjudicate, province
 
 
-def contests(phase):
+def contests(phase, min_units=2):
     state = phase["state"]
     game = Game()
     game.set_state(state)
@@ -21,7 +21,7 @@ def contests(phase):
         for p, us in units.items()
     }
     for power in sorted(units):
-        if len(units[power]) < 2:
+        if len(units[power]) < min_units:
             continue
         for move in sorted(orders[power]):
             tok = move.split()
