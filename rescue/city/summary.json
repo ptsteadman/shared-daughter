@@ -1,0 +1,102 @@
+{
+  "horizon": 200,
+  "runs": {
+    "idle": [
+      200,
+      22.938043365152904,
+      88,
+      731092,
+      0
+    ],
+    "muted": [
+      200,
+      22.938043365152904,
+      88,
+      731092,
+      0
+    ],
+    "full": [
+      200,
+      24.012184036898407,
+      89,
+      737985,
+      2
+    ],
+    "neutral": [
+      200,
+      22.938043365152904,
+      88,
+      731092,
+      0
+    ],
+    "suggested": [
+      200,
+      22.938043365152904,
+      88,
+      731092,
+      0
+    ]
+  },
+  "radio": {
+    "neutral": {
+      "menus": 48,
+      "civilian": 4,
+      "overlap": 13,
+      "deliveries": 528,
+      "peer_in_menu": 5,
+      "bytes": 240,
+      "sent": 48,
+      "packet_match": 48,
+      "packet_diff": 0,
+      "choice_diff": 0,
+      "decoded": 48,
+      "in_menu": 48,
+      "choice_match": 46,
+      "valid": 48,
+      "applied": 48,
+      "requested": 48
+    },
+    "suggested": {
+      "menus": 48,
+      "civilian": 3,
+      "overlap": 17,
+      "deliveries": 528,
+      "peer_in_menu": 2,
+      "bytes": 240,
+      "sent": 48,
+      "packet_match": 44,
+      "packet_diff": 0,
+      "choice_diff": 0,
+      "decoded": 47,
+      "in_menu": 44,
+      "choice_match": 44,
+      "valid": 48,
+      "applied": 48,
+      "requested": 48
+    }
+  },
+  "ledger": {
+    "calibration": [
+      120,
+      0.9761961
+    ],
+    "discarded_setup": [
+      5,
+      0.0091773
+    ],
+    "prep": [
+      24,
+      0.2320065
+    ],
+    "neutral": [
+      96,
+      0.1183578
+    ],
+    "suggested": [
+      96,
+      0.1223772
+    ]
+  },
+  "calls": 341,
+  "usd": 1.4581149
+}

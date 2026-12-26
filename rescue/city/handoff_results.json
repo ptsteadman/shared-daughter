@@ -1,0 +1,74 @@
+{
+  "3": {
+    "blind": {
+      "score": 39.40615,
+      "alive": 95,
+      "trapped": 32,
+      "freed": 8,
+      "delivered": 4,
+      "reports": 21,
+      "bytes": 105,
+      "diversions": 0,
+      "sites": 0
+    },
+    "relay": {
+      "score": 44.705069,
+      "alive": 95,
+      "trapped": 32,
+      "freed": 15,
+      "delivered": 12,
+      "reports": 20,
+      "bytes": 100,
+      "diversions": 43,
+      "sites": 17
+    }
+  },
+  "4": {
+    "blind": {
+      "score": 49.036742,
+      "alive": 99,
+      "trapped": 25,
+      "freed": 5,
+      "delivered": 1,
+      "reports": 11,
+      "bytes": 55,
+      "diversions": 0,
+      "sites": 0
+    },
+    "relay": {
+      "score": 55.415251,
+      "alive": 99,
+      "trapped": 25,
+      "freed": 10,
+      "delivered": 7,
+      "reports": 11,
+      "bytes": 55,
+      "diversions": 30,
+      "sites": 11
+    }
+  },
+  "5": {
+    "blind": {
+      "score": 47.271424,
+      "alive": 97,
+      "trapped": 29,
+      "freed": 7,
+      "delivered": 2,
+      "reports": 13,
+      "bytes": 65,
+      "diversions": 0,
+      "sites": 0
+    },
+    "relay": {
+      "score": 53.163442,
+      "alive": 97,
+      "trapped": 29,
+      "freed": 12,
+      "delivered": 11,
+      "reports": 12,
+      "bytes": 60,
+      "diversions": 26,
+      "sites": 11
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "neutral": {
+    "changed_when_masked": 2,
+    "changed_when_claimed": 43,
+    "eligible": 43
+  },
+  "suggested": {
+    "changed_when_masked": 0,
+    "changed_when_claimed": 48,
+    "eligible": 48
+  }
+}

@@ -24,4 +24,4 @@ bash gradlew --no-daemon completeBuild
 python3 "$probe/check.py"
 ```
 
-The [next study](../PROPOSAL.md) separates this control from a proposed city pilot and a stand-alone synthetic exercise.
+The [next study](../PROPOSAL.md) follows the [live K3 pilot and scripted handoff tests](city/). These measure different things from the channel test.

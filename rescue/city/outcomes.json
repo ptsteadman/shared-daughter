@@ -1,0 +1,486 @@
+{
+  "cases": [
+    {
+      "id": "3/0",
+      "loss": [
+        1749,
+        1801,
+        1173,
+        1484
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "B",
+        "tip": "A",
+        "pooled": "B",
+        "exact": "A",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 1801
+    },
+    {
+      "id": "3/1",
+      "loss": [
+        1178,
+        1550,
+        1737,
+        1427
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "A",
+        "tip": "B",
+        "pooled": "A",
+        "exact": "D",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "C"
+      },
+      "best": 1737
+    },
+    {
+      "id": "3/2",
+      "loss": [
+        1110,
+        5036,
+        794,
+        5093
+      ],
+      "choices": {
+        "sender": "D",
+        "solo": "C",
+        "tip": "D",
+        "pooled": "D",
+        "exact": "B",
+        "rule_solo": "B",
+        "rule_pooled": "D",
+        "rule_exact": "D"
+      },
+      "best": 5093
+    },
+    {
+      "id": "3/3",
+      "loss": [
+        1171,
+        1438,
+        1169,
+        797
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "B",
+        "tip": "A",
+        "pooled": "B",
+        "exact": "B",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 1438
+    },
+    {
+      "id": "3/4",
+      "loss": [
+        1420,
+        4777,
+        1173,
+        1179
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "A",
+        "tip": "B",
+        "pooled": "B",
+        "exact": "B",
+        "rule_solo": "A",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 4777
+    },
+    {
+      "id": "3/5",
+      "loss": [
+        1427,
+        2117,
+        1352,
+        1366
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "B",
+        "tip": "B",
+        "pooled": "B",
+        "exact": "B",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 2117
+    },
+    {
+      "id": "3/6",
+      "loss": [
+        1549,
+        810,
+        2117,
+        1436
+      ],
+      "choices": {
+        "sender": "C",
+        "solo": "A",
+        "tip": "C",
+        "pooled": "C",
+        "exact": "C",
+        "rule_solo": "A",
+        "rule_pooled": "C",
+        "rule_exact": "C"
+      },
+      "best": 2117
+    },
+    {
+      "id": "3/7",
+      "loss": [
+        4837,
+        1741,
+        1801,
+        1052
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "C",
+        "tip": "A",
+        "pooled": "C",
+        "exact": "A",
+        "rule_solo": "C",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 4837
+    },
+    {
+      "id": "4/0",
+      "loss": [
+        1808,
+        1418,
+        1742,
+        1732
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "D",
+        "tip": "A",
+        "pooled": "A",
+        "exact": "A",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 1808
+    },
+    {
+      "id": "4/1",
+      "loss": [
+        1743,
+        1802,
+        5403,
+        1733
+      ],
+      "choices": {
+        "sender": "C",
+        "solo": "A",
+        "tip": "C",
+        "pooled": "C",
+        "exact": "C",
+        "rule_solo": "A",
+        "rule_pooled": "C",
+        "rule_exact": "C"
+      },
+      "best": 5403
+    },
+    {
+      "id": "4/2",
+      "loss": [
+        1738,
+        1422,
+        5335,
+        1732
+      ],
+      "choices": {
+        "sender": "C",
+        "solo": "B",
+        "tip": "C",
+        "pooled": "C",
+        "exact": "C",
+        "rule_solo": "B",
+        "rule_pooled": "C",
+        "rule_exact": "C"
+      },
+      "best": 5335
+    },
+    {
+      "id": "4/3",
+      "loss": [
+        1426,
+        2118,
+        1740,
+        2121
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "A",
+        "tip": "A",
+        "pooled": "D",
+        "exact": "D",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 2121
+    },
+    {
+      "id": "4/4",
+      "loss": [
+        2115,
+        2113,
+        1426,
+        1487
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "A",
+        "tip": "A",
+        "pooled": "A",
+        "exact": "B",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 2115
+    },
+    {
+      "id": "4/5",
+      "loss": [
+        1425,
+        2045,
+        2110,
+        1433
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "A",
+        "tip": "B",
+        "pooled": "C",
+        "exact": "B",
+        "rule_solo": "A",
+        "rule_pooled": "C",
+        "rule_exact": "C"
+      },
+      "best": 2110
+    },
+    {
+      "id": "4/6",
+      "loss": [
+        1485,
+        1803,
+        1488,
+        1739
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "B",
+        "tip": "B",
+        "pooled": "B",
+        "exact": "B",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 1803
+    },
+    {
+      "id": "4/7",
+      "loss": [
+        2113,
+        1746,
+        1733,
+        2115
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "A",
+        "tip": "A",
+        "pooled": "A",
+        "exact": "D",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 2115
+    },
+    {
+      "id": "5/0",
+      "loss": [
+        1732,
+        1731,
+        1735,
+        4838
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "D",
+        "tip": "A",
+        "pooled": "D",
+        "exact": "D",
+        "rule_solo": "D",
+        "rule_pooled": "D",
+        "rule_exact": "D"
+      },
+      "best": 4838
+    },
+    {
+      "id": "5/1",
+      "loss": [
+        5021,
+        4712,
+        1807,
+        800
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "A",
+        "tip": "B",
+        "pooled": "A",
+        "exact": "B",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 5021
+    },
+    {
+      "id": "5/2",
+      "loss": [
+        2118,
+        1041,
+        4466,
+        2124
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "C",
+        "tip": "A",
+        "pooled": "A",
+        "exact": "C",
+        "rule_solo": "C",
+        "rule_pooled": "A",
+        "rule_exact": "C"
+      },
+      "best": 4466
+    },
+    {
+      "id": "5/3",
+      "loss": [
+        1737,
+        1174,
+        5084,
+        2057
+      ],
+      "choices": {
+        "sender": "C",
+        "solo": "C",
+        "tip": "C",
+        "pooled": "C",
+        "exact": "A",
+        "rule_solo": "C",
+        "rule_pooled": "C",
+        "rule_exact": "C"
+      },
+      "best": 5084
+    },
+    {
+      "id": "5/4",
+      "loss": [
+        794,
+        1552,
+        1428,
+        4458
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "D",
+        "tip": "D",
+        "pooled": "D",
+        "exact": "D",
+        "rule_solo": "D",
+        "rule_pooled": "D",
+        "rule_exact": "D"
+      },
+      "best": 4458
+    },
+    {
+      "id": "5/5",
+      "loss": [
+        1423,
+        1165,
+        1173,
+        791
+      ],
+      "choices": {
+        "sender": "B",
+        "solo": "A",
+        "tip": "B",
+        "pooled": "A",
+        "exact": "A",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 1423
+    },
+    {
+      "id": "5/6",
+      "loss": [
+        2110,
+        1366,
+        1168,
+        1732
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "B",
+        "tip": "A",
+        "pooled": "A",
+        "exact": "A",
+        "rule_solo": "A",
+        "rule_pooled": "A",
+        "rule_exact": "A"
+      },
+      "best": 2110
+    },
+    {
+      "id": "5/7",
+      "loss": [
+        1741,
+        5021,
+        4838,
+        1427
+      ],
+      "choices": {
+        "sender": "A",
+        "solo": "C",
+        "tip": "A",
+        "pooled": "B",
+        "exact": "B",
+        "rule_solo": "B",
+        "rule_pooled": "B",
+        "rule_exact": "B"
+      },
+      "best": 5021
+    }
+  ],
+  "calls": 120,
+  "usd": 0.9761961
+}

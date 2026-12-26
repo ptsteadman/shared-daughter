@@ -4,6 +4,12 @@
 
 Can agents use a small shared predictor to coordinate? We examined the public Daughter sampler and built separate experiments in which we know what the agents saw. The sampler cannot establish how the original agents coordinated. Our deployed predictors were trained before evaluation and then held fixed.
 
+## Can teammates act on what they hear?
+
+[City trial and source](rescue/city/) · [See the comparison](https://ptsteadman.github.io/shared-daughter/#radio) · [Proposed study](PROPOSAL.md)
+
+Two 12-dispatcher Kimi teams tied idle responders on one Montreal seed. Only 7 of 96 menus contained any site named in a decoded peer packet. The next check gives scouting, digging and transport to separate roles, with a radio report opening a real destination. The new runs use scripted responders.
+
 ## Kimi K3 results
 
 [72 agent-written programs](https://ptsteadman.github.io/shared-daughter/#training) · [Two navigation runs](https://ptsteadman.github.io/shared-daughter/#navigation) · [Planning transcripts](https://ptsteadman.github.io/shared-daughter/#preparation) · [Two waves of team games](https://ptsteadman.github.io/shared-daughter/#games) · [Offline reproduction](replication/)
