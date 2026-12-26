@@ -62,7 +62,7 @@ def run(args, **kwargs):
             text=True,
             capture_output=True,
             check=False,
-            timeout=240,
+            timeout=1800,
             **kwargs,
         )
 

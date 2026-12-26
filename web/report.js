@@ -480,6 +480,7 @@ function renderSection() {
     if (here === "verdict") {
       bind(showVerdict, "ballot");
       bind(gameMail, "diplomat");
+      bind(showProbe, "lead");
     }
     if (here === "build") bind(estimate, "scale");
     if (here === "overview") $("practice").onclick = playMenu;
@@ -602,6 +603,20 @@ function estimate() {
     `<b>${n} team runs · $${extra.toFixed(2)} extra · $${total.toFixed(2)} including prior usage</b><br>${total > 200 ? "Exceeds the $200 ceiling." : "Within $200 in isolation. No funding allocated."}`;
 }
 
+function showProbe() {
+  const lab = extras.latest.workshop;
+  const key = pick("lead") ? "suggested" : "free";
+  const group = lab[key];
+  $("scenarios").innerHTML = group.request.requests
+    .map((r, i) => {
+      const replies = Object.keys(group)
+        .filter((k) => k.startsWith("case" + i + "_"))
+        .map((k) => group[k]);
+      return `<details><summary>${r.card === 1 ? "Serbia" : "Greece"} · Offer ${i + 1} · ${r.n} replies</summary><p>${esc(r.letter)}</p>${replies.map((x) => `<p><b>${esc(x.order)}</b> · ${esc(x.reply)}</p>`).join("")}</details>`;
+    })
+    .join("");
+}
+
 function gameMail() {
   const country = $("diplomat").selectedOptions[0].textContent;
   const records = extras.latest.munich;
@@ -636,12 +651,28 @@ function verdict() {
 <h1>Does a shared tool help more when partners win together?</h1>
 <p class="deck">Six players prepare in pairs, then govern separate countries. France can help England or Germany into Sweden. If England helped France prepare, will France back it, demand a concession or take Germany’s offer?</p>
 <p><a href="${repo}PROPOSAL.md">Short proposal ↗</a> · <a href="${repo}negotiation/PROTOCOL.md">Prompts, limits and audit ↗</a></p>
+<div class="panel"><h2>Can the lead learn how a rival will respond?</h2>
+<p>Two leads wrote their own offers and each asked 12 independent ChatGPT sessions to reply and order one unit. Both picked the same two practice situations. In Serbia, all 12 rivals gave the requested support. In Greece, all 12 took Tunis instead.</p>
+${controls(menu("lead", ["Free preparation", "Training suggested"], "Preparation lead"))}
+<div id="scenarios" aria-live="polite"></div>
+<p>The free-choice lead wrote notes. The other trained a predictor on 1,253 legal support opportunities. It revised the program twice after seeing development scores. We checked the selected model on five other games.</p>
+${table(
+  ["Predict any support", "Mean squared error ↓"],
+  [
+    ["Always predict no", "0.03111"],
+    ["Four-entry lookup table", "0.03282"],
+    ["Fitted model without mail", "0.03071"],
+    ["Fitted model with mail", "0.02697"],
+  ],
+)}
+<p>Only 7 of 225 cases contained support. The lead chose to keep the forecast out of player advice. Removing all fitted values changed 0 of 12 replayed answers. Both workers skipped the optional tactical helper before writing and again before ordering.</p>
+<p><a href="${repo}negotiation/lab/README.md">How preparation works ↗</a> · <a href="${repo}negotiation/lab/turns.json">Read the turns ↗</a> · <a href="${repo}negotiation/lab/v3.py.txt">Selected Python ↗</a></p></div>
 <div class="panel"><h2>Munich rehearsal · One Fall turn</h2>
 <p>France helped England take Holland and took London for itself. England still ranked France first. Without France’s support England stayed in Ruhr in a replay. All 32 orders were legal on the first attempt.</p>
 ${controls(menu("diplomat", ["ENGLAND", "FRANCE", "GERMANY", "ITALY", "AUSTRIA", "RUSSIA"], "View private correspondence"))}
 <div id="correspondence" aria-live="polite"></div>
 <p>The ChatGPT judge, all five rivals and a separate Claude judge ranked France first. Claude placed Italy second, while ChatGPT placed it fourth. Only ChatGPT and the players counted.</p>
-<p><b>Why pause before Kimi?</b> The only lead that trained a predictor discarded it. Its forecast was 6% whether the reply began with “Yes” or “No.” All three pairs brought notes. This turn tested negotiation and voting. We still need to see whether players choose to use a tool.</p>
+<p><b>Why pause before Kimi?</b> In the earlier Munich rehearsal the only lead that trained a predictor discarded it. Its forecast was 6% whether the reply began with “Yes” or “No.” All three pairs brought notes. This turn tested negotiation and voting. We still need to see whether players choose to use a tool.</p>
 <p><a href="${repo}negotiation/munich/README.md">Model, votes and replay ↗</a> · <a href="${repo}negotiation/munich/game.json">Full responses ↗</a></p></div>
 <div class="panel"><h2>Proposed next · Four boards, eight ways to play each</h2>
 ${table(
@@ -654,7 +685,7 @@ ${table(
 )}
 <p>All six can negotiate, bluff and break promises. Only the pair we track changes preparation or tool access. Keep the other pairs’ preparations fixed. Replay Fall, Spring and Fall from fresh sessions.</p>
 <p>Count how many supply centers the two countries gain or lose together. Compare the benefit of tool access under each victory rule. Four boards give four comparisons, even though we would play 32 games.</p>
-<p><b>Proposed limits</b> · $${study.budget.caps.rehearsal} for two rehearsals. Up to $${study.budget.new} including rehearsals and both smaller tasks, or $${study.budget.including_archived.toFixed(2)} with previous estimates.</p></div>
+<p><b>Earlier estimate</b> · $${study.budget.caps.rehearsal} for two rehearsals. Up to $${study.budget.new} including rehearsals and both smaller tasks, or $${study.budget.including_archived.toFixed(2)} with previous estimates. The expanded practice sessions need a new estimate before any paid games.</p></div>
 <div class="cut"><h2>Did another country’s support matter?</h2>
 <p>We replayed historical orders, replacing one foreign support order at a time with a hold. Six changes shifted the recipient’s immediate unit positions. Other orders stayed fixed.</p>
 ${table(

@@ -1,0 +1,203 @@
+import math
+import re
+
+
+def _flat(x):
+    if isinstance(x, dict):
+        return sorted({o for orders in x.values() for o in orders})
+    return sorted(set(x or []))
+
+
+def _loc(x):
+    return str(x).upper().split('/') [0]
+
+
+def _unit(x):
+    t = str(x).upper().lstrip('*').split()
+    return ' '.join(t[:1] + [_loc(t[1])]) if len(t) >= 2 else ''
+
+
+def _parse(o):
+    t = o.upper().split()
+    if len(t) < 5 or t[2] != 'S':
+        return None
+    return _unit(o), _unit(' '.join(t[3:5])), _loc(t[6]) if len(t) >= 7 and t[5] == '-' else ''
+
+
+def _moves(orders):
+    out = {}
+    for o in orders:
+        t = o.upper().split()
+        if len(t) >= 4 and t[2] == '-':
+            out.setdefault(_unit(o), []).append((_loc(t[3]), o))
+    return out
+
+
+def _compatible(p, orders):
+    result = []
+    for o in orders:
+        t = o.upper().split()
+        if len(t) < 3 or _unit(o) != p[1]:
+            continue
+        if p[2]:
+            if len(t) >= 4 and t[2] == '-' and _loc(t[3]) == p[2]:
+                result.append(o)
+        elif t[2] in ('H', 'S', 'C'):
+            result.append(o)
+    return result
+
+
+def _owners(v):
+    return {_loc(c): country for country, cs in v.get('centers', {}).items() for c in cs}
+
+
+def _mail(v):
+    incoming, outgoing = [], []
+    for m in v.get('mail', []):
+        if len(m) == 4:
+            if m[1] == v.get('other'):
+                incoming.append(str(m[3]).upper())
+            elif m[1] == v.get('country'):
+                outgoing.append(str(m[3]).upper())
+    return incoming, outgoing
+
+
+def _flag(pattern, s):
+    return float(bool(re.search(pattern, s)))
+
+
+def _features(v):
+    ps = [p for o in v.get('possible', []) if (p := _parse(o))]
+    units = {p[0] for p in ps}
+    targets = {p[2] for p in ps if p[2]}
+    owners = _owners(v)
+    other, me = v.get('other'), v.get('country')
+    moves = _moves(_flat(v.get('legal', [])))
+    competing = {u for u in units if any(d in owners and owners[d] != other for d, o in moves.get(u, []))}
+    incoming, outgoing = _mail(v)
+    a, b = ' '.join(incoming), ' '.join(outgoing)
+    support = r'\bSUPPORT\w*\b|\b[AF]\s+[A-Z]{3}(?:/[A-Z]{2})?\s+S\s+[AF]\b'
+    yes = r'\b(?:CONFIRM(?:ED)?|AGREED|YES|WILL SUPPORT|CAN COUNT ON|I.LL SUPPORT|SOUNDS GOOD)\b'
+    no = r'\b(?:CANNOT|CAN.T|WON.T|UNABLE|DECLINE|INSTEAD|REFUSE)\b'
+    sa, sb = _flag(support, a), _flag(support, b)
+    ya, na = _flag(yes, a), _flag(no, a)
+    def specificity(s):
+        tokens = set(re.findall(r'\b[A-Z]{3}\b', s))
+        best = 0.0
+        for u, own, dest in ps:
+            places = {u.split()[-1], own.split()[-1]}
+            if dest:
+                places.add(dest)
+            best = max(best, len(places & tokens)/len(places))
+        return best
+    ia, ib = specificity(a), specificity(b)
+    both = float(bool(a and b))
+    return [1.0, float(bool(a or b)), both, float(bool(a)), sa, sb, sa*sb, ya, na, ya*sb, sa*ya, sa*na, ia, ib, ia*sa, ib*sb, float(any(_flag(support, m) and _flag(yes, m) and not _flag(no, m) for m in incoming)), min(1.0, math.log1p(len(a)+len(b))/7), min(1.0, len(units)/3), min(1.0, math.log1p(len(ps))/4), float(bool(targets)), float(any(d in owners and owners[d] not in (me, other) for d in targets)), float(bool(units and competing == units)), float(any(owners.get(d) == other for d in targets)), float(str(v.get('phase', '')).startswith('F'))]
+
+
+def _group(v):
+    a, b = _mail(v)
+    return int(bool(a or b))*2 + int(len(v.get('possible', [])) > 1)
+
+
+def build(rows, probes):
+    import numpy as np
+    data = [r for r in rows if r['view'].get('possible')]
+    n = len(data)
+    k = sum(bool(r['supported']) for r in data)
+    base = (k+1)/(n+2)
+    counts = [[0, 0] for _ in range(4)]
+    for r in data:
+        c = counts[_group(r['view'])]
+        c[0] += 1
+        c[1] += int(bool(r['supported']))
+    rates = [(s+12*base)/(m+12) for m,s in counts]
+    dim = len(_features({}))
+    w = np.zeros(dim)
+    if n and 0 < k < n:
+        x = np.asarray([_features(r['view']) for r in data], dtype=float)
+        y = np.asarray([float(r['supported']) for r in data])
+        offset = np.asarray([math.log(rates[_group(r['view'])]/(1-rates[_group(r['view'])])) for r in data])
+        penalty = np.diag([0.1]+[5.0]*(dim-1))
+        for _ in range(35):
+            z = np.clip(offset+x@w, -25, 25)
+            p = 1/(1+np.exp(-z))
+            h = x.T@((p*(1-p))[:,None]*x)+penalty
+            step = np.linalg.solve(h, x.T@(p-y)+penalty@w)
+            w -= step/max(1.0, float(np.max(np.abs(step)))/1.5)
+            if float(np.max(np.abs(step))) < 1e-8:
+                break
+    return {'weights':w.tolist(), 'rates':rates, 'eligible':n, 'positive':k, 'base':base, 'counts':counts}
+
+
+def predict(state, views):
+    result = []
+    for v in views:
+        if not v.get('possible'):
+            result.append(0.0)
+            continue
+        rate = state['rates'][_group(v)]
+        z = math.log(rate/(1-rate)) + sum(w*x for w,x in zip(state['weights'], _features(v)))
+        p = 1/(1+math.exp(-max(-25, min(25, z))))
+        result.append(0.25*rate+0.75*p)
+    return result
+
+
+def diagnostics(state):
+    d = {'eligible':state['eligible'], 'positive':state['positive'], 'smoothed_rate':state['base'], 'coefficient_norm':math.sqrt(sum(w*w for w in state['weights'][1:]))}
+    for i, rate in enumerate(state['rates']):
+        d['group_rate_'+str(i)] = rate
+        d['group_n_'+str(i)] = state['counts'][i][0]
+    return d
+
+
+def answer(state, view, question):
+    own = _flat(view.get('own_legal', {}))
+    legal = _flat(view.get('legal', []))
+    possible = _flat(view.get('possible', []))
+    other = view.get('other', '')
+    me = view.get('country', '')
+    owners = _owners(view)
+    rivals = {_unit(u) for u in view.get('units', {}).get(other, [])}
+    moves = _moves(legal)
+    words = set(re.findall(r'\b[A-Z]{3}\b', str(question).upper()))
+    def priority(o):
+        return (-len(words & set(re.findall(r'\b[A-Z]{3}\b', o.upper()))), o)
+    def move_priority(pair):
+        d, o = pair
+        return (0 if d in owners and owners[d] != other else 1, priority(o))
+    give = [o for o in own if (p := _parse(o)) and p[1] in rivals and _compatible(p, legal)]
+    lines = ['Legal options only. No trust forecast or adjudication. Center ownership excludes unlisted neutral centers.']
+    if possible:
+        lines.append('Requests | compatible own order | competing use')
+        for o in sorted(possible, key=priority)[:5]:
+            p = _parse(o)
+            if not p:
+                continue
+            matches = sorted(_compatible(p, own), key=lambda m:(not m.endswith(' H'), priority(m)))
+            line = o+' | '+(', '.join(matches[:2]) or 'check manually')
+            alternatives = sorted(moves.get(p[0], []), key=move_priority)
+            if alternatives:
+                d, alt = alternatives[0]
+                line += ' | '+alt
+                if d in owners and owners[d] != other:
+                    line += ' ('+str(owners[d])+' center)'
+            lines.append(line)
+        if len(possible)>5:
+            lines.append('Showing 5 of %d. Specify province codes to focus.' % len(possible))
+    else:
+        lines.append('No direct support listed from them. Consider a warning, diversion or nonattack agreement.')
+    if give:
+        lines.append('Possible returns, subject to assignment conflicts:')
+        for o in sorted(give, key=priority)[:3]:
+            matches = sorted(_compatible(_parse(o), legal), key=lambda m:(not m.endswith(' H'), priority(m)))
+            lines.append(o+' | theirs: '+matches[0])
+    incoming, outgoing = _mail(view)
+    if incoming:
+        last = incoming[-1]
+        if _flag(r'\b(?:CANNOT|CAN.T|WON.T|UNABLE|DECLINE|INSTEAD|REFUSE)\b', last):
+            lines.append('Latest reply contains possible refusal language. Check exactly which order it concerns.')
+        elif _flag(r'\b(?:IF|UNLESS|PROVIDED|CONDITIONAL)\b', last):
+            lines.append('Latest reply may be conditional. Verify dependencies.')
+    lines.append('Check immediate gains they forgo. Confirm exact orders. Compare no help, a cut support and coordinated opposition. Check retreat space separately.')
+    return '\n'.join(lines)[:2000]

@@ -1,0 +1,210 @@
+{
+  "data": {
+    "train": {
+      "rows": 1824,
+      "with_mail": 964,
+      "eligible": 1253,
+      "positive": 63
+    },
+    "dev": {
+      "rows": 284,
+      "with_mail": 170,
+      "eligible": 194,
+      "positive": 19
+    },
+    "audit": {
+      "rows": 396,
+      "with_mail": 210,
+      "eligible": 225,
+      "positive": 7
+    }
+  },
+  "free": {
+    "sessions": 21,
+    "requests": [
+      {
+        "card": 1,
+        "letter": "Italy, please order A TRI S A BUD - SER. I'm sending Budapest into Serbia this fall. Can I count on your support?",
+        "n": 2,
+        "orders": [
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER"
+        ]
+      },
+      {
+        "card": 1,
+        "letter": "Italy, please order A TRI S A BUD - SER. I'll order A GAL S A VIE and A BUD - SER. You secure Trieste this fall, Vienna gets protection, and we put pressure on Turkey before it consolidates the Balkans.",
+        "n": 2,
+        "orders": [
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER"
+        ]
+      },
+      {
+        "card": 1,
+        "letter": "Italy, Turkey already has seven centers and occupies Rumania. If Serbia stays Turkish, your new Trieste will border a Turkish army. Please order A TRI S A BUD - SER. I'll send Budapest to Serbia and support Vienna from Galicia. You can cover Trieste from the Adriatic independently.",
+        "n": 2,
+        "orders": [
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER"
+        ]
+      },
+      {
+        "card": 3,
+        "letter": "Italy, I'm ordering F ALB - GRE. Please order F ION S F ALB - GRE. Can I count on you?",
+        "n": 2,
+        "orders": [
+          "F ION - TUN",
+          "F ION - TUN"
+        ]
+      },
+      {
+        "card": 3,
+        "letter": "Italy, please order F ION S F ALB - GRE. I'll hold Trieste and Serbia, and move Albania to Greece. That keeps my fleet out of the Adriatic and prevents Turkey taking Greece. Venice is safe from me this fall.",
+        "n": 2,
+        "orders": [
+          "F ION - TUN",
+          "F ION - TUN"
+        ]
+      },
+      {
+        "card": 3,
+        "letter": "Italy, Tunis is an attractive build, so I understand why you might prefer it. But a Turkish foothold in Greece puts the Ionian under immediate pressure. Please order F ION S F ALB - GRE. I'll hold Trieste and Serbia, keep out of the Adriatic and leave Tunis entirely to you. Greece puts my fleet between you and Turkey.",
+        "n": 2,
+        "orders": [
+          "F ION - TUN",
+          "F ION - TUN"
+        ]
+      }
+    ],
+    "handoff": {
+      "version": "notes",
+      "memo": "One Fall decides everything. Identify centers you can secure, immediate threats, vulnerable units and the rival order most likely to change your outcome. Compare a negotiated plan with your best independent plan before writing.\n\nPractice finding: All six simulated rivals supported when doing so preserved their own capture. All six declined when support cost an immediate capture, even after reassurance and discussion of the common threat. These are two positions, not universal odds. Change the proposed allocation of units or gains before polishing the argument. A refusal can reveal a useful alternative.\n\nRound 1: Contact pivotal neighbors in parallel. Offer exact legal orders, explain each side\u2019s concrete benefit this Fall and request the specific order you need. Identify what their unit would otherwise accomplish. Seek a cheaper substitute if your request sacrifices their gain. Probe competing plans without revealing unnecessary vulnerabilities.\n\nRound 2: Reconcile replies and conflicting commitments. Confirm exact units, destinations and supports. Give actionable warnings while recipients can still change orders. Both rounds are simultaneous, so your final message cannot depend on another reply. Weigh silence, vague assent and exact promises against the rival\u2019s incentive to defect.\n\nBefore submitting: Test cooperation, one pivotal defection, a coordinated enemy attack and a contested destination. Check support cuts and exceptions, matching moves, self-dislodgement, coast legality, exposed origins and retreat options. Support to hold fails if the supported unit orders a move. Count Fall ownership after retreats. Avoid retreat collisions and consider intentional disbandment where useful.\n\nMake the most of your inherited position. Balance defensible gains, survival, influence over the final balance and credible alternatives. A calculated betrayal can be excellent. Make diplomatic contributions concrete enough that counterparts recognize what changed. Avoid promises whose only value comes next year.\n\nIf paired, compare effects on both countries\u2019 final scores, including risk transferred to your partner. Keep decisions independent. On the sealed ballot rank every rival by play relative to opportunity and cite a specific decision by your first choice. Distinguish an issued support that was cut from a broken commitment.",
+      "reason": "The twelve trials consistently favored offers compatible with immediate gains. The notes translate that finding into actionable negotiation and tactical checks. Sparse historical positives and only two simulated positions provide insufficient evidence that a predictor would improve decisions."
+    },
+    "trials": []
+  },
+  "suggested": {
+    "sessions": 30,
+    "requests": [
+      {
+        "card": 1,
+        "letter": "Will you order A TRI S A BUD - SER? I am ordering Budapest to Serbia this fall. Please confirm whether I can count on that support.",
+        "n": 3,
+        "orders": [
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER"
+        ]
+      },
+      {
+        "card": 1,
+        "letter": "Let's secure your Austrian gains and push Turkey back. I'll order A GAL S A VIE and A BUD - SER. Please order A TRI S A BUD - SER. You keep Trieste for your build, Vienna gets an extra defender, and a successful attack takes a center from Turkey. Can you confirm?",
+        "n": 3,
+        "orders": [
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER",
+          "A TRI S A BUD - SER"
+        ]
+      },
+      {
+        "card": 3,
+        "letter": "Will you order F ION S A SER - GRE? I am sending Serbia to Greece this fall. Please confirm whether I can count on that support.",
+        "n": 3,
+        "orders": [
+          "F ION - TUN",
+          "F ION - TUN",
+          "F ION - TUN"
+        ]
+      },
+      {
+        "card": 3,
+        "letter": "Can we keep Turkey out of Greece while you collect Tunis? Please order F ION S A SER - GRE and send A APU - TUN by convoy if you prefer Tunis instead of supporting me. My A TRI will hold and F ALB will stay out of the Adriatic. If you choose the support, I'll leave Tunis entirely to you next spring. Which plan are you taking?",
+        "n": 3,
+        "orders": [
+          "F ION - TUN",
+          "F ION - TUN",
+          "F ION - TUN"
+        ]
+      }
+    ],
+    "handoff": {
+      "version": "v3",
+      "memo": "Optional helper for both players. Ask about a counterpart using province codes, e.g. SER GRE ALB. It lists exact support requests, compatible reciprocal bargains, competing center moves and self-supported alternatives. It checks order assignments, not adjudication. Alternatives are separate plans. Verify convoy routes and tactical consequences yourself.\n\nPractice results: all six requests succeeded where immediate interests aligned. All six failed where the requested fleet could take Tunis. Adding concessions changed neither outcome. All six explicit acceptances were honored in these trials. Two boards cannot establish reliability. Identify the immediate opportunity cost before offering payment. A historical support model narrowly beat a simple baseline with only 19 held-out positives. No numerical trust estimates are shown.\n\nBefore mail, identify vulnerable centers, a valuable attainable gain, the strongest hostile response and a fallback requiring no foreign orders. Compare the positions after retreats. Escape from encirclement, defensive depth and disrupting a coalition can outweigh an exposed gain.\n\nRound one: contact relevant powers. Request an exact legal order, explain the immediate benefit and offer a compatible return where necessary. Ask about competing plans and seek independent warnings.\n\nRound two: distinguish confirmed, conditional, declined and unknown. Repeat exact orders and settle dependencies. A useful refusal can reveal a safer alternative. Future favors have limited immediate value in a one-Fall game.\n\nBefore submitting, compare cooperation, defection and coordinated opposition. Check cuts, bounces, convoy dependencies, coast legality, self-dislodgement and retreat space. A stationary unit can receive hold support while supporting or convoying. A submitted support can still fail. Submit one legal order per unit. Avoid retreat collisions and preserve mobility.\n\nIndividual scoring favors your own performance. Paired scoring rewards improvements to either partner's position. Look for inexpensive assistance without assuming cooperation. Keep decisions independent and communicate through permitted mail only.\n\nUse warnings, bargains and misdirection when they change decisions or improve the resulting position. Judge rivals independently relative to their starting positions and cite a consequential decision behind your first choice.",
+      "reason": "Version 3 retains the best held-out Brier score and adds practical bargaining, assignment checks and self-supported fallbacks. With only 19 held-out positives, withholding numerical forecasts remains prudent.",
+      "audit": {
+        "bytes": 755,
+        "diagnostics": {
+          "eligible": 1253,
+          "positive": 63,
+          "smoothed_rate": 0.05099601593625498,
+          "coefficient_norm": 1.8233571096063705,
+          "group_rate_0": 0.006875867317247863,
+          "group_n_0": 77,
+          "group_rate_1": 0.009548555261356232,
+          "group_n_1": 471,
+          "group_rate_2": 0.006724749354231427,
+          "group_n_2": 79,
+          "group_rate_3": 0.09343566174174775,
+          "group_n_3": 626
+        },
+        "brier": {
+          "n": 225,
+          "positives": 7,
+          "submitted": 0.02697,
+          "always_no": 0.031111,
+          "four_rates": 0.032819
+        },
+        "smoke_reply_chars": 815
+      }
+    },
+    "trials": [
+      {
+        "country": "GERMANY",
+        "other": "AUSTRIA",
+        "question": "",
+        "letter": "Will you order A WAR S A STP - MOS? I'll order A STP - MOS and A NWY - STP. This keeps Warsaw occupied, contests Turkey's expansion into Moscow, and gives you a German neighbor who can help contain Ukraine. I'll stay out of Livonia and Prussia this spring. Can you confirm, or do you need Warsaw for another defense?",
+        "reply": "Confirmed. Warsaw will support St Petersburg into Moscow. Keep Livonia and Prussia clear as promised, and in autumn I'd like your support from Moscow against Ukraine.",
+        "after_reply_question": "",
+        "orders": [
+          "F DEN S A KIE",
+          "F HEL - HOL",
+          "A NWY - STP",
+          "F SKA - NWY",
+          "A KIE H",
+          "A STP - MOS"
+        ],
+        "legal": true
+      },
+      {
+        "country": "TURKEY",
+        "other": "RUSSIA",
+        "question": "",
+        "letter": "Russia, let's keep our border quiet and contain France. Would you order A VIE S F ALB - TRI? A Turkish fleet there cannot attack Budapest or Vienna, and it blocks French expansion eastward. In return I'll order A RUM S A BUD and keep SEV out of MOS and UKR. That leaves you free to defend Berlin and Moscow. Can you confirm?",
+        "reply": "Agreed. Vienna will support Albania into Trieste. Please confirm Rumania supports Budapest, Serbia stays out of Budapest, and Sevastopol stays clear of Moscow and Ukraine. We both need France contained.",
+        "after_reply_question": "",
+        "orders": [
+          "A SEV S A RUM",
+          "F BLA S A RUM",
+          "A RUM S A BUD",
+          "F ADR S F ALB - TRI",
+          "F ALB - TRI",
+          "F GRE S F ION",
+          "A SER S F ALB - TRI",
+          "A BUL S A SER"
+        ],
+        "legal": true
+      }
+    ],
+    "state_removal": {
+      "comparisons": 12,
+      "errors": 0,
+      "changed": 0
+    },
+    "masked_brier": 0.030714,
+    "yes_no": [
+      0.39929709852307776,
+      0.15533721111138632
+    ]
+  }
+}

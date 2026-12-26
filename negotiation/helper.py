@@ -11,21 +11,25 @@ from nextstudy.isolation import command
 from .pilot import REHEARSAL, STARTS
 from .records import extract
 
-WORKER = """import json,resource,random
+SETUP = """import json,resource,random
 from pathlib import Path
-resource.setrlimit(resource.RLIMIT_CPU,(30,35))
-resource.setrlimit(resource.RLIMIT_FSIZE,(4194304,4194304))
+resource.setrlimit(resource.RLIMIT_CPU,(1800,1810))
+resource.setrlimit(resource.RLIMIT_FSIZE,(33554432,33554432))
 random.seed(2)
 import numpy as np
 np.random.seed(2)
 import team
 x=json.loads(Path('input.json').read_text())
-if 'rows' in x:
+"""
+WORKER = (
+    SETUP
+    + """if 'rows' in x:
     value=team.build(x['rows'])
 else:
     value=str(team.answer(x['state'],x['view'],x['question']))[:800]
 Path('result.json').write_text(json.dumps(value,allow_nan=False))
 """
+)
 
 
 def practice_games(folder):
@@ -53,11 +57,11 @@ def reviewed(folder, name, submission):
     return code
 
 
-def execute(code, **payload):
+def execute(code, *, worker=WORKER, **payload):
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
         (root / "team.py").write_text(code)
-        (root / "invoke.py").write_text(WORKER)
+        (root / "invoke.py").write_text(worker)
         (root / "input.json").write_text(json.dumps(payload))
         p = subprocess.run(
             command(root, "invoke.py"),
@@ -65,7 +69,7 @@ def execute(code, **payload):
             check=False,
             cwd=root,
             capture_output=True,
-            timeout=45,
+            timeout=2100,
             env={
                 "HOME": d,
                 "TMPDIR": d,

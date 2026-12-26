@@ -1,6 +1,6 @@
 # Does a shared tool help more when partners win together?
 
-**Hold Bedrock.** In the [ChatGPT rehearsal with a Claude judge check](negotiation/munich/), six players negotiated a consequential deal. The only lead to train a predictor discarded it. Give leads richer practice records and check voluntary use on subscription sessions before the proposed **$10 Kimi rehearsal**. Proceed only if players can negotiate, use their own tools and submit legal orders. Review one complete board ($34 more) before expanding. The full pilot would reserve up to $158 in new inference.
+**Hold Bedrock.** In the [ChatGPT rehearsal with a Claude judge check](negotiation/munich/), six players negotiated a consequential deal. The only lead to train a predictor discarded it. In the [expanded preparation trial](negotiation/lab/), the predictor improved but the lead withheld its estimates. Workers skipped the optional helper at all four practice decisions. Proceed only if players can negotiate, use their own tools and submit legal orders. Review one complete board ($34 more) before expanding. The old $158 estimate needs updating for the extra practice sessions and builds. Keep the $200 cumulative stop.
 
 ## Diplomacy first
 
@@ -37,6 +37,6 @@ Keep the three scales separate. The Diplomacy comparison isolates a change in in
 
 ## Decision to spend
 
-The archive replay matched all 12 movement phases. Removing a single foreign support order changed the recipient’s immediate position in **6 of 34** checks. One board had zero. The controller completed one Fall turn. Multi-season play and optional tool use remain untested. Stop if the tools go unused, the sandbox fails, or play produces no concrete deals.
+The archive replay matched all 12 movement phases. Removing a single foreign support order changed the recipient’s immediate position in **6 of 34** checks. One board had zero. The controller completed one Fall turn. Multi-season play and voluntary use during a full game remain untested. Stop if the tools go unused, the sandbox fails, or play produces no concrete deals.
 
 [Exact instructions, cost limits and stop rules](negotiation/PROTOCOL.md) · [Offline checks](negotiation/pilot.py) · [Literature](negotiation/REVIEW.md) · [Voting examples](https://ptsteadman.github.io/shared-daughter/#verdict)

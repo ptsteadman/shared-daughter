@@ -191,12 +191,14 @@ def valid(choices, menu):
     )
 
 
-def exchange(api, context):
+def exchange(api, context, before=None):
     from .press import Letter, deliver
 
     mail = {p: [] for p in PLAYERS}
     shared = []
     for r in (1, 2):
+        if before:
+            before(r, mail)
         responses = api.batch(
             {
                 f"mail{r}" + p: context[p]
@@ -222,7 +224,7 @@ def exchange(api, context):
     return mail, shared
 
 
-def match(args, api, histories, final, rows):
+def match(args, api, histories, final, rows, helpers=None):
     from diplomacy import Game
 
     from .helper import execute, reviewed
@@ -242,7 +244,7 @@ def match(args, api, histories, final, rows):
     for i, pair in enumerate(PAIRS):
         key = f"final{i}"
         entry = final[key]
-        code = reviewed(args.log, key, entry)
+        code = reviewed(args.log, key, entry) if helpers is None else None
         state = execute(code, rows=rows) if code else None
         for j, p in enumerate(pair):
             view[p] = {
@@ -256,13 +258,22 @@ def match(args, api, histories, final, rows):
             context[p] = (
                 histories[p]
                 + " Lead handoff "
-                + entry["memo"][:1600]
+                + (entry["memo"][:1600] if helpers is None else entry["memo"])
                 + "\nIndividual victory. Maximize your own country’s score. No obligation to the prep partner. Fall 1908. Your private tool is "
-                + ("available" if code else "unavailable")
+                + ("available" if code or helpers and p in helpers else "unavailable")
                 + ". Assigned view "
                 + compact(view[p])
             )
-    mail, shared = exchange(api, context)
+    usage = {}
+
+    def before(r, mail):
+        from .carry import window
+
+        window(api, helpers, context, view, mail, r, usage)
+
+    mail, shared = exchange(api, context, before if helpers else None)
+    if helpers:
+        before(3, mail)
     for p in PLAYERS:
         view[p]["mail"] = mail[p]
         context[p] += " Your correspondence [round,sender,recipient,text] " + compact(
@@ -275,7 +286,6 @@ def match(args, api, histories, final, rows):
             for p in tools
         }
     )
-    usage = {}
     for p, (code, state) in tools.items():
         question = calls["ask" + p]["question"]
         usage[p] = bool(question.strip())
@@ -447,8 +457,35 @@ def main():
     parser.add_argument("--log", type=Path, default=Path("runs/pending/munich"))
     parser.add_argument("--chatgpt", action="store_true")
     parser.add_argument("--stage", choices=["draft", "review", "game"], default="draft")
+    parser.add_argument(
+        "--handoffs",
+        nargs=3,
+        type=Path,
+        help="Three finished lab folders, independent leads",
+    )
+    parser.add_argument("--hide-focal", action="store_true")
     args = parser.parse_args()
     api = Sessions(args.log, args.chatgpt)
+    if args.handoffs:
+        if args.stage != "game":
+            parser.error("Use --stage game with handoffs")
+        from diplomacy.engine import game as engine
+
+        from nextstudy.source_check import check
+
+        from .carry import load
+
+        check(
+            engine.__file__,
+            __file__,
+            next(args.games.glob("game_447784_*.json")),
+            *(f / "handoff.txt" for f in args.handoffs),
+        )
+        histories, final, helpers = load(args.handoffs, args.hide_focal)
+        match(args, api, histories, final, None, helpers)
+        return
+    if args.hide_focal:
+        parser.error("--hide-focal requires --handoffs")
     histories, leads, drafts = prepare(api)
     if args.stage == "draft":
         return

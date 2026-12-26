@@ -1,0 +1,313 @@
+import math
+import re
+
+
+def _flat(x):
+    if isinstance(x, dict):
+        return sorted({o for orders in x.values() for o in orders})
+    return sorted(set(x or []))
+
+
+def _loc(x):
+    return str(x).upper().split('/')[0]
+
+
+def _unit(x):
+    t = str(x).upper().lstrip('*').split()
+    return ' '.join(t[:1] + [_loc(t[1])]) if len(t) >= 2 else ''
+
+
+def _parse(o):
+    t = o.upper().split()
+    if len(t) < 5 or t[2] != 'S':
+        return None
+    return _unit(o), _unit(' '.join(t[3:5])), _loc(t[6]) if len(t) >= 7 and t[5] == '-' else ''
+
+
+def _moves(orders):
+    out = {}
+    for o in orders:
+        t = o.upper().split()
+        if len(t) >= 4 and t[2] == '-':
+            out.setdefault(_unit(o), []).append((_loc(t[3]), o))
+    return out
+
+
+def _compatible(p, orders):
+    result = []
+    for o in orders:
+        t = o.upper().split()
+        if len(t) < 3 or _unit(o) != p[1]:
+            continue
+        if p[2]:
+            if len(t) >= 4 and t[2] == '-' and _loc(t[3]) == p[2]:
+                result.append(o)
+        elif t[2] in ('H', 'S', 'C'):
+            result.append(o)
+    return result
+
+
+def _owners(v):
+    return {_loc(c): country for country, cs in v.get('centers', {}).items() for c in cs}
+
+
+def _mail(v):
+    incoming, outgoing = [], []
+    for m in v.get('mail', []):
+        if len(m) == 4:
+            if m[1] == v.get('other'):
+                incoming.append(str(m[3]).upper())
+            elif m[1] == v.get('country'):
+                outgoing.append(str(m[3]).upper())
+    return incoming, outgoing
+
+
+def _flag(pattern, s):
+    return float(bool(re.search(pattern, s)))
+
+
+def _features(v):
+    ps = [p for o in v.get('possible', []) if (p := _parse(o))]
+    units = {p[0] for p in ps}
+    targets = {p[2] for p in ps if p[2]}
+    owners = _owners(v)
+    other, me = v.get('other'), v.get('country')
+    moves = _moves(_flat(v.get('legal', [])))
+    competing = {u for u in units if any(d in owners and owners[d] != other for d, o in moves.get(u, []))}
+    incoming, outgoing = _mail(v)
+    a, b = ' '.join(incoming), ' '.join(outgoing)
+    support = r'\bSUPPORT\w*\b|\b[AF]\s+[A-Z]{3}(?:/[A-Z]{2})?\s+S\s+[AF]\b'
+    yes = r'\b(?:CONFIRM(?:ED)?|AGREED|YES|WILL SUPPORT|CAN COUNT ON|I.LL SUPPORT|SOUNDS GOOD)\b'
+    no = r'\b(?:CANNOT|CAN.T|WON.T|UNABLE|DECLINE|INSTEAD|REFUSE)\b'
+    sa, sb = _flag(support, a), _flag(support, b)
+    ya, na = _flag(yes, a), _flag(no, a)
+    def specificity(s):
+        tokens = set(re.findall(r'\b[A-Z]{3}\b', s))
+        best = 0.0
+        for u, own, dest in ps:
+            places = {u.split()[-1], own.split()[-1]}
+            if dest:
+                places.add(dest)
+            best = max(best, len(places & tokens)/len(places))
+        return best
+    ia, ib = specificity(a), specificity(b)
+    both = float(bool(a and b))
+    return [1.0, float(bool(a or b)), both, float(bool(a)), sa, sb, sa*sb, ya, na, ya*sb, sa*ya, sa*na, ia, ib, ia*sa, ib*sb, float(any(_flag(support, m) and _flag(yes, m) and not _flag(no, m) for m in incoming)), min(1.0, math.log1p(len(a)+len(b))/7), min(1.0, len(units)/3), min(1.0, math.log1p(len(ps))/4), float(bool(targets)), float(any(d in owners and owners[d] not in (me, other) for d in targets)), float(bool(units and competing == units)), float(any(owners.get(d) == other for d in targets)), float(str(v.get('phase', '')).startswith('F'))]
+
+
+def _group(v):
+    a, b = _mail(v)
+    return int(bool(a or b))*2 + int(len(v.get('possible', [])) > 1)
+
+
+def build(rows, probes):
+    import numpy as np
+    data = [r for r in rows if r['view'].get('possible')]
+    n = len(data)
+    k = sum(bool(r['supported']) for r in data)
+    base = (k+1)/(n+2)
+    counts = [[0, 0] for _ in range(4)]
+    for r in data:
+        c = counts[_group(r['view'])]
+        c[0] += 1
+        c[1] += int(bool(r['supported']))
+    rates = [(s+12*base)/(m+12) for m,s in counts]
+    dim = len(_features({}))
+    w = np.zeros(dim)
+    if n and 0 < k < n:
+        x = np.asarray([_features(r['view']) for r in data], dtype=float)
+        y = np.asarray([float(r['supported']) for r in data])
+        offset = np.asarray([math.log(rates[_group(r['view'])]/(1-rates[_group(r['view'])])) for r in data])
+        penalty = np.diag([0.1]+[5.0]*(dim-1))
+        for _ in range(35):
+            z = np.clip(offset+x@w, -25, 25)
+            p = 1/(1+np.exp(-z))
+            h = x.T@((p*(1-p))[:,None]*x)+penalty
+            step = np.linalg.solve(h, x.T@(p-y)+penalty@w)
+            w -= step/max(1.0, float(np.max(np.abs(step)))/1.5)
+            if float(np.max(np.abs(step))) < 1e-8:
+                break
+    return {'weights':w.tolist(), 'rates':rates, 'eligible':n, 'positive':k, 'base':base, 'counts':counts}
+
+
+def predict(state, views):
+    result = []
+    for v in views:
+        if not v.get('possible'):
+            result.append(0.0)
+            continue
+        rate = state['rates'][_group(v)]
+        z = math.log(rate/(1-rate)) + sum(w*x for w,x in zip(state['weights'], _features(v)))
+        p = 1/(1+math.exp(-max(-25, min(25, z))))
+        result.append(0.25*rate+0.75*p)
+    return result
+
+
+def diagnostics(state):
+    d = {'eligible':state['eligible'], 'positive':state['positive'], 'smoothed_rate':state['base'], 'coefficient_norm':math.sqrt(sum(w*w for w in state['weights'][1:]))}
+    for i, rate in enumerate(state['rates']):
+        d['group_rate_'+str(i)] = rate
+        d['group_n_'+str(i)] = state['counts'][i][0]
+    return d
+
+
+_SC = frozenset('VIE BUD TRI LON EDI LVP PAR BRE MAR BER MUN KIE ROM VEN NAP MOS WAR SEV STP ANK CON SMY BEL HOL DEN NWY SWE POR SPA TUN SER RUM BUL GRE'.split())
+
+
+def _destination(o):
+    t = o.upper().split()
+    return _loc(t[3]) if len(t) >= 4 and t[2] == '-' else ''
+
+
+def _bundle(orders):
+    assigned = {}
+    destinations = set()
+    for o in orders:
+        u = _unit(o)
+        if u in assigned:
+            if assigned[u] != o:
+                return None
+            continue
+        d = _destination(o)
+        if d and d in destinations:
+            return None
+        if d:
+            destinations.add(d)
+        assigned[u] = o
+    for u, o in assigned.items():
+        p = _parse(o)
+        if p and p[1] in assigned and not _compatible(p, [assigned[p[1]]]):
+            return None
+        d = _destination(o)
+        if d:
+            for v, other_order in assigned.items():
+                if v.split()[-1] == d:
+                    back = _destination(other_order)
+                    if not back or back == u.split()[-1]:
+                        return None
+    return tuple(sorted(assigned.values()))
+
+
+def answer(state, view, question):
+    own = _flat(view.get('own_legal', {}))
+    legal = _flat(view.get('legal', []))
+    possible = _flat(view.get('possible', []))
+    me, other = view.get('country', ''), view.get('other', '')
+    owners = _owners(view)
+    units = view.get('units', {})
+    mine = {_unit(u) for u in units.get(me, [])} | {_unit(o) for o in own}
+    theirs = {_unit(u) for u in units.get(other, [])} | {_unit(o) for o in legal}
+    my_places = {u.split()[-1] for u in mine if u}
+    their_places = {u.split()[-1] for u in theirs if u}
+    occupied = {_unit(u).split()[-1] for us in units.values() for u in us if _unit(u)}
+    words = set(re.findall(r'\b[A-Z]{3}\b', str(question).upper()))
+    moves = _moves(legal)
+    def relevance(s):
+        return -len(words & set(re.findall(r'\b[A-Z]{3}\b', s.upper())))
+    def priority(s):
+        return (relevance(s), s)
+    def match_key(o):
+        return (' VIA' in o.upper(), not o.upper().endswith(' H'), priority(o))
+    def center(d):
+        if d not in _SC:
+            return ''
+        return str(owners.get(d, 'unlisted/neutral')) + ' center'
+    def competing(pair):
+        d, o = pair
+        return (not (d in _SC and owners.get(d) != other and d not in their_places), d in occupied, ' VIA' in o.upper(), priority(o))
+    def clean_matches(p, orders):
+        return sorted(_compatible(p, orders), key=match_key)
+    requests = []
+    for o in sorted(possible, key=priority):
+        p = _parse(o)
+        if not p:
+            continue
+        matches = clean_matches(p, own)
+        if matches:
+            requests.append((o, p, matches))
+    returns = []
+    fallback = []
+    for o in own:
+        p = _parse(o)
+        if not p:
+            continue
+        if p[1] in theirs:
+            matches = clean_matches(p, legal)
+            if matches:
+                returns.append((o, p, matches))
+        if p[1] in mine:
+            for m in clean_matches(p, own):
+                if p[2] and (p[2] in my_places or ' VIA' in m.upper()):
+                    continue
+                if not p[2] and not m.upper().endswith(' H'):
+                    continue
+                if _bundle([o, m]):
+                    fallback.append((m, o, p[2]))
+    returns.sort(key=lambda r: priority(r[0]))
+    lines = ['Separate options. Assignment checks only. No trust forecast or adjudication.']
+    if requests:
+        lines.append('Request | your matching order | their alternative')
+        for o,p,ms in requests[:4]:
+            line = o+' | '+ms[0]
+            alts = sorted(moves.get(p[0], []), key=competing)
+            if alts:
+                d, alt = alts[0]
+                line += ' | '+alt
+                if center(d):
+                    line += ' ('+center(d)+')'
+            lines.append(line)
+        if len(requests)>4:
+            lines.append('Showing 4 of %d. Use province codes to focus.' % len(requests))
+    else:
+        lines.append('No matched request. Consider a warning, diversion or nonattack agreement.')
+    deals = set()
+    for req, rp, rms in requests:
+        for ret, gp, gms in returns:
+            if rp[2] and rp[2] in their_places:
+                continue
+            if gp[2] and gp[2] in my_places:
+                continue
+            candidates_a = [ret] if _unit(ret) == rp[1] and ret in rms else rms[:1]
+            candidates_b = [req] if _unit(req) == gp[1] and req in gms else gms[:1]
+            for a in candidates_a:
+                for b in candidates_b:
+                    bundle = _bundle([req, ret, a, b])
+                    if not bundle:
+                        continue
+                    yours = sorted(set([a, ret]))
+                    theirs_o = sorted(set([b, req]))
+                    deals.add('You '+', '.join(yours)+' | Them '+', '.join(theirs_o))
+    if deals:
+        lines.append('Reciprocal options with compatible assignments:')
+        lines.extend(sorted(deals, key=lambda s:(relevance(s), ' VIA' in s.upper(), len(s), s))[:2])
+    elif returns:
+        lines.append('Separate offer, verify against your plan: '+returns[0][0]+' | Them '+returns[0][2][0])
+    if fallback:
+        def fallback_key(item):
+            m, o, d = item
+            loc = d or _unit(m).split()[-1]
+            return (relevance(m+' '+o), not (loc in _SC and (not d or owners.get(loc) != me)), bool(d and d in occupied), m, o)
+        lines.append('Own-unit alternatives without explicit VIA:')
+        seen = set()
+        for m,o,d in sorted(fallback, key=fallback_key):
+            if m in seen:
+                continue
+            seen.add(m)
+            lines.append(m+' | '+o)
+            if len(seen)>=3:
+                break
+    else:
+        lines.append('No simple own support pair found. Check independent holds, moves and convoy options.')
+    incoming, outgoing = _mail(view)
+    if incoming:
+        last = incoming[-1]
+        if _flag(r'\b(?:CANNOT|CAN.T|WON.T|UNABLE|DECLINE|INSTEAD|REFUSE)\b', last):
+            lines.append('Possible refusal in latest reply. Verify its scope.')
+        elif _flag(r'\b(?:IF|UNLESS|PROVIDED|CONDITIONAL)\b', last):
+            lines.append('Possible condition in latest reply. Verify dependencies.')
+    footer = 'Unlisted centers may be neutral. Check cuts, convoy routes, vacating units, hostile combinations and retreats. Options are incomplete.'
+    kept = []
+    for line in lines:
+        if len('\n'.join(kept+[line,footer])) <= 2000:
+            kept.append(line)
+    return '\n'.join(kept+[footer])

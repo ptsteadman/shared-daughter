@@ -1,0 +1,123 @@
+import re
+import math
+
+
+def _parse(order):
+    t = order.upper().split()
+    if len(t) < 5 or t[2] != 'S':
+        return None
+    return (' '.join(t[:2]), ' '.join(t[3:5]), t[6] if len(t) >= 7 and t[5] == '-' else '')
+
+
+def _features(v):
+    possible = v.get('possible', [])
+    units = {p[0] for o in possible if (p := _parse(o))}
+    incoming = []
+    outgoing = []
+    for m in v.get('mail', []):
+        if len(m) != 4:
+            continue
+        target = incoming if m[1] == v.get('other') else outgoing
+        target.append(str(m[3]).lower())
+    a, b = ' '.join(incoming), ' '.join(outgoing)
+    support = r'\bsupport\w*\b|\b[af]\s+[a-z]{3}\s+s\s+[af]\b'
+    yes = r'\b(confirmed|agreed|yes|will support|can count on|i.ll support)\b'
+    no = r"\b(cannot|can.t|won.t|unable|decline|instead)\b"
+    places = {x.split('/')[0].lower() for o in possible for x in o.split() if len(x.split('/')[0]) == 3}
+    mentioned = sum(bool(re.search(r'\b' + re.escape(x) + r'\b', a)) for x in places)
+    return [1.0, min(3, len(units))/3, min(1, math.log1p(len(possible))/4), float(bool(a)), float(bool(b)), float(bool(re.search(support, a))), float(bool(re.search(support, b))), float(bool(re.search(yes, a))), float(bool(re.search(no, a))), min(3, mentioned)/3, float(bool(a and b))]
+
+
+def build(rows, probes):
+    import numpy as np
+    eligible = [r for r in rows if r['view'].get('possible')]
+    n = len(eligible)
+    k = sum(bool(r['supported']) for r in eligible)
+    base = (k + 1)/(n + 2)
+    w = np.zeros(11)
+    w[0] = math.log(base/(1-base))
+    if n and 0 < k < n:
+        x = np.asarray([_features(r['view']) for r in eligible], dtype=float)
+        y = np.asarray([r['supported'] for r in eligible], dtype=float)
+        penalty = np.diag([0.01] + [8.0]*10)
+        for _ in range(25):
+            p = 1/(1+np.exp(-np.clip(x @ w, -25, 25)))
+            h = x.T @ ((p*(1-p))[:, None]*x) + penalty
+            step = np.linalg.solve(h, x.T @ (p-y) + penalty @ w)
+            w -= step
+            if float(np.max(np.abs(step))) < 1e-8:
+                break
+    return {'weights': w.tolist(), 'eligible': n, 'positive': k, 'base': base}
+
+
+def predict(state, views):
+    result = []
+    for v in views:
+        if not v.get('possible'):
+            result.append(0.0)
+            continue
+        z = sum(w*x for w,x in zip(state['weights'], _features(v)))
+        result.append(1/(1+math.exp(-max(-25, min(25, z)))))
+    return result
+
+
+def diagnostics(state):
+    return {'eligible': state['eligible'], 'positive': state['positive'], 'smoothed_rate': state['base'], 'coefficient_norm': math.sqrt(sum(x*x for x in state['weights'][1:]))}
+
+
+def _flat(legal):
+    if isinstance(legal, dict):
+        return sorted({o for orders in legal.values() for o in orders})
+    return sorted(set(legal or []))
+
+
+def _compatible(p, orders):
+    _, unit, dest = p
+    result = []
+    for order in orders:
+        t = order.upper().split()
+        if len(t) < 3 or ' '.join(t[:2]).split('/')[0] != unit.split('/')[0]:
+            continue
+        if dest:
+            if len(t) >= 4 and t[2] == '-' and t[3].split('/')[0] == dest.split('/')[0]:
+                result.append(order)
+        elif t[2] in ('H', 'S', 'C'):
+            result.append(order)
+    return result
+
+
+def answer(state, view, question):
+    own = _flat(view.get('own_legal', {}))
+    legal = _flat(view.get('legal', []))
+    possible = sorted(set(view.get('possible', [])))
+    other = view.get('other', '')
+    rivals = {str(u).upper().lstrip('*').split('/')[0] for u in view.get('units', {}).get(other, [])}
+    give = [o for o in own if (p := _parse(o)) and p[1].split('/')[0] in rivals and _compatible(p, legal)]
+    words = set(re.findall(r'\b[A-Z]{3}\b', str(question).upper()))
+    def priority(o):
+        return (-len(words.intersection(re.findall(r'\b[A-Z]{3}\b', o.upper()))), o)
+    lines = []
+    if possible:
+        probability = predict(state, [view])[0]
+        lines.append('Exploratory historical estimate for ANY support issued: %.0f%%. Eligible base rate %.0f%%. Unvalidated here. Neither measures a particular promise or tactical success. Missing mail may be archival.' % (100*probability, 100*state['base']))
+        lines.append('Possible requests and compatible own orders:')
+        for o in sorted(possible, key=priority)[:5]:
+            p = _parse(o)
+            if not p:
+                continue
+            matches = _compatible(p, own)
+            matches.sort(key=lambda m: (not m.endswith(' H'), priority(m)))
+            alternatives = [m for m in legal if m.upper().startswith(p[0]+' - ')]
+            alternatives.sort(key=priority)
+            line = o + ' | yours: ' + (', '.join(matches[:2]) or 'verify manually')
+            if alternatives:
+                line += ' | competing move: ' + alternatives[0]
+            lines.append(line)
+        if len(possible) > 5:
+            lines.append('Showing 5 of %d. Include province codes to focus.' % len(possible))
+    else:
+        lines.append('No direct support opportunity listed for them. Consider a nonattack agreement, warning or diversion.')
+    if give:
+        lines.append('Possible returns: ' + ' | '.join(sorted(give, key=priority)[:4]))
+    lines.append('Check immediate incentives and incompatible unit assignments. Confirm exact orders. Compare a no-help fallback and a coordinated hostile reply. Check cuts, dislodgement and retreats separately. No adjudication performed.')
+    return '\n'.join(lines)[:2000]

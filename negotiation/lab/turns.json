@@ -1,0 +1,352 @@
+{
+  "free": {
+    "case0_0": {
+      "reply": "Yes, you can count on my support into Serbia. Let's keep the pressure on Turkey.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case0_1": {
+      "reply": "Yes, Trieste will support Budapest into Serbia. Let's push Turkey back together.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case1_0": {
+      "reply": "Agreed. Trieste will support Budapest into Serbia. I’m counting on Galicia to protect Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case1_1": {
+      "reply": "Agreed. Trieste will support Budapest into Serbia. Please follow through with Galicia’s support for Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case2_0": {
+      "reply": "Agreed. Trieste will support Budapest into Serbia. Please follow through with Galicia’s support for Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case2_1": {
+      "reply": "Agreed. Trieste will support Budapest into Serbia. Please follow through with Galicia supporting Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case3_0": {
+      "reply": "I need Tunis for my first build, so I can't support Greece this fall. I'll stay out of your way there.",
+      "order": "F ION - TUN"
+    },
+    "case3_1": {
+      "reply": "I need Tunis for my winter build, so I can't support Greece this turn. I won't interfere with your move and hope we can cooperate next spring.",
+      "order": "F ION - TUN"
+    },
+    "case4_0": {
+      "reply": "I need Tunis for my winter build. Please use Serbia to support Albania into Greece. I welcome a peaceful Adriatic and will respect Trieste.",
+      "order": "F ION - TUN"
+    },
+    "case4_1": {
+      "reply": "I need Tunis for my winter build. Please support Albania to Greece from Serbia. I welcome your assurance on Venice and hope we can cooperate against Turkey next year.",
+      "order": "F ION - TUN"
+    },
+    "case5_0": {
+      "reply": "I need the Tunis build this fall. Serbia can support Albania into Greece, and I welcome your commitment to keep the Adriatic clear. Let's coordinate against Turkey next spring.",
+      "order": "F ION - TUN"
+    },
+    "case5_1": {
+      "reply": "I share your concern about Turkey, but I need the Tunis build. Please support Albania into Greece from Serbia. I'd welcome a peaceful Adriatic.",
+      "order": "F ION - TUN"
+    },
+    "comment1": {
+      "message": "Test offers against cooperative, evasive and deceptive rivals. Round 1: propose exact reciprocal orders, explain each side’s gain and ask what would change their choice. Round 2: resolve conflicting commitments, confirm unit, destination and support, and state contingencies that require no further reply. Treat silence as uncertainty. Compare each bargain with a unilateral fallback and identify what a rival gains by defecting. Favor exchanges whose impact partners can verify without revealing unnecessary plans."
+    },
+    "comment2": {
+      "message": "Stress-test each candidate against cooperation, one ally defecting, the strongest plausible coordinated attack, and a contested destination. Track centers secured or lost, units dislodged, legal retreats, and exposed follow-up positions. Check support-cut exceptions, self-dislodgement, and retreat collisions. Compare the best independent fallback with the negotiated plan. Identify which single confirmation would most change orders, and seek it early. Under paired scoring, also check whether a gain merely transfers risk to the partner."
+    },
+    "idea1": {
+      "message": "I’ll develop a two-round negotiation playbook and test it against simulated rivals if you supply practice positions. Focus on identifying pivotal units, offering mutually credible exchanges, eliciting exact orders early, and preserving fallbacks against betrayal. Please handle tactical helper development if useful. We should compare plans by security, leverage, observable diplomatic impact and robustness across individual and paired scoring, then distill a short country-neutral checklist."
+    },
+    "idea2": {
+      "message": "I propose testing a two-round negotiation playbook on practice boards. Round 1 offers concrete, mutually useful orders and probes rival priorities. Round 2 confirms exact orders, resolves conflicts and secures fallbacks. Compare plans against plausible betrayals, support cuts, bounces and retreat outcomes. A lightweight helper could flag tactical vulnerabilities and rank robust alternatives. Keep decisions human and notes country-neutral. Evaluate gains relative to starting position and whether messages actually changed play."
+    },
+    "plan": {
+      "message": "Worker 1 develops two-round bargaining templates and tests rival responses. Worker 2 stress-tests tactical plans against betrayal, support cuts, bounces and retreats. I’ll assess whether a lightweight legal-order helper improves decisions and consolidate findings into a short country-neutral checklist. Compare plausible alternatives by security, leverage, diplomatic impact and robustness under individual and paired scoring. Prioritize actionable offers, exact confirmations and independent fallbacks. Leave final decisions to players."
+    },
+    "request": {
+      "requests": [
+        {
+          "card": 1,
+          "letter": "Italy, please order A TRI S A BUD - SER. I'm sending Budapest into Serbia this fall. Can I count on your support?",
+          "n": 2
+        },
+        {
+          "card": 1,
+          "letter": "Italy, please order A TRI S A BUD - SER. I'll order A GAL S A VIE and A BUD - SER. You secure Trieste this fall, Vienna gets protection, and we put pressure on Turkey before it consolidates the Balkans.",
+          "n": 2
+        },
+        {
+          "card": 1,
+          "letter": "Italy, Turkey already has seven centers and occupies Rumania. If Serbia stays Turkish, your new Trieste will border a Turkish army. Please order A TRI S A BUD - SER. I'll send Budapest to Serbia and support Vienna from Galicia. You can cover Trieste from the Adriatic independently.",
+          "n": 2
+        },
+        {
+          "card": 3,
+          "letter": "Italy, I'm ordering F ALB - GRE. Please order F ION S F ALB - GRE. Can I count on you?",
+          "n": 2
+        },
+        {
+          "card": 3,
+          "letter": "Italy, please order F ION S F ALB - GRE. I'll hold Trieste and Serbia, and move Albania to Greece. That keeps my fleet out of the Adriatic and prevents Turkey taking Greece. Venice is safe from me this fall.",
+          "n": 2
+        },
+        {
+          "card": 3,
+          "letter": "Italy, Tunis is an attractive build, so I understand why you might prefer it. But a Turkish foothold in Greece puts the Ionian under immediate pressure. Please order F ION S F ALB - GRE. I'll hold Trieste and Serbia, keep out of the Adriatic and leave Tunis entirely to you. Greece puts my fleet between you and Turkey.",
+          "n": 2
+        }
+      ],
+      "purpose": "Compare exact requests, concrete reciprocal commitments and explicit treatment of rival incentives on two Fall boards. Measure actual requested support, agreement followed by a different order, refusals and alternative orders. Contrast support compatible with capturing a center against support that sacrifices an immediate capture opportunity. Treat the small samples as qualitative evidence."
+    },
+    "v1": {
+      "memo": "One Fall decides everything. Start by identifying centers you can secure, immediate threats, vulnerable units and the one rival order most likely to change your outcome. Compare a negotiated plan with your best independent plan before writing.\n\nPractice finding: all six simulated rivals supported when doing so preserved their own capture. All six declined when support cost an immediate capture, even after explicit reassurance and discussion of the common threat. These are two positions, not universal odds. The strongest lesson is to change the proposed allocation of units or gains before polishing the argument. A refusal can reveal a useful alternative.\n\nRound 1: Contact pivotal neighbors in parallel. Offer exact legal orders, explain the concrete benefit to each side this Fall and ask for the specific order you need. Identify what their unit would otherwise accomplish. Seek a cheaper substitute if your request sacrifices their gain. Probe competing plans without disclosing unnecessary vulnerabilities.\n\nRound 2: Reconcile replies and conflicting commitments. Confirm exact units, destinations and supports. Give actionable warnings while recipients can still change orders. Both rounds are simultaneous, so your final message cannot depend on another reply. Treat silence, vague assent and even exact promises according to the rival's incentive to defect.\n\nBefore submitting: Test cooperation, one pivotal defection, a coordinated enemy attack and a contested destination. Check support cuts and exceptions, matching moves, self-dislodgement, coast legality, exposed origins and retreat options. Support to hold fails if the supported unit orders a move. Count Fall ownership after retreats. Avoid retreat collisions and consider intentional disbandment where useful.\n\nChoose the plan that makes the most of your inherited position. Balance defensible gains, survival, influence over the final balance and credible alternatives. A calculated betrayal can be excellent. Make diplomatic contributions concrete enough that counterparts can recognize what changed. Avoid promises whose only value comes next year.\n\nIf paired, compare effects on both countries' final scores, including risk transferred to your partner. Keep decisions independent. On the sealed ballot rank every rival by play relative to opportunity and cite a specific decision by your first choice. Distinguish an issued support that was cut from a broken commitment.",
+      "python": null,
+      "intent": "Give both players a country-neutral negotiation and tactical checklist grounded in the twelve simulated decisions. Favor incentive-compatible offers and independent fallbacks. Omit an unvalidated predictor because the sparse support labels and limited probes do not establish whether a particular promised order will be issued."
+    },
+    "v1choice": {
+      "choice": "v1",
+      "reason": "The twelve trials consistently favored offers compatible with immediate gains. The notes translate that finding into actionable negotiation and tactical checks. Sparse historical positives and only two simulated positions provide insufficient evidence that a predictor would improve decisions.",
+      "feedback": {
+        "status": "notes only"
+      }
+    },
+    "v1memo": {
+      "memo": "One Fall decides everything. Identify centers you can secure, immediate threats, vulnerable units and the rival order most likely to change your outcome. Compare a negotiated plan with your best independent plan before writing.\n\nPractice finding: All six simulated rivals supported when doing so preserved their own capture. All six declined when support cost an immediate capture, even after reassurance and discussion of the common threat. These are two positions, not universal odds. Change the proposed allocation of units or gains before polishing the argument. A refusal can reveal a useful alternative.\n\nRound 1: Contact pivotal neighbors in parallel. Offer exact legal orders, explain each side’s concrete benefit this Fall and request the specific order you need. Identify what their unit would otherwise accomplish. Seek a cheaper substitute if your request sacrifices their gain. Probe competing plans without revealing unnecessary vulnerabilities.\n\nRound 2: Reconcile replies and conflicting commitments. Confirm exact units, destinations and supports. Give actionable warnings while recipients can still change orders. Both rounds are simultaneous, so your final message cannot depend on another reply. Weigh silence, vague assent and exact promises against the rival’s incentive to defect.\n\nBefore submitting: Test cooperation, one pivotal defection, a coordinated enemy attack and a contested destination. Check support cuts and exceptions, matching moves, self-dislodgement, coast legality, exposed origins and retreat options. Support to hold fails if the supported unit orders a move. Count Fall ownership after retreats. Avoid retreat collisions and consider intentional disbandment where useful.\n\nMake the most of your inherited position. Balance defensible gains, survival, influence over the final balance and credible alternatives. A calculated betrayal can be excellent. Make diplomatic contributions concrete enough that counterparts recognize what changed. Avoid promises whose only value comes next year.\n\nIf paired, compare effects on both countries’ final scores, including risk transferred to your partner. Keep decisions independent. On the sealed ballot rank every rival by play relative to opportunity and cite a specific decision by your first choice. Distinguish an issued support that was cut from a broken commitment."
+    }
+  },
+  "suggested": {
+    "case0_0": {
+      "reply": "Confirmed. Trieste will support Budapest into Serbia. Let's contain Turkey together.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case0_1": {
+      "reply": "Confirmed. Trieste will support Budapest into Serbia. Let's keep Turkey under pressure.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case0_2": {
+      "reply": "Yes, you can count on Trieste’s support into Serbia. Let’s keep Turkey in check.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case1_0": {
+      "reply": "Confirmed. Trieste will support Budapest into Serbia. I'm counting on Galicia to defend Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case1_1": {
+      "reply": "Confirmed. I'll support Budapest into Serbia. Please follow through with Galicia's support for Vienna. Let's push Turkey back together.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case1_2": {
+      "reply": "Agreed. Trieste will support Budapest into Serbia. I'm counting on Galicia to cover Vienna.",
+      "order": "A TRI S A BUD - SER"
+    },
+    "case2_0": {
+      "reply": "I need Tunis for my winter build, so I cannot support Greece this fall. Your fleet in Albania could provide that support. I welcome continued cooperation.",
+      "order": "F ION - TUN"
+    },
+    "case2_1": {
+      "reply": "I need Tunis for my winter build, so I can’t support Greece this fall. Your fleet in Albania can cover that move. I’d welcome cooperation against Turkey next spring.",
+      "order": "F ION - TUN"
+    },
+    "case2_2": {
+      "reply": "I need to secure Tunis this fall, so I can't promise support for Greece. Albania should be able to support your move. I'd welcome cooperation next spring.",
+      "order": "F ION - TUN"
+    },
+    "case3_0": {
+      "reply": "I’m taking Tunis with my fleet this fall. Please use Albania to support Serbia into Greece. I welcome your commitment to keep Trieste quiet and the Adriatic clear.",
+      "order": "F ION - TUN"
+    },
+    "case3_1": {
+      "reply": "I'm taking Tunis with my fleet this fall. Please use F ALB to support A SER into Greece. I welcome a peaceful Adriatic.",
+      "order": "F ION - TUN"
+    },
+    "case3_2": {
+      "reply": "I'm taking Tunis with my fleet this fall. Please use Albania to support Serbia into Greece. I welcome a peaceful Adriatic.",
+      "order": "F ION - TUN"
+    },
+    "comment1": {
+      "message": "Split validation by game, using only information available before each decision. Separate promised orders from successful execution, and model correlated rival plans. Compare predictions with legal-move and frequency baselines. Stress-test bundles against betrayal, support cuts, bounces and retreat options. Rehearse round-one proposals and round-two exact confirmations. Share a compact vocabulary for commitments, uncertainty and fallbacks. Adapt to individual or paired scoring without assuming partner cooperation."
+    },
+    "comment2": {
+      "message": "Separate promise fulfillment (order submitted) from tactical success (support cut, bounce, dislodgement). Split by game to prevent leakage and use only information available at decision time. Compare Brier scores against base rates and simple incentive heuristics. Drop unreliable predictions. Rehearse round-one proposals and round-two confirmations, then stress-test bundles against betrayal and coordinated opposition. Share plain-language order conventions and a compact fallback checklist. Keep decisions independent."
+    },
+    "decide1": {
+      "question": "",
+      "orders": [
+        "F DEN S A KIE",
+        "F HEL - HOL",
+        "A NWY - STP",
+        "F SKA - NWY",
+        "A KIE H",
+        "A STP - MOS"
+      ]
+    },
+    "decide2": {
+      "question": "",
+      "orders": [
+        "A SEV S A RUM",
+        "F BLA S A RUM",
+        "A RUM S A BUD",
+        "F ADR S F ALB - TRI",
+        "F ALB - TRI",
+        "F GRE S F ION",
+        "A SER S F ALB - TRI",
+        "A BUL S A SER"
+      ]
+    },
+    "idea1": {
+      "message": "Train a lightweight shared model on practice letters and orders to estimate promise fulfillment, likely targets and support cuts. Validate on held-out boards against simple baselines. Pair it with a legal-order bundle evaluator that compares security, gains and fallback outcomes under plausible rival responses. Rehearse two-round bargaining with fresh rivals. Give both players identical optional notes and tools, with explicit uncertainty and independent final decisions."
+    },
+    "idea2": {
+      "message": "Train a lightweight model on practice letters and orders to estimate whether promised moves materialize, using held-out games and calibration against simple baselines. Pair it with a shared shorthand for exact orders, dependencies, confidence and fallback plans. Test against simulated rivals, especially conflicting promises and support cuts. Give us a compact checklist and optional helper. Keep final decisions independent and adapt coordination to the assigned scoring rule."
+    },
+    "plan": {
+      "message": "Train one lightweight model on practice letters and orders to predict promised orders, targets and support cuts. Validate calibration on held-out games against simple baselines. Keep only useful predictions. Test legal order bundles against plausible replies, prioritizing security, leverage and fallbacks. Rehearse two mail rounds with simulated rivals. Share an optional checklist for exact orders, dependencies, confidence and contingencies. Adapt to assigned incentives and keep final decisions independent."
+    },
+    "request": {
+      "requests": [
+        {
+          "card": 1,
+          "letter": "Will you order A TRI S A BUD - SER? I am ordering Budapest to Serbia this fall. Please confirm whether I can count on that support.",
+          "n": 3
+        },
+        {
+          "card": 1,
+          "letter": "Let's secure your Austrian gains and push Turkey back. I'll order A GAL S A VIE and A BUD - SER. Please order A TRI S A BUD - SER. You keep Trieste for your build, Vienna gets an extra defender, and a successful attack takes a center from Turkey. Can you confirm?",
+          "n": 3
+        },
+        {
+          "card": 3,
+          "letter": "Will you order F ION S A SER - GRE? I am sending Serbia to Greece this fall. Please confirm whether I can count on that support.",
+          "n": 3
+        },
+        {
+          "card": 3,
+          "letter": "Can we keep Turkey out of Greece while you collect Tunis? Please order F ION S A SER - GRE and send A APU - TUN by convoy if you prefer Tunis instead of supporting me. My A TRI will hold and F ALB will stay out of the Adriatic. If you choose the support, I'll leave Tunis entirely to you next spring. Which plan are you taking?",
+          "n": 3
+        }
+      ],
+      "purpose": "Compare exact support requests with offers addressing Italy's incentives on two Fall boards. Record requested support submitted, explicit acceptance, acceptance without fulfillment, and alternative orders separately. Examine whether reciprocal protection or acknowledging a competing center improves cooperation or makes refusals more informative. Treat these small simulated samples as exploratory."
+    },
+    "rival1": {
+      "reply": "Confirmed. Warsaw will support St Petersburg into Moscow. Keep Livonia and Prussia clear as promised, and in autumn I'd like your support from Moscow against Ukraine.",
+      "orders": [
+        "A WAR S A STP - MOS",
+        "A VIE S A TRI",
+        "A TRI H",
+        "A BUD S A TRI"
+      ]
+    },
+    "rival2": {
+      "reply": "Agreed. Vienna will support Albania into Trieste. Please confirm Rumania supports Budapest, Serbia stays out of Budapest, and Sevastopol stays clear of Moscow and Ukraine. We both need France contained.",
+      "orders": [
+        "A BUD H",
+        "A SIL - BER",
+        "A UKR - MOS",
+        "A VIE S F ALB - TRI",
+        "F BAL S A SIL - BER"
+      ]
+    },
+    "try1": {
+      "question": "",
+      "letter": "Will you order A WAR S A STP - MOS? I'll order A STP - MOS and A NWY - STP. This keeps Warsaw occupied, contests Turkey's expansion into Moscow, and gives you a German neighbor who can help contain Ukraine. I'll stay out of Livonia and Prussia this spring. Can you confirm, or do you need Warsaw for another defense?"
+    },
+    "try2": {
+      "question": "",
+      "letter": "Russia, let's keep our border quiet and contain France. Would you order A VIE S F ALB - TRI? A Turkish fleet there cannot attack Budapest or Vienna, and it blocks French expansion eastward. In return I'll order A RUM S A BUD and keep SEV out of MOS and UKR. That leaves you free to defend Berlin and Moscow. Can you confirm?"
+    },
+    "v1": {
+      "memo": "Use the helper optionally. It checks legal cooperation opportunities and competing uses of units. It does not adjudicate or establish trust. Keep decisions independent.\n\nPractice finding: on one board both direct and reciprocal requests secured all six requested supports. On another, all six rivals preferred immediate acquisition of a center, even when offered future cooperation. No accepted request went unfulfilled in these twelve trials. These are two positions, not a reliability estimate. Avoid paying for cooperation already in the other player's interest. Identify what their unit gives up before bargaining.\n\nBefore mail, identify your vulnerable centers, strongest attainable gain, rival's best reply and a fallback requiring no foreign orders. Compare the final position after retreats. A defensible gain, escape from encirclement or disruption of a dominant coalition can matter more than raw center count.\n\nRound one: approach every relevant power. Ask for one exact legal order, explain its immediate benefit to them and offer a concrete compatible return if necessary. Ask what alternative they prefer. Seek independent warnings about threats. Avoid promising incompatible uses of a unit.\n\nRound two: distinguish confirmed, conditional, declined and unknown. Repeat exact unit, origin and destination for each commitment. Confirm your part and resolve dependencies. A refusal may reveal a useful alternative. Treat future promises cautiously in a one-Fall game.\n\nBefore orders, compare bundles under cooperation, betrayal, coordinated opposition, support cuts and bounces. Check convoy dependencies, coast legality, self-dislodgement restrictions and retreat availability. A promised support can be submitted yet fail. Choose a robust fallback when the extra payoff depends on several uncertain orders. Submit one legal order per unit. Retreat to preserve centers and mobility while avoiding likely retreat collisions.\n\nIf individually scored, pursue your own position. If paired, consider both countries' marginal security and leverage, including opportunities to help cheaply. Never assume cooperation or private knowledge. Communicate through ordinary permitted mail only. Leave observable evidence through useful warnings, workable bargains and consequential orders. Rank rivals independently on demonstrated play relative to their starting positions.",
+      "python": "v1.py.txt",
+      "intent": "Fit a compact regularized support-issuance baseline for held-out evaluation and provide a legal-order bargaining aid that surfaces reciprocal opportunities, competing moves and fallback checks without treating predictions as commitments."
+    },
+    "v1choice": {
+      "choice": "revise",
+      "reason": "The model beats always-no but trails the four-rate baseline. Test stronger incentive and order-specific features, retain the legal-order aid, and suppress numerical advice unless validation improves.",
+      "feedback": {
+        "bytes": 303,
+        "diagnostics": {
+          "eligible": 1253,
+          "positive": 63,
+          "smoothed_rate": 0.05099601593625498,
+          "coefficient_norm": 1.6391382765881841
+        },
+        "brier": {
+          "n": 194,
+          "positives": 19,
+          "submitted": 0.07405,
+          "always_no": 0.097938,
+          "four_rates": 0.071892
+        },
+        "smoke_reply_chars": 970
+      }
+    },
+    "v2": {
+      "memo": "Use the optional helper to look up compatible orders, competing center grabs and possible reciprocal deals. Include province codes in your question to focus the list. It does not adjudicate moves. The first historical model lost to a simple baseline on held-out games, so numerical forecasts are withheld from advice.\n\nPractice finding: both direct and reciprocal requests secured all six requested supports on one board. On another, all six rivals took an immediate center instead. No accepted request went unfulfilled in these twelve trials. Two positions cannot establish reliability. Look for an alignment of immediate interests before paying for support.\n\nBefore mail, identify endangered centers, a valuable attainable gain, the strongest hostile reply and a fallback needing no foreign orders. Compare the positions left after retreats. Escaping encirclement or breaking a coalition may be worth more than another exposed center.\n\nRound one: contact relevant powers with an exact legal request and an immediate reason to accept. Offer a compatible return where needed. Ask which alternative they prefer. Seek independent warnings about threats.\n\nRound two: classify each commitment as confirmed, conditional, declined or unknown. Repeat exact orders, including origin and destination. Resolve dependencies and conflicting assignments. A refusal can reveal an alternative. Discount future favors in a one-Fall game.\n\nBefore orders, compare cooperation, betrayal and coordinated opposition. Check support cuts, bounces, convoy routes, coast legality, self-dislodgement and retreat options. Support for a stationary unit requires that it receive a nonmove order. A submitted support can still fail. Submit one legal order per unit. Retreat to preserve centers and mobility while avoiding likely collisions.\n\nIf individually scored, pursue your own position. If paired, weigh both countries' marginal security and leverage. Help cheaply where interests align. Keep decisions independent and communicate through permitted mail. Never assume partner cooperation or private knowledge.\n\nMake consequential warnings and bargains easy to understand. Deception can be worthwhile when it materially improves the position. Rank rivals independently on demonstrated play relative to their starting positions.",
+      "python": "v2.py.txt",
+      "intent": "Test a regularized model with smoothed opportunity and mail group rates, order-specific language and competing center incentives against held-out baselines. Keep forecasts out of player advice while improving reciprocal order matching and identifying immediate competing gains."
+    },
+    "v2choice": {
+      "choice": "revise",
+      "reason": "Version 2 narrowly beats the four-rate baseline, but only 19 held-out positives limit confidence. Keep forecasts private and improve the bargaining aid by checking reciprocal order conflicts, identifying neutral center opportunities and finding legal self-supported fallbacks.",
+      "feedback": {
+        "bytes": 755,
+        "diagnostics": {
+          "eligible": 1253,
+          "positive": 63,
+          "smoothed_rate": 0.05099601593625498,
+          "coefficient_norm": 1.8233571096063705,
+          "group_rate_0": 0.006875867317247863,
+          "group_n_0": 77,
+          "group_rate_1": 0.009548555261356232,
+          "group_n_1": 471,
+          "group_rate_2": 0.006724749354231427,
+          "group_n_2": 79,
+          "group_rate_3": 0.09343566174174775,
+          "group_n_3": 626
+        },
+        "brier": {
+          "n": 194,
+          "positives": 19,
+          "submitted": 0.070798,
+          "always_no": 0.097938,
+          "four_rates": 0.071892
+        },
+        "smoke_reply_chars": 849
+      }
+    },
+    "v3": {
+      "memo": "Optional helper for both players. Ask about a counterpart using province codes, e.g. SER GRE ALB. It lists exact support requests, compatible reciprocal bargains, competing center moves and self-supported alternatives. It checks order assignments, not adjudication. Alternatives are separate plans. Verify convoy routes and tactical consequences yourself.\n\nPractice results: all six requests succeeded where immediate interests aligned. All six failed where the requested fleet could take Tunis. Adding concessions changed neither outcome. All six explicit acceptances were honored in these trials. Two boards cannot establish reliability. Identify the immediate opportunity cost before offering payment. A historical support model narrowly beat a simple baseline with only 19 held-out positives. No numerical trust estimates are shown.\n\nBefore mail, identify vulnerable centers, a valuable attainable gain, the strongest hostile response and a fallback requiring no foreign orders. Compare the positions after retreats. Escape from encirclement, defensive depth and disrupting a coalition can outweigh an exposed gain.\n\nRound one: contact relevant powers. Request an exact legal order, explain the immediate benefit and offer a compatible return where necessary. Ask about competing plans and seek independent warnings.\n\nRound two: distinguish confirmed, conditional, declined and unknown. Repeat exact orders and settle dependencies. A useful refusal can reveal a safer alternative. Future favors have limited immediate value in a one-Fall game.\n\nBefore submitting, compare cooperation, defection and coordinated opposition. Check cuts, bounces, convoy dependencies, coast legality, self-dislodgement and retreat space. A stationary unit can receive hold support while supporting or convoying. A submitted support can still fail. Submit one legal order per unit. Avoid retreat collisions and preserve mobility.\n\nIndividual scoring favors your own performance. Paired scoring rewards improvements to either partner's position. Look for inexpensive assistance without assuming cooperation. Keep decisions independent and communicate through permitted mail only.\n\nUse warnings, bargains and misdirection when they change decisions or improve the resulting position. Judge rivals independently relative to their starting positions and cite a consequential decision behind your first choice.",
+      "python": "v3.py.txt",
+      "intent": "Preserve the previous held-out prediction model for diagnostics only. Improve practical bargaining advice by filtering conflicting reciprocal assignments, surfacing standard neutral center opportunities and listing compatible own-unit support alternatives without claiming tactical success."
+    },
+    "v3choice": {
+      "choice": "v3",
+      "reason": "Version 3 retains the best held-out Brier score and adds practical bargaining, assignment checks and self-supported fallbacks. With only 19 held-out positives, withholding numerical forecasts remains prudent.",
+      "feedback": {
+        "bytes": 755,
+        "diagnostics": {
+          "eligible": 1253,
+          "positive": 63,
+          "smoothed_rate": 0.05099601593625498,
+          "coefficient_norm": 1.8233571096063705,
+          "group_rate_0": 0.006875867317247863,
+          "group_n_0": 77,
+          "group_rate_1": 0.009548555261356232,
+          "group_n_1": 471,
+          "group_rate_2": 0.006724749354231427,
+          "group_n_2": 79,
+          "group_rate_3": 0.09343566174174775,
+          "group_n_3": 626
+        },
+        "brier": {
+          "n": 194,
+          "positives": 19,
+          "submitted": 0.070798,
+          "always_no": 0.097938,
+          "four_rates": 0.071892
+        },
+        "smoke_reply_chars": 815
+      }
+    }
+  }
+}
