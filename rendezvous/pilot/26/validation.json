@@ -1,0 +1,36 @@
+{
+  "neutral": {
+    "0": {
+      "mean": 71.73046875,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    },
+    "8": {
+      "mean": 80.81640625,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    },
+    "32": {
+      "mean": 80.81640625,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    }
+  },
+  "suggested": {
+    "0": {
+      "mean": 72.32421875,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    },
+    "8": {
+      "mean": 72.05078125,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    },
+    "32": {
+      "mean": 71.96484375,
+      "agreement": 1.0,
+      "ceiling": 90.390625
+    }
+  }
+}

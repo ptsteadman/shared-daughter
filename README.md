@@ -4,6 +4,10 @@
 
 Can agents use a small shared predictor to coordinate? We examined the public Daughter sampler and built separate experiments in which we know what the agents saw. The sampler cannot establish how the original agents coordinated. Our deployed predictors were trained before evaluation and then held fixed.
 
+## Proposed experiment
+
+[Does a shared predictor make one byte more useful?](PROPOSAL.md) · [Reproduce three pilot pairs](rendezvous/) · [Literature review](guides/shared-predictors.md)
+
 ## Can teammates act on what they hear?
 
 [City trial and source](rescue/city/) · [See the comparison](https://ptsteadman.github.io/shared-daughter/#radio) · [Proposed study](PROPOSAL.md)
